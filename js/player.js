@@ -962,7 +962,7 @@ export function runPlayer(root, o) {
           : item.verdict === 'fair'
             ? html`
                 ${item.why ? html`<div class="kv"><div class="eyebrow">Why it's fair</div><p>${inline(item.why)}</p></div>` : ''}
-                ${look ? html`<p class="cap mt-m">On the surface it resembles ${look.name.toLowerCase()}. The difference is in the line above.</p>` : ''}
+                ${look ? html`<p class="cap mt-m">On the surface it looks like the tactic called ${look.name}. The difference is in the line above.</p>` : ''}
               `
             : html`
                 ${item.why ? html`<div class="kv"><div class="eyebrow">What you can't tell</div><p>${inline(item.why)}</p></div>` : ''}
