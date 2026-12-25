@@ -1,0 +1,2201 @@
+{
+  "id": "office",
+  "name": "Office & Operations",
+  "items": [
+    {
+      "id": "office-02-s1",
+      "day": 2,
+      "type": "say",
+      "ctx": "Copier room, mid-morning",
+      "setup": "You run the admin desk for a hospital unit. The nurse manager finds you at the copier.",
+      "lines": [
+        {
+          "who": "Grace",
+          "text": "Can you sit on the hiring panel for the new unit clerk? Interviews are the 14th and 15th."
+        }
+      ],
+      "ask": "Buy time. Name when you'll answer.",
+      "push": [
+        "I kind of need to tell HR today."
+      ],
+      "secs": 10,
+      "model": [
+        "Let me check those two days and get back to you by two.",
+        "I'd like to look at my calendar first. You'll have my answer by two today."
+      ],
+      "note": "A time today answers her push before she makes it. Then stop talking."
+    },
+    {
+      "id": "office-02-r1",
+      "day": 2,
+      "type": "reply",
+      "ctx": "Chat message · 4:45 pm",
+      "setup": "You work in a finance office. A colleague messages you near the end of the day.",
+      "lines": [
+        {
+          "who": "Carlos",
+          "text": "Hannah's out for three weeks. Can you take over the mileage reimbursements starting tomorrow? I'm figuring out coverage right now."
+        }
+      ],
+      "options": [
+        {
+          "text": "Sure, send them over. I'll make it work somehow.",
+          "tag": "Gives in",
+          "why": "You agreed to three weeks of work before you knew what it involves."
+        },
+        {
+          "text": "Let me look at what it involves and tell you by ten tomorrow.",
+          "tag": "Buys time",
+          "why": "He knows you heard him, that you'll answer, and when."
+        },
+        {
+          "text": "Oh, this week is a mess. I'm not sure. Maybe? Can I think about it?",
+          "tag": "Vague",
+          "why": "No time is named, so the question stays open and he has to ask again."
+        }
+      ],
+      "best": 1,
+      "principle": "A pause with a time in it is an answer. A pause without one leaves the question hanging."
+    },
+    {
+      "id": "office-02-p1",
+      "day": 2,
+      "type": "spot",
+      "ctx": "School office · 3:55 pm",
+      "setup": "You work in a school's front office. You are putting your coat on when the assistant principal leans in.",
+      "lines": [
+        {
+          "who": "Ruth",
+          "text": "One thing before you go. You can take over the field trip permission forms from now on, right? I need a name for the staff bulletin tonight."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "ambush-ask",
+      "checks": [
+        "speed",
+        "fog"
+      ],
+      "tell": "A standing duty is sprung at the door as \"one thing,\" with an answer wanted before you can see what it involves.",
+      "why": "Surprise and momentum make a no feel like holding her up, so people agree to get out the door.",
+      "move": "pause",
+      "line": "That's bigger than a quick yes for me. Send me what it involves and I'll tell you by ten tomorrow."
+    },
+    {
+      "id": "office-03-s1",
+      "day": 3,
+      "type": "say",
+      "ctx": "Phone call with facilities",
+      "setup": "You asked facilities to move six desks to the second floor. The coordinator calls you back.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Could the six desks be moved by Friday?"
+        },
+        {
+          "who": "Angela",
+          "text": "Friday. We've got the fire inspection Thursday, and the dock is booked all week. Who signed off on the floor plan?"
+        }
+      ],
+      "ask": "Say in one sentence what Angela is trying to get done. Then ask one real question.",
+      "secs": 15,
+      "model": [
+        "Sounds like you need Thursday's inspection to go cleanly before anything moves. What date after that would work for your crew?",
+        "You're trying to protect the inspection and the dock schedule. What do you need from me before you can book the move?"
+      ],
+      "note": "Her question about the floor plan is a clue. She may need a sign-off before she can book anything."
+    },
+    {
+      "id": "office-03-r1",
+      "day": 3,
+      "type": "reply",
+      "ctx": "Procurement desk, in person",
+      "setup": "You stop by the procurement desk to ask about a purchase request you sent two weeks ago.",
+      "lines": [
+        {
+          "who": "Omar",
+          "text": "I've got forty requests in the queue, and half of them are missing the quote attachment. Yours is one of them."
+        }
+      ],
+      "options": [
+        {
+          "text": "So you need complete requests before the queue can move. What exactly should I attach to mine?",
+          "tag": "Asks first",
+          "why": "You said what he needs in one sentence and asked something he can answer."
+        },
+        {
+          "text": "Oh no, sorry about that. I never know which tab the quote goes on. I'm honestly hopeless with that form.",
+          "tag": "Apologizes",
+          "why": "Your attention went to how you look, and he still has a stuck queue."
+        },
+        {
+          "text": "Mine went in two weeks ago, so the queue isn't really my problem.",
+          "tag": "Attacks",
+          "why": "It defends you and ignores what he just told you about his week."
+        }
+      ],
+      "best": 0,
+      "principle": "When you can say what the other person is trying to get done, a useful question is easy to find."
+    },
+    {
+      "id": "office-03-p1",
+      "day": 3,
+      "type": "spot",
+      "ctx": "Warehouse office, after inventory",
+      "setup": "The quarterly inventory count finished yesterday, and you'll be closing out its paperwork all next week. The operations manager stops at your desk.",
+      "lines": [
+        {
+          "who": "Priya",
+          "text": "Your reconciliation was the fastest and cleanest we've had! Would you show Kevin how you set up the count sheet? Half an hour next week. If you're too busy, say so."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "flattery-ask",
+      "why": "The praise is specific and tied to the ask. The cost is named, and she leaves you a real way to say no.",
+      "line": "Thanks, that's good to hear. Next week I'm closing out the count. Could I show him the week after?"
+    },
+    {
+      "id": "office-04-s1",
+      "day": 4,
+      "type": "say",
+      "ctx": "Break room, Monday",
+      "setup": "You like Mei and often eat lunch with her. You don't want another standing meeting.",
+      "lines": [
+        {
+          "who": "Mei",
+          "text": "We need one more person for the wellness committee. It's Thursdays at noon. Can I add you?"
+        }
+      ],
+      "ask": "Say no in one sentence.",
+      "secs": 8,
+      "model": [
+        "Thanks for asking, Mei, but I'm not going to join the committee.",
+        "No, thanks. I'm keeping my Thursday lunches free."
+      ],
+      "note": "A true reason or none. Not wanting another meeting is a real reason, and you don't have to give it."
+    },
+    {
+      "id": "office-04-r1",
+      "day": 4,
+      "type": "reply",
+      "ctx": "Email from the events team",
+      "setup": "You work at a nonprofit. The events coordinator emails you on Wednesday. Your Saturday is free, and you don't want to spend it working.",
+      "lines": [
+        {
+          "who": "Diego",
+          "text": "We're short at the volunteer fair. Could you staff the registration table Saturday from nine to one?"
+        }
+      ],
+      "options": [
+        {
+          "text": "I wish I could, but I think I have a family thing that day.",
+          "tag": "Invents an excuse",
+          "why": "It isn't true, and if he moves the shift you have to invent another."
+        },
+        {
+          "text": "I'm so sorry, I feel terrible. It's been a long month and I really need the weekend. Sorry.",
+          "tag": "Apologizes",
+          "why": "Two sorries and a defense make a small no sound like a big wrong."
+        },
+        {
+          "text": "Thanks for asking. I'm going to pass on Saturday. I hope the fair goes well.",
+          "tag": "Clear and calm",
+          "why": "One sentence carries the no, and there is nothing in it to argue with."
+        }
+      ],
+      "best": 2,
+      "principle": "A small no needs one sentence and, at most, one true reason."
+    },
+    {
+      "id": "office-04-p1",
+      "day": 4,
+      "type": "spot",
+      "ctx": "Morning huddle, city hall",
+      "setup": "The colleague who answers the public complaints inbox starts three weeks of leave on Monday. In the morning huddle the team lead asks who can cover it. A teammate speaks first.",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "I think it should be you. You're so good with people, and your emails are always so clear. I'd only make a mess of it."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "praise-and-dump",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "tell": "The compliment is the whole case for you. Nothing about the hours or sharing it, and Sam's own turn quietly disappears.",
+      "why": "Turning down the work feels like handing back the praise, in front of the whole team.",
+      "move": "trade",
+      "line": "Thanks, Sam. I can take the first week. Let's split the other two. Could you take the second?"
+    },
+    {
+      "id": "office-05-s1",
+      "day": 5,
+      "type": "say",
+      "ctx": "Chat message · Tuesday",
+      "setup": "Next week is quarter-end close. Yesterday you told the regional trainer you can't host new-hire shadowing at your desk that week. He messages again.",
+      "lines": [
+        {
+          "who": "Luis",
+          "text": "Any chance you could reconsider? It's only two mornings."
+        }
+      ],
+      "ask": "Hold your answer. Same words, no new reasons.",
+      "push": [
+        "They'd learn the most from you.",
+        "I've already asked three other people."
+      ],
+      "secs": 10,
+      "model": [
+        "I hear you, and I can't host shadowing next week.",
+        "I get that it's hard to place. It's still a no for next week."
+      ],
+      "note": "If you want to help, say what you can do: \"The week after, I could take one morning.\""
+    },
+    {
+      "id": "office-05-r1",
+      "day": 5,
+      "type": "reply",
+      "ctx": "Call with the paper supplier",
+      "setup": "You order supplies for a bank branch. On a call you told the supplier's rep you don't want the toner auto-ship plan. She comes back to it.",
+      "lines": [
+        {
+          "who": "Sara",
+          "text": "Are you sure? Most branches your size take the auto-ship. I can set it up in two minutes."
+        }
+      ],
+      "options": [
+        {
+          "text": "Okay, put us down for three months and we'll see how it goes.",
+          "tag": "Caves on the push",
+          "why": "One push turned a no into a trial, so pushing is now worth trying again."
+        },
+        {
+          "text": "I understand. We're still not adding the auto-ship.",
+          "tag": "Holds",
+          "why": "Same answer, almost the same words, and nothing new for her to work on."
+        },
+        {
+          "text": "It's just that our budget got cut, my manager hates subscriptions, and the closet is full of toner.",
+          "tag": "Over-explains",
+          "why": "Three reasons are three openings. She only has to answer one of them."
+        }
+      ],
+      "best": 1,
+      "principle": "When you're pushed, repeat the answer. A new reason is a new thing to argue about."
+    },
+    {
+      "id": "office-05-p1",
+      "day": 5,
+      "type": "spot",
+      "ctx": "Second email, grants office",
+      "setup": "You work at a nonprofit. Twelve days ago the grants officer emailed you a timesheet certification form. You have not replied.",
+      "lines": [
+        {
+          "who": "Aisha",
+          "text": "You got my first note about the certification form, right? The funder report is due the 20th, and I can't file it without your signature. Can you sign before the 15th, or tell me what's in the way?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "wear-down",
+      "why": "It's one follow-up after a real silence, not a repeat after a no. She gives the reason and asks what's blocking you.",
+      "line": "You're right, I let that sit. You'll have it signed by noon tomorrow."
+    },
+    {
+      "id": "office-06-s1",
+      "day": 6,
+      "type": "say",
+      "ctx": "Chat, the next morning",
+      "setup": "Yesterday you agreed to cover the clinic's front desk on Thursday afternoon. Last night you saw it clashes with the supply order you place on Thursdays.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Sure, I can cover Thursday."
+        },
+        {
+          "who": "Marcus",
+          "text": "Morning! Thanks again for Thursday. Anything you need from me before then?"
+        }
+      ],
+      "ask": "Reopen it. Say what you can do.",
+      "secs": 12,
+      "model": [
+        "I've thought about it since, and I need to change my answer. I can cover noon to two, not the whole afternoon.",
+        "I said yes too fast yesterday. I can't cover Thursday afternoon. I can take Friday morning if that helps."
+      ],
+      "note": "Go back early. A changed answer on Tuesday is easier for him to work with than one on Thursday."
+    },
+    {
+      "id": "office-06-r1",
+      "day": 6,
+      "type": "reply",
+      "ctx": "Director's doorway, next morning",
+      "setup": "In yesterday's meeting you said yes to chairing the safety committee for a year. Overnight you added up the hours. You pass the director's door.",
+      "lines": [
+        {
+          "who": "Irene",
+          "text": "Glad you're taking the committee. The first meeting is on the 12th."
+        }
+      ],
+      "options": [
+        {
+          "text": "I answered too fast yesterday. I can't chair it for the year. I can run the first two meetings while you find someone.",
+          "tag": "Reopens",
+          "why": "Plain, early, and it comes with what you can do."
+        },
+        {
+          "text": "Right, the 12th. I'll figure it out somehow, I suppose.",
+          "tag": "Gives in",
+          "why": "The quick yes now costs a year, and going back gets harder each week."
+        },
+        {
+          "text": "I'm so sorry, I feel awful. I never should have said yes. I hate letting you down, and I've just got so much going on.",
+          "tag": "Apologizes",
+          "why": "A long apology hides the new answer. She still doesn't know what you'll do."
+        }
+      ],
+      "best": 0,
+      "principle": "A late answer is still an answer. Go back early and bring what you can do."
+    },
+    {
+      "id": "office-06-p1",
+      "day": 6,
+      "type": "spot",
+      "ctx": "Chat from the IT office",
+      "setup": "Your building is getting a new badge system. You haven't been asked to be involved. A message arrives from the project lead.",
+      "lines": [
+        {
+          "who": "Wei",
+          "text": "Good news. I've put you down as the staff contact for the badge rollout. The vendor will call you tomorrow to set training dates."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "assumed-yes",
+      "checks": [
+        "exit",
+        "fog"
+      ],
+      "tell": "There was no question. The role is announced as settled, and the vendor already has your name.",
+      "why": "Correcting it feels like breaking a promise, though you never made one.",
+      "move": "trade",
+      "line": "I hadn't agreed to that. I can take tomorrow's call, or be the contact from next month. Which helps more?"
+    },
+    {
+      "id": "office-07-s1",
+      "day": 7,
+      "type": "say",
+      "ctx": "One-on-one with your manager",
+      "setup": "You coordinate purchasing for a small team. In your weekly one-on-one your manager brings up something new.",
+      "lines": [
+        {
+          "who": "Kofi",
+          "text": "I'd like you to own vendor onboarding going forward."
+        }
+      ],
+      "ask": "Pick one move and use it.",
+      "secs": 10,
+      "model": [
+        "Tell me more about that. What does owning it include, and what would come off my plate?",
+        "I'd like to see what it involves first. Can I give you an answer Thursday morning?"
+      ],
+      "note": "Ask and pause both work here. Pick one, put it in the first sentence, then stop."
+    },
+    {
+      "id": "office-07-s2",
+      "day": 7,
+      "type": "say",
+      "ctx": "Coffee machine, Wednesday",
+      "setup": "Your week is full with the shift schedule rebuild. A colleague from the next team catches you at the coffee machine.",
+      "lines": [
+        {
+          "who": "Ben",
+          "text": "You're the spreadsheet person around here. Could you build me an overtime tracker? It wouldn't take you long."
+        }
+      ],
+      "ask": "Pick one move and use it.",
+      "push": [
+        "Come on, it's twenty minutes for you.",
+        "I'll owe you one."
+      ],
+      "secs": 10,
+      "model": [
+        "Thanks, Ben. I can't build it this week.",
+        "That's kind of you to say. I can't take it on this week."
+      ],
+      "note": "When he pushes, use the same words again. You don't owe him a new reason."
+    },
+    {
+      "id": "office-07-r1",
+      "day": 7,
+      "type": "reply",
+      "ctx": "Hallway outside the boardroom",
+      "setup": "You handle travel bookings for a regional office. The finance director's assistant stops you between meetings. You don't know yet what the booking system can export.",
+      "lines": [
+        {
+          "who": "Jo",
+          "text": "The CFO wants travel spend broken out by department. You can pull that today, right?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Yes, sure. I'll get it over to you today.",
+          "tag": "Gives in",
+          "why": "You promised a deadline before you knew whether the data exists."
+        },
+        {
+          "text": "Today's really bad. I have the schedule to finish, the phones to cover, and I'm leaving early.",
+          "tag": "Over-explains",
+          "why": "Three reasons and no answer. She still doesn't know if or when."
+        },
+        {
+          "text": "Let me see what the system can export and tell you by two.",
+          "tag": "Buys time",
+          "why": "It moves the answer to a time you chose and says what you'll check first."
+        }
+      ],
+      "best": 2,
+      "principle": "When you don't know yet what a yes would cost, the right move is the pause, with a time."
+    },
+    {
+      "id": "office-07-p1",
+      "day": 7,
+      "type": "spot",
+      "ctx": "Chat from a teammate",
+      "setup": "Your team launched a new expense form last week. A teammate messages you after a meeting you weren't in.",
+      "lines": [
+        {
+          "who": "Nia",
+          "text": "I mentioned to the sales team that you could walk them through the new expense form on Thursday. Hope that's okay!"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "assumed-yes",
+      "why": "You can't tell whether she floated an idea, or the sales team now expects you on Thursday.",
+      "innocent": "She floated your name, and nothing is fixed until you say yes.",
+      "other": "Thursday is already on their calendar, and \"hope that's okay\" is a courtesy.",
+      "move": "ask",
+      "line": "Thanks for telling me. Is Thursday confirmed with them, or can I still pick another day or say no?"
+    },
+    {
+      "id": "office-08-s1",
+      "day": 8,
+      "type": "say",
+      "ctx": "Corridor, outside IT",
+      "setup": "You need the IT manager to approve four replacement laptops. Purchasing stops taking orders for this fiscal year on Friday. You catch him between meetings.",
+      "lines": [
+        {
+          "who": "Victor",
+          "text": "You wanted to catch me? I've got about a minute."
+        }
+      ],
+      "ask": "Put the ask in your first sentence.",
+      "secs": 20,
+      "model": [
+        "I'm asking you to approve four replacement laptops by Thursday. Purchasing closes Friday. Can I send you the form now?",
+        "I need your sign-off on four laptops by Thursday, so the order makes Friday's cutoff. I'll email the form in five minutes."
+      ],
+      "note": "Ask, reason, next step. If he wants the background, he'll ask for it."
+    },
+    {
+      "id": "office-08-r1",
+      "day": 8,
+      "type": "reply",
+      "ctx": "Weekly operations meeting",
+      "setup": "You are managing the install of a new phone system. The vendor has pushed the go-live date by a week and needs a cabling change approved.",
+      "lines": [
+        {
+          "who": "Hannah",
+          "text": "Where are we on the phone system?"
+        }
+      ],
+      "options": [
+        {
+          "text": "So, I spoke to the vendor Monday, and they had to check with their installer, and there was a cabling question, so long story short it may slip.",
+          "tag": "Buries the point",
+          "why": "The news comes last, and the decision you need never comes at all."
+        },
+        {
+          "text": "It's a week late. The new go-live is the 21st. I need your okay on a $300 cabling change by Friday.",
+          "tag": "Point first",
+          "why": "Answer, date, and the one thing you need from her, in ten seconds."
+        },
+        {
+          "text": "It's moving along. There are a couple of things to work out with the vendor, but we're getting there.",
+          "tag": "Vague",
+          "why": "It sounds fine and hides both the delay and the approval you need."
+        }
+      ],
+      "best": 1,
+      "principle": "Lead with the answer, then the date, then what you need from the listener."
+    },
+    {
+      "id": "office-08-p1",
+      "day": 8,
+      "type": "spot",
+      "ctx": "Email from facilities",
+      "setup": "Your team was moved to a temporary floor during building work. You asked facilities when you can move back.",
+      "lines": [
+        {
+          "who": "Hector",
+          "text": "No move-back date yet. The air quality report is due tomorrow, and I'll email you Wednesday morning either way."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "strategic-vagueness",
+      "why": "He says what he doesn't know, what it depends on, and when he'll tell you. There's a date and an owner.",
+      "line": "Thanks, that helps. I'll tell the team to plan around Wednesday's update."
+    },
+    {
+      "id": "office-09-s1",
+      "day": 9,
+      "type": "say",
+      "ctx": "Manager's desk, Tuesday",
+      "setup": "You place the weekly supply order on Fridays. Last month four orders needed rush shipping, about $240 in fees. Your manager watches the budget closely.",
+      "lines": [
+        {
+          "who": "Elena",
+          "text": "You said you had an idea about the supply order?"
+        }
+      ],
+      "ask": "One reason she cares about, and one fact.",
+      "secs": 15,
+      "model": [
+        "I'd suggest ordering on Wednesdays, because it would cut the rush fees. Last month we paid four of them, about $240.",
+        "Move the order to Wednesday. It would cut rush shipping, which cost us $240 last month."
+      ],
+      "note": "You could list three benefits. Pick the one that matters to her and stop there."
+    },
+    {
+      "id": "office-09-r1",
+      "day": 9,
+      "type": "reply",
+      "ctx": "Staff meeting, public works yard",
+      "setup": "You've proposed a sign-out sheet for the three pool vehicles. Last month there were three double bookings, and one meant a missed site inspection.",
+      "lines": [
+        {
+          "who": "Greg",
+          "text": "We've managed without a sheet for years. Why change it?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Well, it's more modern, people keep complaining, other departments do it, and it would look better in an audit.",
+          "tag": "Over-explains",
+          "why": "Four thin reasons. He can wave off the weakest, and the rest go with it."
+        },
+        {
+          "text": "I just feel like the current way isn't really working for people anymore.",
+          "tag": "Vague",
+          "why": "A feeling with no fact gives him nothing to weigh."
+        },
+        {
+          "text": "It stops double bookings. We had three last month, and one cost us a site inspection.",
+          "tag": "Clear and calm",
+          "why": "One reason he cares about, and one fact to back it."
+        }
+      ],
+      "best": 2,
+      "principle": "One reason that matters to the listener, with one fact, beats a list."
+    },
+    {
+      "id": "office-09-p1",
+      "day": 9,
+      "type": "spot",
+      "ctx": "Branch managers' video call",
+      "setup": "You manage operations at a bank branch. Headquarters wants every branch on a new lobby check-in system by June. An analyst presents the case.",
+      "lines": [
+        {
+          "who": "Derek",
+          "text": "Thanks for making time. Branches on the new system have cut wait times by as much as 35%, which is a great result. So we'd like your sign-off this week."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "cherry-picked",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "\"As much as\" is the best case. There's no typical figure, and no count of the branches behind it.",
+      "why": "A number feels like proof, and few people ask about the rest of the results.",
+      "move": "ask",
+      "line": "What's the typical change across the pilot branches, and how many branches is that?"
+    },
+    {
+      "id": "office-10-s1",
+      "day": 10,
+      "type": "say",
+      "ctx": "Manager's office, two minutes",
+      "setup": "You want the department to move from paper leave forms to the HR portal. You expect your manager to worry that long-serving staff won't use it.",
+      "lines": [
+        {
+          "who": "Tom",
+          "text": "Okay, two minutes. What's this about leave forms?"
+        }
+      ],
+      "ask": "Name the strongest objection, then answer it.",
+      "secs": 20,
+      "model": [
+        "I'd like us to move leave requests to the portal. The obvious worry is people won't use it. I'd keep paper alongside for one month.",
+        "The obvious worry is that some people won't switch. Here's how I'd handle it. Paper stays for a month, and I help anyone who asks."
+      ],
+      "note": "Raising a worry and leaving it open hurts your case. Name it only if you can answer it."
+    },
+    {
+      "id": "office-10-r1",
+      "day": 10,
+      "type": "reply",
+      "ctx": "Records office, Friday",
+      "setup": "You want to propose four ten-hour days for the records office team. The office manager's main concern will be counter coverage on Fridays.",
+      "lines": [
+        {
+          "who": "Andre",
+          "text": "Go ahead. What's the idea?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Four ten-hour days for the team. The obvious worry is Friday coverage. I'd stagger days off so two people are always on the counter.",
+          "tag": "Names it",
+          "why": "You raised his objection before he could, and answered it."
+        },
+        {
+          "text": "Four ten-hour days for the team. It would be great for morale, and I honestly can't think of a downside.",
+          "tag": "Dodges",
+          "why": "He can think of one. Skipping it makes the idea look unexamined."
+        },
+        {
+          "text": "Four ten-hour days. I know Fridays could be a problem, and I'm not sure what we'd do, but people really want it.",
+          "tag": "Vague",
+          "why": "The worry is on the table with no answer, which is worse than leaving it out."
+        }
+      ],
+      "best": 0,
+      "principle": "Name the strongest objection yourself, and answer it in the same breath."
+    },
+    {
+      "id": "office-10-p1",
+      "day": 10,
+      "type": "spot",
+      "ctx": "Call from the maintenance contractor",
+      "setup": "You manage facilities for a community clinic. The contractor who services the backup generator calls after this month's test.",
+      "lines": [
+        {
+          "who": "Pete",
+          "text": "The generator battery failed its load test twice this year. In an outage, the vaccine fridges hold for about four hours. A new battery is $1,900. Or I can retest next month. Your call."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "vague-fear",
+      "why": "The risk is specific, with test results and a price. He offers a cheaper option and leaves the choice to you.",
+      "line": "Thanks for laying that out. Send me the two test reports and I'll decide by Friday."
+    },
+    {
+      "id": "office-11-s1",
+      "day": 11,
+      "type": "say",
+      "ctx": "Finance manager's office",
+      "setup": "You want a shared purchasing card for the front office. The finance manager has seen your note and offers ten minutes.",
+      "lines": [
+        {
+          "who": "Claire",
+          "text": "I saw your note about a purchasing card. I've got ten minutes."
+        }
+      ],
+      "ask": "Ask before you pitch.",
+      "push": [
+        "Honestly? Receipts. Every card I've approved ended in a pile of missing ones at month end."
+      ],
+      "secs": 10,
+      "model": [
+        "Thanks. Before I walk you through it, what would make this a no for you?",
+        "Before I pitch anything, what's your biggest concern about a card like this?"
+      ],
+      "note": "After she answers, play it back: \"So the worry is missing receipts at month end. Is that right?\""
+    },
+    {
+      "id": "office-11-r1",
+      "day": 11,
+      "type": "reply",
+      "ctx": "School gym office",
+      "setup": "You're organizing a staff training day for the 9th. The gym is the only room that fits everyone. The athletic director decides who uses it.",
+      "lines": [
+        {
+          "who": "Malik",
+          "text": "You wanted to ask me something?"
+        }
+      ],
+      "options": [
+        {
+          "text": "We need the gym on the 9th. It's the only space that fits everyone, we'd be out by three, and we'd put every mat back.",
+          "tag": "Pitches too soon",
+          "why": "You argued your case before you knew what stands in his way."
+        },
+        {
+          "text": "So, the 9th is looking like a pretty busy day for space around here, huh?",
+          "tag": "Hints",
+          "why": "He has to guess the ask, and you learn nothing about his concerns."
+        },
+        {
+          "text": "I'm looking for a room for staff training on the 9th. Before I ask for the gym, what would make that hard for you?",
+          "tag": "Asks first",
+          "why": "You find out his real concern before you spend a word on yours."
+        }
+      ],
+      "best": 2,
+      "principle": "Ask what would make it a no, then build your request around the answer."
+    },
+    {
+      "id": "office-11-p1",
+      "day": 11,
+      "type": "spot",
+      "ctx": "Call with the property manager",
+      "setup": "Your warehouse lease says the landlord maintains the loading dock doors. One has been stuck for two weeks. You call the property manager again.",
+      "lines": [
+        {
+          "who": "Glenn",
+          "text": "Personally I'd fix it tomorrow. But ownership never signs off on this kind of thing. The best I can do is split the cost with you."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "absent-decider",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "tell": "The decider is someone you can't talk to. There's no process or date, and the only one asked to move is you.",
+      "why": "You give ground to the person in front of you, and there's nobody to make your case to.",
+      "move": "check",
+      "line": "Who at ownership approves repairs? I'd like to put the lease clause in front of them before we talk about splitting."
+    },
+    {
+      "id": "office-12-s1",
+      "day": 12,
+      "type": "say",
+      "ctx": "Weekly operations meeting",
+      "setup": "You are explaining what the carrier's new delivery window means for Tuesday's schedule. A colleague cuts in before you finish.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "The carrier's new window means receiving has to start at six, and that changes..."
+        },
+        {
+          "who": "Devon",
+          "text": "Right, so basically we need more people on the dock. Okay, what's next?"
+        }
+      ],
+      "ask": "Take the floor back and finish your point.",
+      "secs": 12,
+      "model": [
+        "I'd like to finish that thought. It changes Tuesday's schedule, and I need a decision on the six o'clock start.",
+        "One moment, Devon. The six o'clock start changes Tuesday's schedule, and that's the part I need decided today."
+      ],
+      "note": "No \"sorry\" and no wind-up. Say the line or his name, then finish the sentence you started."
+    },
+    {
+      "id": "office-12-r1",
+      "day": 12,
+      "type": "reply",
+      "ctx": "All-staff meeting, minute eight",
+      "setup": "The chair has just explained a new visitor sign-in policy. You aren't sure whether it covers contractors. The room is quiet.",
+      "lines": [
+        {
+          "who": "Imani",
+          "text": "Any questions on sign-in before we move on?"
+        }
+      ],
+      "options": [
+        {
+          "text": "No, nothing from me. I'll catch you afterward if I think of anything.",
+          "tag": "Dodges",
+          "why": "The question goes unasked, and speaking gets harder as the meeting goes on."
+        },
+        {
+          "text": "One question. Does sign-in apply to contractors, or only to staff and visitors?",
+          "tag": "Clear and calm",
+          "why": "No wind-up, a full sentence, and you've spoken in the first ten minutes."
+        },
+        {
+          "text": "Sorry, this is probably a silly question and maybe I missed it, but I was wondering about contractors?",
+          "tag": "Apologizes",
+          "why": "The apology tells the room the question is small before they've heard it."
+        }
+      ],
+      "best": 1,
+      "principle": "A question counts. Start with the question itself, not with an apology for asking."
+    },
+    {
+      "id": "office-12-p1",
+      "day": 12,
+      "type": "spot",
+      "ctx": "Budget meeting, hospital lab",
+      "setup": "The department head has proposed cutting the weekend courier run to save money. You start to raise a concern.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Before we decide, the weekend run is how the lab samples..."
+        },
+        {
+          "who": "Anita",
+          "text": "Noted, but we're short on time, and I think we're all on the same page here. Let's lock it in and go to item four."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "steamroll",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "The topic is closed mid-objection, and \"all on the same page\" replaces asking whether anyone disagrees.",
+      "why": "Momentum makes interrupting feel rude, so the concern goes unheard and the decision stands.",
+      "move": "hold",
+      "line": "Before we lock it in, I have one concern about the lab samples. It'll take thirty seconds."
+    },
+    {
+      "id": "office-13-s1",
+      "day": 13,
+      "type": "say",
+      "ctx": "Department meeting, Tuesday",
+      "setup": "You built the new patient intake checklist. Tanya ran its two-week trial at the front desk. She is giving the update to the director.",
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "So we rebuilt the intake checklist, and errors are down by half."
+        },
+        {
+          "who": "Raj",
+          "text": "Nice. Who do I ask about how it works?"
+        }
+      ],
+      "ask": "State your part plainly, and credit Tanya for hers.",
+      "secs": 12,
+      "model": [
+        "I built the checklist, and Tanya ran the two-week trial. Happy to walk you through either part.",
+        "That's me for the checklist itself. Tanya tested it at the front desk, and her trial numbers are solid."
+      ],
+      "note": "Plain facts, two names, no complaint about the \"we\". That's the whole move."
+    },
+    {
+      "id": "office-13-r1",
+      "day": 13,
+      "type": "reply",
+      "ctx": "Chat from your manager",
+      "setup": "You and Mateo reorganized the storeroom last week. You mapped the shelving and built the label system. Mateo moved the stock over two evenings.",
+      "lines": [
+        {
+          "who": "Lucia",
+          "text": "Can you send me a quick summary of the storeroom work for my monthly report?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Done Friday. I mapped the shelving and built the label system. Mateo moved the stock over two evenings. Mix-ups are down by a third.",
+          "tag": "Clear and calm",
+          "why": "Your part and his part, by name, with the result."
+        },
+        {
+          "text": "Thanks! It all went fine. It was a real team effort, and everyone pitched in.",
+          "tag": "Vague",
+          "why": "Nobody reading her report will know what you did, or what Mateo did."
+        },
+        {
+          "text": "Sure. Just so it's clear, I did most of it, whatever anyone else may tell you.",
+          "tag": "Accuses",
+          "why": "It claims credit by taking it from someone, and starts a fight nobody asked for."
+        }
+      ],
+      "best": 0,
+      "principle": "A recap that names who did what makes your work visible without taking anyone else's."
+    },
+    {
+      "id": "office-13-p1",
+      "day": 13,
+      "type": "spot",
+      "ctx": "Chat from a colleague",
+      "setup": "Last week you suggested staggering the lunch breaks so the phones stay covered. A colleague was at the team leads' meeting this morning. You were not.",
+      "lines": [
+        {
+          "who": "Dana",
+          "text": "I pitched the staggered lunches at leads today and forgot to say it was your idea. I've sent the group a note to fix that. Sorry."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "idea-taken",
+      "why": "It's an honest slip. She tells you herself, and she has already corrected it with the people who heard it.",
+      "line": "Thanks for telling me, and for fixing it. How did the leads take the idea?"
+    },
+    {
+      "id": "office-15-p1",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Email to accounts payable",
+      "setup": "You process supplier payments for a school district. An email arrives that looks like it's from your regular catering supplier. The payment run is on Friday.",
+      "lines": [
+        {
+          "who": "Email",
+          "text": "We've changed banks. Please update our details to the account below in time for Friday's run. No need to call to confirm, our phones are being switched over this week."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "impersonation",
+      "checks": [
+        "secrecy",
+        "speed"
+      ],
+      "tell": "New bank details by email, a payment date as the clock, and a reason not to call and check.",
+      "why": "It borrows a name you trust and steers you away from the one step that would catch it.",
+      "move": "check",
+      "line": "I'll call the number already in our vendor file before I change anything."
+    },
+    {
+      "id": "office-15-p2",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Meeting request from HR",
+      "setup": "An HR officer asks to meet you. A complaint has been made about someone else on your floor, and you were in the room that day.",
+      "lines": [
+        {
+          "who": "Keisha",
+          "text": "I need to ask you some questions as a witness. Please don't discuss it with coworkers while the case is open. You can bring a union rep, and the policy is attached."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "secrecy-demand",
+      "why": "The confidentiality has a stated limit and a written policy, and you're free to bring a rep or get advice.",
+      "line": "Understood. I'll read the policy first. Can we meet Thursday at ten?"
+    },
+    {
+      "id": "office-15-s1",
+      "day": 15,
+      "type": "say",
+      "ctx": "Chat from another department",
+      "setup": "You approve timesheets for your own team only. A manager from another department messages you on the last day of the pay period.",
+      "lines": [
+        {
+          "who": "Darius",
+          "text": "My approver's out. Can you approve my contractor's timesheet in the system? It's one click, and there's no need to loop in payroll."
+        }
+      ],
+      "ask": "Ask a question, and say what you'd check.",
+      "secs": 12,
+      "model": [
+        "Happy to look. Who usually approves these? I'll check with payroll on the right way and reply by noon.",
+        "I'd like to help. Is there a backup approver on your side? I'll ask payroll how they want it handled."
+      ],
+      "note": "You don't need a theory about him. Most likely he's in a hurry. The check is the same either way."
+    },
+    {
+      "id": "office-15-r1",
+      "day": 15,
+      "type": "reply",
+      "ctx": "Text to your work phone",
+      "setup": "A text arrives from a number you don't know. Your manager's name is Simone, and she is at a regional meeting today.",
+      "lines": [
+        {
+          "who": "Text message",
+          "text": "Hi, it's Simone on a new number, my phone died. Can you text me the staff contact sheet? I need it in ten minutes for the regional call."
+        }
+      ],
+      "options": [
+        {
+          "text": "Of course! Sending it to this number right now.",
+          "tag": "Gives in",
+          "why": "Home numbers for the whole staff went to a number nobody checked."
+        },
+        {
+          "text": "Nice try. This is obviously a scam, and I'm reporting this number.",
+          "tag": "Accuses",
+          "why": "If it really is Simone, that stings. You didn't need a verdict to stay safe."
+        },
+        {
+          "text": "Sure. I'll send it to your work email, or call your desk line first. Which is easier?",
+          "tag": "Checks",
+          "why": "It helps the real Simone and gives nothing to anyone else."
+        }
+      ],
+      "best": 2,
+      "principle": "You don't have to decide who is asking. Answer through a channel you already trust."
+    },
+    {
+      "id": "office-16-p1",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Supervisor's office · 3:40 pm",
+      "setup": "A team lead position on the night shift at your distribution center has opened. Your supervisor calls you in near the end of your shift.",
+      "lines": [
+        {
+          "who": "Walt",
+          "text": "The night lead job is yours if you want it. I need your answer before you clock out. If you have to sleep on it, I'll go to the next name."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "exploding-offer",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "The offer ends if you take one night to think, and no reason is given for the rush.",
+      "why": "A short fuse on a good offer keeps you from weighing the hours and the pay before you answer.",
+      "move": "ask",
+      "line": "I'm interested. What's driving today? If it can't wait until nine tomorrow, I'll have to pass."
+    },
+    {
+      "id": "office-16-p2",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Dock phone · 1:55 pm",
+      "setup": "You handle shipping paperwork at a warehouse. The carrier's dispatcher calls about today's pickup.",
+      "lines": [
+        {
+          "who": "Rhea",
+          "text": "The truck leaves your dock at 2:15 whether the pallets are on it or not. The driver's hours run out. Next pickup is Thursday. I need the bill of lading in ten minutes."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-deadline",
+      "why": "Blunt, and fair. The clock has a reason you can check, and she tells you what happens if you miss it.",
+      "line": "Understood. You'll have the bill of lading in five minutes."
+    },
+    {
+      "id": "office-16-s1",
+      "day": 16,
+      "type": "say",
+      "ctx": "Chat from finance",
+      "setup": "You want to move $2,000 between two cost centers this quarter. You still need your director's signature, and she is out until Thursday.",
+      "lines": [
+        {
+          "who": "Ravi",
+          "text": "If you want that budget transfer this quarter, I need the form by noon Wednesday."
+        }
+      ],
+      "ask": "Ask what's driving the date. Say what you'll do if it can't wait.",
+      "push": [
+        "The ledger locks Wednesday at five. After that it's next quarter."
+      ],
+      "secs": 12,
+      "model": [
+        "Thanks, Ravi. What's driving Wednesday noon? If I can't get the signature by then, I'll file it for next quarter.",
+        "Got it. What happens after noon Wednesday? My director's out until Thursday, so I may have to wait a quarter."
+      ],
+      "note": "A real clock survives the question. Once he gives you the reason, you can plan around it."
+    },
+    {
+      "id": "office-16-r1",
+      "day": 16,
+      "type": "reply",
+      "ctx": "Call with a training provider",
+      "setup": "You're booking a supervisor course for two team leads. Your manager approves training requests on Fridays. The provider's coordinator calls you on Tuesday.",
+      "lines": [
+        {
+          "who": "Gina",
+          "text": "There are only two seats left in the March group, and three other organizations are asking. Can I take a card number now to hold them?"
+        }
+      ],
+      "options": [
+        {
+          "text": "What happens if I confirm on Friday, once my manager approves? If the seats are gone by then, we'll take the next group.",
+          "tag": "Asks first",
+          "why": "Curious, and clear about what you'll do if the clock is real."
+        },
+        {
+          "text": "Oh. Okay, I don't want to lose them. Let me find the card, and we'll figure out approval after.",
+          "tag": "Gives in",
+          "why": "You spent money you weren't cleared to spend, on a shortage you couldn't check."
+        },
+        {
+          "text": "Two seats left and three people asking? Come on. That's what everybody says to get a card number.",
+          "tag": "Accuses",
+          "why": "The seats may really be short. Now it's harder to find out."
+        }
+      ],
+      "best": 0,
+      "principle": "Ask what's driving the date, and say what you'll do if it can't wait. A real shortage holds up to both."
+    },
+    {
+      "id": "office-17-p1",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Bank branch, before opening",
+      "setup": "You're a teller. Yesterday your cash drawer report had a small error you hadn't noticed. The head teller stops by your window.",
+      "lines": [
+        {
+          "who": "Joy",
+          "text": "Morning. I went ahead and fixed your drawer report yesterday, before the manager saw it. So you can take my Saturday opening this week, right?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "unasked-favor",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "A favor you didn't ask for comes with a price attached in the same breath, and \"before the manager saw it\" hints at what a no could cost.",
+      "why": "Kindness makes people want to give something back, even when they never asked for the favor.",
+      "move": "hold",
+      "line": "Thanks for catching the report. Saturday is a separate question, and my answer there is no."
+    },
+    {
+      "id": "office-17-p2",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Email from the AV installer",
+      "setup": "Last week you accepted a $1,400 quote, the lowest of three, to mount a projector in the training room. The installer visited the room yesterday.",
+      "lines": [
+        {
+          "who": "Miguel",
+          "text": "Now that we've seen the ceiling, the mount needs a different bracket and a longer cable run. That adds $260. Should I go ahead and order the parts?"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "low-ball",
+      "why": "You can't tell whether this could have been priced up front, or whether you can still walk away at no cost.",
+      "innocent": "The site visit turned up something nobody could have quoted, and you're free to cancel.",
+      "other": "The low quote won the job, and the extras were always going to follow.",
+      "move": "ask",
+      "line": "That's a different total. Could this have been quoted before, and can I cancel at no cost if $1,660 doesn't work?"
+    },
+    {
+      "id": "office-17-s1",
+      "day": 17,
+      "type": "say",
+      "ctx": "Chat from the group chair",
+      "setup": "On Tuesday you filled in as note-taker for one meeting of the space planning group. The chair messages you afterward.",
+      "lines": [
+        {
+          "who": "Nora",
+          "text": "Thanks for covering the minutes Tuesday. Could you take them for the rest of the quarter? It's only six more meetings."
+        }
+      ],
+      "ask": "Name what changed. Then give a clear answer or a time.",
+      "secs": 12,
+      "model": [
+        "Glad Tuesday helped. Six more meetings is a different ask from one, and that's a no from me.",
+        "One meeting was fine. The quarter is a different deal, so let me check my workload and tell you by Thursday."
+      ],
+      "note": "Ask yourself: would I have said yes to seven meetings on Tuesday? Judge the new ask on its own."
+    },
+    {
+      "id": "office-17-r1",
+      "day": 17,
+      "type": "reply",
+      "ctx": "Steering group, records project",
+      "setup": "You sit on the steering group for a new records system. Phase one ran four months late, and staff still keep paper copies. The project sponsor wants phase two approved.",
+      "lines": [
+        {
+          "who": "Stan",
+          "text": "We've put eight months and $40,000 into this. We can't walk away now. Can I count on your vote for phase two?"
+        }
+      ],
+      "options": [
+        {
+          "text": "True, we've come this far. It would be a waste to stop now. You have my vote.",
+          "tag": "Gives in",
+          "why": "The spent money decided it. Nobody asked whether phase two is worth buying."
+        },
+        {
+          "text": "That money is spent either way. Is phase two worth it on its own? I'd like to see that case before I vote.",
+          "tag": "Names it",
+          "why": "It separates what's gone from what's being asked for now, and sets a next step."
+        },
+        {
+          "text": "It's been a mess from day one. Whoever picked this system should be explaining that, not asking for more.",
+          "tag": "Attacks",
+          "why": "It reopens old blame and leaves the phase two question unanswered."
+        }
+      ],
+      "best": 1,
+      "principle": "What you've already put in is gone either way. Judge the next step as if it were offered fresh today."
+    },
+    {
+      "id": "office-18-p1",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Team channel, Thursday",
+      "setup": "Your team has been polled on a new shift pattern. You have not voted yet. The team lead posts in the channel.",
+      "lines": [
+        {
+          "who": "Tariq",
+          "text": "Poll so far: nine for the new pattern, three against. Comments are pinned. You're one of two still out. Vote before Friday noon if you want a say."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-consensus",
+      "why": "You can see the count, including the people against. He asks for your vote and doesn't assume it.",
+      "line": "Thanks for the nudge. I'll read the comments and vote by tomorrow morning."
+    },
+    {
+      "id": "office-18-p2",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Manager's office, floor plan",
+      "setup": "Your team has been discussing whether to give up its quiet room. Nothing has been decided. Your manager has the floor plan open.",
+      "lines": [
+        {
+          "who": "Wendy",
+          "text": "I'm finalizing the floor plan. For the quiet room, do you want it turned into hot desks or storage? I need to tell facilities which one by tomorrow."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "false-choice",
+      "checks": [
+        "exit",
+        "speed"
+      ],
+      "tell": "Two options are offered as the only ones. Keeping the room, which is still under discussion, has dropped off the list.",
+      "why": "Choosing between the two skips the question of whether to give up the room at all.",
+      "move": "ask",
+      "line": "What would keeping it as a quiet room look like? I'd like that on the list too."
+    },
+    {
+      "id": "office-18-s1",
+      "day": 18,
+      "type": "say",
+      "ctx": "Budget meeting, Thursday",
+      "setup": "You manage supplies for a hospital unit. Last year's supply budget was $21,000. The budget officer reads out next year's figures.",
+      "lines": [
+        {
+          "who": "Felix",
+          "text": "Your unit's supply budget for next year is $18,400. That's what the formula gives."
+        }
+      ],
+      "ask": "Ask for the source. One question, then wait.",
+      "secs": 10,
+      "model": [
+        "Thanks, Felix. How was that number worked out?",
+        "Can you walk me through the formula? I'd like to see which year's usage it's built on."
+      ],
+      "note": "One question, asked with interest, then silence. Let him fill it."
+    },
+    {
+      "id": "office-18-r1",
+      "day": 18,
+      "type": "reply",
+      "ctx": "Team leads' meeting",
+      "setup": "The leads are deciding whether to drop the Saturday help desk. Two leads have said nothing. You have a doubt about weekend callers.",
+      "lines": [
+        {
+          "who": "Amara",
+          "text": "I think everyone's comfortable with dropping Saturdays. Should we call it?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Sure, if everyone else is fine with it, I won't hold things up.",
+          "tag": "Gives in",
+          "why": "Nobody checked whether everyone is fine. Your doubt left the room with you."
+        },
+        {
+          "text": "Nobody's comfortable with it. You just haven't asked any of us.",
+          "tag": "Attacks",
+          "why": "It speaks for the quiet ones the same way she did, with heat added."
+        },
+        {
+          "text": "Before we call it, could we go around once? I'd like to hear any concerns, and I have one.",
+          "tag": "Asks first",
+          "why": "One calm question turns a guess about the room into a count."
+        }
+      ],
+      "best": 2,
+      "principle": "When you hear \"everyone agrees,\" ask to hear the concerns. A count is better than a guess."
+    },
+    {
+      "id": "office-19-p1",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Email from purchasing",
+      "setup": "In May the purchasing officer told you a new shredding contract needed three written quotes. You sent all three. He then asked for proof of insurance from each firm, and you sent that last week.",
+      "lines": [
+        {
+          "who": "Brent",
+          "text": "Thanks for these. To take it forward I'd also want a fourth quote and two references. Let's see how those look and go from there."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "moving-goalposts",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "tell": "You met the stated bar twice. A third one appears with no reason for the change, and \"go from there\" promises no end.",
+      "why": "Being nearly there keeps you going, so each new condition gets met without anyone asking why it was added.",
+      "move": "check",
+      "line": "In May the requirement was three quotes. What changed? Can we write down everything that's needed, so this is the last round?"
+    },
+    {
+      "id": "office-19-p2",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Mailroom counter",
+      "setup": "A client says the certified letters due out on the 12th never arrived. You tell the mailroom lead they weren't sent.",
+      "lines": [
+        {
+          "who": "Edith",
+          "text": "That's not right, and I'm a little stung. They went out on the 12th. Here are the tracking numbers. Check them, then tell me what's missing."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "darvo",
+      "why": "She denies it with details you can check, says how she feels in one clause, and stays on the letters.",
+      "line": "Fair enough. I said that before I'd checked. Let me look at the tracking and come back to you."
+    },
+    {
+      "id": "office-19-s1",
+      "day": 19,
+      "type": "say",
+      "ctx": "A colleague's desk",
+      "setup": "A supplier's invoice has waited 30 days for a colleague's approval, and a late fee starts Friday. You go to ask him about it.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "The supplier invoice is still waiting on your approval."
+        },
+        {
+          "who": "Hugo",
+          "text": "You want to talk about late? Your expense reports were late twice last quarter."
+        }
+      ],
+      "ask": "Don't defend yourself. Name one fact and come back to the invoice.",
+      "push": [
+        "I'm just saying, nobody's perfect around here."
+      ],
+      "secs": 12,
+      "model": [
+        "We can talk about my expense reports next. First, the invoice. It's waited 30 days, and the late fee starts Friday.",
+        "Happy to come back to that. Right now, the invoice needs your approval by Thursday to avoid the fee."
+      ],
+      "note": "He may be right about your reports. It's still a second topic. Finish the first one."
+    },
+    {
+      "id": "office-19-r1",
+      "day": 19,
+      "type": "reply",
+      "ctx": "Chat, Wednesday afternoon",
+      "setup": "Your colleague keeps the on-call list. Saturday has nobody on it, because last week's swap was never entered. You message her about it.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Saturday has nobody on call. Last week's swap didn't make it onto the list."
+        },
+        {
+          "who": "Tess",
+          "text": "If you'd reminded me, I wouldn't have missed it. You know how slammed I've been."
+        }
+      ],
+      "options": [
+        {
+          "text": "I can send a reminder next time. The update was still yours. How do we cover Saturday?",
+          "tag": "Holds",
+          "why": "No defense, one fact, and straight back to the gap on Saturday."
+        },
+        {
+          "text": "You're right, sorry, I should have reminded you. I'll just do the list updates myself from now on.",
+          "tag": "Apologizes",
+          "why": "You took the blame and the job, and Saturday still has nobody on call."
+        },
+        {
+          "text": "Don't put this on me. You never do what you say you'll do, and everyone knows it.",
+          "tag": "Attacks",
+          "why": "Now it's a fight about her character, and nobody is covering Saturday."
+        }
+      ],
+      "best": 0,
+      "principle": "Skip the defense. Name one fact, then go back to the thing that needs fixing."
+    },
+    {
+      "id": "office-20-s1",
+      "day": 20,
+      "type": "say",
+      "ctx": "Lunch with a work friend",
+      "setup": "You and Leah have shared a desk pod for three years. On Tuesday she posted your half-finished draft in the team channel. At lunch she notices you're quiet.",
+      "lines": [
+        {
+          "who": "Leah",
+          "text": "You've been quiet today. Is everything okay with us?"
+        }
+      ],
+      "ask": "Say what happened, what you'd like, and ask for her side.",
+      "secs": 15,
+      "model": [
+        "When my draft went into the channel Tuesday, I felt exposed. I'd like to post my own. How did you see it?",
+        "I was thrown when my draft was shared before it was done. I'd like you to ask me first. What was going on for you?"
+      ],
+      "note": "Describe Tuesday, not Leah. She may have thought she was helping you meet the deadline."
+    },
+    {
+      "id": "office-20-r1",
+      "day": 20,
+      "type": "reply",
+      "ctx": "Coffee with your mentor",
+      "setup": "Joan trained you, and you count her as a friend. In Monday's meeting a question about the shift schedule was put to you, and she answered it. You asked her for coffee.",
+      "lines": [
+        {
+          "who": "Joan",
+          "text": "So, you wanted to talk. What's on your mind?"
+        }
+      ],
+      "options": [
+        {
+          "text": "You always talk over me in meetings. It's like you don't think I can do the job on my own.",
+          "tag": "Accuses",
+          "why": "\"Always\" and a guess at her motive. She has to defend herself, and Monday gets lost."
+        },
+        {
+          "text": "When the scheduling question came to me Monday and you answered, I felt sidelined. I'd like to answer my own. How did you see it?",
+          "tag": "Clear and calm",
+          "why": "One event, one feeling, one request, and room for her side."
+        },
+        {
+          "text": "Oh, it's nothing really. Meetings have just felt like a lot lately, that's all. How are things with you?",
+          "tag": "Hints",
+          "why": "She can't change something she hasn't been told about."
+        }
+      ],
+      "best": 1,
+      "principle": "Describe the event, say what you'd like, and ask how they saw it."
+    },
+    {
+      "id": "office-20-p1",
+      "day": 20,
+      "type": "spot",
+      "ctx": "Walking out of a meeting",
+      "setup": "A colleague you've worked beside for eight years proposed a new filing process in the staff meeting. You said you had doubts about the timing. She catches up with you.",
+      "lines": [
+        {
+          "who": "Mona",
+          "text": "I thought you'd have my back in there. It was hard standing up there on my own."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "loyalty-test",
+      "why": "You can't tell whether she's sharing a real hurt or making your agreement the price of the friendship.",
+      "innocent": "She felt alone in the room and is telling you so.",
+      "other": "Backing her ideas in public is being made the test of loyalty.",
+      "move": "ask",
+      "line": "I can hear that hurt. I'm on your side, and I still have doubts. What were you hoping I'd say?"
+    },
+    {
+      "id": "office-21-p1",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Your desk, Monday morning",
+      "setup": "A new cross-site inventory audit needs a lead. A senior colleague from the director's office stops by your desk.",
+      "lines": [
+        {
+          "who": "Vince",
+          "text": "I spoke with the director, and she'd really like you to lead this. I'd rather not bother her with questions, she has a lot on her plate. Can I tell her it's a yes?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "borrowed-authority",
+      "checks": [
+        "secrecy",
+        "fog"
+      ],
+      "tell": "A senior name stands in for the reason, and you're steered away from asking her yourself.",
+      "why": "People defer to rank. If you can't check with the source, the name does all the work.",
+      "move": "check",
+      "line": "I'm glad she thought of me. I'll confirm the scope with her directly and give you an answer tomorrow."
+    },
+    {
+      "id": "office-21-p2",
+      "day": 21,
+      "type": "spot",
+      "ctx": "One-on-one, Thursday",
+      "setup": "You've told your manager you'd like to step off the process improvement working group. You've been on it for a year.",
+      "lines": [
+        {
+          "who": "Curtis",
+          "text": "You've put a year into that group. It seems a shame to step off right before the final report."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "sunk-cost",
+      "why": "You can't tell whether he's weighing what's left for you, or using the year already spent as the reason to stay.",
+      "innocent": "The last stretch is short, and the report would carry your name.",
+      "other": "The year you've spent is the argument, whatever the next months hold.",
+      "move": "ask",
+      "line": "Fair point. What's left before the report, and how much of it would be mine?"
+    },
+    {
+      "id": "office-21-s1",
+      "day": 21,
+      "type": "say",
+      "ctx": "Call from the loading dock",
+      "setup": "Forty chairs have just arrived for the training rooms. A colleague calls you from the dock.",
+      "lines": [
+        {
+          "who": "Otis",
+          "text": "Can you sign the delivery receipt for the chairs? The driver's waiting, and I haven't had time to count them."
+        }
+      ],
+      "ask": "Give the innocent reading a chance, and still protect your answer.",
+      "secs": 12,
+      "model": [
+        "Sounds like a rush down there. I'll sign once they're counted. Want me to come and count with you now?",
+        "I can sign for what we've counted. Can the driver give us ten minutes? I'll come down."
+      ],
+      "note": "He's probably just short of time. You can help him and still not sign for chairs nobody counted."
+    },
+    {
+      "id": "office-21-r1",
+      "day": 21,
+      "type": "reply",
+      "ctx": "Renewal call, software vendor",
+      "setup": "You're renewing your office's scheduling software. You asked the account rep whether you should move up to the premium tier.",
+      "lines": [
+        {
+          "who": "Abby",
+          "text": "Honestly, no. You'd be paying for forty seats and using twelve. Stay on the basic plan. I'd rather keep you as a customer than sell you that."
+        }
+      ],
+      "options": [
+        {
+          "text": "What's the catch? Nobody talks a customer out of spending more money.",
+          "tag": "Accuses",
+          "why": "A straight answer got treated as a trick, with nothing in her words to support that."
+        },
+        {
+          "text": "Thanks. You clearly have our interests at heart, so just renew whatever you think is best.",
+          "tag": "Gives in",
+          "why": "One honest answer isn't a reason to hand over the whole decision."
+        },
+        {
+          "text": "Thanks for being straight with me. Can you send the basic plan terms in writing?",
+          "tag": "Checks",
+          "why": "It thanks her for the honesty and still gets the terms on paper."
+        }
+      ],
+      "best": 2,
+      "principle": "Most people are straight with you most of the time. Say thanks, and keep your usual checks."
+    },
+    {
+      "id": "office-22-s1",
+      "day": 22,
+      "type": "say",
+      "ctx": "Break room microwave",
+      "setup": "A colleague in admissions builds the monthly dashboard everyone admires. You'd like to learn how. You've been putting off asking.",
+      "lines": [
+        {
+          "who": "Sonia",
+          "text": "Hey, how are things over in records?"
+        }
+      ],
+      "ask": "Ask in one sentence. Make a no easy.",
+      "secs": 10,
+      "model": [
+        "Good, thanks. Would you be open to showing me how you build the monthly dashboard? Twenty minutes, and it's fine if not.",
+        "Pretty good. Could I get twenty minutes sometime to see how you build the monthly dashboard? No problem if you can't."
+      ],
+      "note": "The goal is the ask, not the yes. If she says no, thank her. You've still done the rep."
+    },
+    {
+      "id": "office-22-r1",
+      "day": 22,
+      "type": "reply",
+      "ctx": "End of your one-on-one",
+      "setup": "There's a one-day spreadsheet course in May that costs $180. The team has a training budget. Your manager is wrapping up your one-on-one.",
+      "lines": [
+        {
+          "who": "Nate",
+          "text": "Anything else from your side?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Yes. Would you be open to me taking the spreadsheet course in May? It's $180 from the training budget. It's fine if not.",
+          "tag": "Clear and calm",
+          "why": "One sentence for the ask, the cost stated, and a real way to say no."
+        },
+        {
+          "text": "Not really. Well, a few people have done that spreadsheet course. I hear it's pretty good.",
+          "tag": "Hints",
+          "why": "He'd have to guess that this was a request, so there's nothing to say yes to."
+        },
+        {
+          "text": "I really need that spreadsheet course. Everyone else on the team has had training this year, so it's only fair that I get mine too.",
+          "tag": "Pressures",
+          "why": "It leans on fairness and a crowd instead of asking, and makes a no costly."
+        }
+      ],
+      "best": 0,
+      "principle": "Ask in one sentence, name the cost, and mean it when you say a no is fine."
+    },
+    {
+      "id": "office-22-p1",
+      "day": 22,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft chat to a coworker",
+      "setup": "You'd like next Friday off for a long weekend. Nothing depends on it. You're about to message a coworker who works the same desk.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Can you take my Friday shift? I have a family thing I can't move, and you're the only one I can ask."
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "true",
+        "free"
+      ],
+      "tell": "The family thing is invented, and \"the only one I can ask\" makes a no feel like letting you down.",
+      "why": "It may get the swap. It also makes a no hard to give, and it rests on a story you'd have to keep up.",
+      "line": "Would you be open to taking my Friday shift? I'd like a long weekend, and I'd cover one of yours. It's fine if not."
+    },
+    {
+      "id": "office-23-s1",
+      "day": 23,
+      "type": "say",
+      "ctx": "Nurses' station, quiet moment",
+      "setup": "You're thinking of redesigning the unit's supply request form. Before you change anything, you ask for five minutes with a charge nurse who uses it.",
+      "lines": [
+        {
+          "who": "Lila",
+          "text": "Sure, I've got five minutes. What do you want to know?"
+        }
+      ],
+      "ask": "Ask about the last time. No pitch.",
+      "push": [
+        "It was fine, I guess. In the end I just called the stockroom."
+      ],
+      "secs": 10,
+      "model": [
+        "Tell me about the last time you ordered supplies. What did you do first?",
+        "Walk me through your last supply order, starting from when you noticed you were running low."
+      ],
+      "note": "Follow the detail she gives you: \"What made you call the stockroom?\" It tells you more than her opinion of the form."
+    },
+    {
+      "id": "office-23-r1",
+      "day": 23,
+      "type": "reply",
+      "ctx": "School front office",
+      "setup": "You run a school's front office. Early pickups often take ten minutes at the counter. You have an idea for a sign-out app. First you talk to a parent who picks up weekly.",
+      "lines": [
+        {
+          "who": "Reggie",
+          "text": "Sure, I've got a few minutes. What's this about?"
+        }
+      ],
+      "options": [
+        {
+          "text": "I'm setting up a sign-out app. You'd tap a button from the car and your child would be waiting. Would you use that?",
+          "tag": "Pitches too soon",
+          "why": "He'll likely say \"sure\" to be polite, and you learn nothing about what happens now."
+        },
+        {
+          "text": "I'm trying to understand how early pickup goes for parents. Tell me about the last time you picked up early.",
+          "tag": "Asks first",
+          "why": "It asks about something that happened, which he can answer with facts."
+        },
+        {
+          "text": "Do you think early pickup could be better in general? What would your ideal setup look like?",
+          "tag": "Vague",
+          "why": "Opinions and wishes are easy to give and hard to rely on."
+        }
+      ],
+      "best": 1,
+      "principle": "Ask what they did the last time, not what they think or what they would do."
+    },
+    {
+      "id": "office-23-p1",
+      "day": 23,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft email to a colleague",
+      "setup": "You're writing a proposal on room bookings, due on the 30th. A colleague in the dean's office has booked the boardroom more than anyone this year.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "You've booked the boardroom more than anyone this year, so you know where it goes wrong. Could I ask you about the last time, for ten minutes this week? My proposal is due the 30th."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "flattery-ask",
+      "why": "The compliment is a fact and the reason you chose her. The date is real, the time is named, and a no is easy.",
+      "line": "Could I ask you about the last time you booked the boardroom? Ten minutes this week, and it's fine if not."
+    },
+    {
+      "id": "office-24-s1",
+      "day": 24,
+      "type": "say",
+      "ctx": "Renewal call, cleaning contract",
+      "setup": "Your cleaning contract is $2,000 a month. Before this call you got two outside quotes, $2,080 and $2,150. Your target is $2,100, and your walk-away point is $2,200.",
+      "lines": [
+        {
+          "who": "Cora",
+          "text": "With labor costs where they are, the renewal comes in at $2,440 a month."
+        }
+      ],
+      "ask": "Say your number, one reason, then stop.",
+      "push": [
+        "I could maybe do $2,350, but that's really my floor."
+      ],
+      "secs": 10,
+      "model": [
+        "We're a long way apart. I'm at $2,100, because the two other quotes I have are right around there.",
+        "That's well above where I am. I can sign at $2,100. That's in line with my other two bids."
+      ],
+      "note": "After the number, stop. If she comes down, repeat your number once before you move at all."
+    },
+    {
+      "id": "office-24-r1",
+      "day": 24,
+      "type": "reply",
+      "ctx": "Budget review with finance",
+      "setup": "Your team's two label printers are failing. Replacements cost $1,150 each. The finance officer is going down her list of requests.",
+      "lines": [
+        {
+          "who": "Kate",
+          "text": "Label printers for the mailroom. How much do you need?"
+        }
+      ],
+      "options": [
+        {
+          "text": "I need $2,300. That's two printers at $1,150 each.",
+          "tag": "Clear and calm",
+          "why": "The number, one reason, and then silence."
+        },
+        {
+          "text": "Whatever you can spare, really. Anything at all would be a help.",
+          "tag": "Vague",
+          "why": "With no number from you, the number will be hers."
+        },
+        {
+          "text": "About $2,300, but I know that's a lot, so maybe just one, or refurbished ones. Whatever works.",
+          "tag": "Over-explains",
+          "why": "You cut your own request twice before she said a word."
+        }
+      ],
+      "best": 0,
+      "principle": "Say the number, give one reason, and let the other person speak next."
+    },
+    {
+      "id": "office-24-p1",
+      "day": 24,
+      "type": "spot",
+      "ctx": "Call from a staffing agency",
+      "setup": "You need a front desk temp for a month. You have two written quotes, at $31 and $34 an hour. A third agency calls back.",
+      "lines": [
+        {
+          "who": "Tara",
+          "text": "Thanks for your patience. For front desk coverage we'd be at $58 an hour. That's the going rate for someone good, and I can only hold her until the end of today."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "extreme-anchor",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "The opening number is far above both of your quotes, \"the going rate\" has nothing behind it, and the end-of-day hold hurries you past checking.",
+      "why": "The first number pulls the later ones toward it, so a small cut from $58 starts to feel like a win.",
+      "move": "hold",
+      "line": "We're a long way apart. I have two written quotes at $31 and $34, so that's where I am."
+    },
+    {
+      "id": "office-25-s1",
+      "day": 25,
+      "type": "say",
+      "ctx": "Manager's doorway, Monday",
+      "setup": "You're rebuilding the staff schedule and preparing for the March audit. Your manager stops you as you pass her door.",
+      "lines": [
+        {
+          "who": "Iris",
+          "text": "Pat leaves on Friday, so I need you to take over the monthly card reconciliation."
+        }
+      ],
+      "ask": "Trade instead of giving.",
+      "push": [
+        "Can't you just fit it in around the other two?"
+      ],
+      "secs": 12,
+      "model": [
+        "Glad to look at it. If I take this on, what should move, the schedule rebuild or the audit prep?",
+        "If you move the schedule rebuild to April, then I can start the reconciliation on Monday."
+      ],
+      "note": "With a boss, a trade is safer than a flat no. It hands her the choice of what waits."
+    },
+    {
+      "id": "office-25-r1",
+      "day": 25,
+      "type": "reply",
+      "ctx": "Chat from another department",
+      "setup": "Your team runs the in-house print room on a five-day turnaround. Another department has ordered 300 training binders and sent only part of the content.",
+      "lines": [
+        {
+          "who": "Jamal",
+          "text": "Any chance we could have the binders Wednesday instead of Friday? The training got moved up."
+        }
+      ],
+      "options": [
+        {
+          "text": "Okay. We'll squeeze it in somehow, even if it means staying late.",
+          "tag": "Gives in",
+          "why": "You paid for his date change with your team's evenings and got nothing back."
+        },
+        {
+          "text": "No. Five days is the turnaround. That's the policy, and it applies to everyone.",
+          "tag": "Too blunt",
+          "why": "It's a fair rule, and it shuts the door on a deal that could work for both."
+        },
+        {
+          "text": "If you send the final files by noon today, then I can do Wednesday.",
+          "tag": "Trades",
+          "why": "He gets his date, and you get the thing that makes it possible."
+        }
+      ],
+      "best": 2,
+      "principle": "Before you give something, ask what would make it easy to give, and trade for that."
+    },
+    {
+      "id": "office-25-p1",
+      "day": 25,
+      "type": "spot",
+      "ctx": "Chat from your manager",
+      "setup": "Your manager asked you to cover the switchboard for all six weeks of a colleague's leave. You said you couldn't, with quarter-end coming. An hour later she writes again.",
+      "lines": [
+        {
+          "who": "Zoe",
+          "text": "Thanks, that makes sense with quarter-end! Could you do just Monday mornings? It's three hours a week, and I'd take the mail run off you those days. Say so if that still doesn't work."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "door-in-face",
+      "why": "She cut the ask after hearing your limit, named the cost, offered something in return, and left room for a no.",
+      "line": "That works. Monday mornings, with the mail run off my list those days. I'll start next week."
+    },
+    {
+      "id": "office-26-s1",
+      "day": 26,
+      "type": "say",
+      "ctx": "Operations meeting, one minute",
+      "setup": "Only one person in your office can run payroll entry. When she was out for three days in March, forty paychecks went out late. You want two more people trained.",
+      "lines": [
+        {
+          "who": "Faye",
+          "text": "You wanted a minute on payroll. Go ahead."
+        }
+      ],
+      "ask": "Point first. Use a contrast, a list of three or a short story. End with an ask.",
+      "secs": 60,
+      "model": [
+        "I'd like to cross-train two people on payroll entry. Right now it all rests on one person. In March she was out for three days, and forty paychecks went out late. With two backups, one absence changes nothing. It takes three things: two volunteers, four hours of shadowing each, and a one-page checklist. Can I have your okay to start the shadowing next week?",
+        "We need two more people who can run payroll entry. In March, one person was out for three days, and forty people were paid late. Today we have one person and no backup. I'm proposing two backups and a checklist. The cost is eight hours of shadowing in total. I'd like your approval today, so we can start before the April run."
+      ],
+      "note": "The contrast does the work: one person now, two backups after. Keep the ask to one yes-or-no question."
+    },
+    {
+      "id": "office-26-r1",
+      "day": 26,
+      "type": "reply",
+      "ctx": "Facilities committee, food bank",
+      "setup": "The freezer at your food bank failed three times last summer. Each time, a week of donated food was thrown out. A new compressor costs $2,800. You have one minute.",
+      "lines": [
+        {
+          "who": "Dale",
+          "text": "Next, the request from the warehouse. One minute, please."
+        }
+      ],
+      "options": [
+        {
+          "text": "Some background first. The freezer went in back in 2009, and over the years we've had a range of issues that maintenance has looked at several times.",
+          "tag": "Buries the point",
+          "why": "Half the minute is gone, and nobody knows what you want."
+        },
+        {
+          "text": "I'm asking for $2,800 for a new freezer compressor. It failed three times last summer, and each time we threw out a week of donated food. Can you approve it today?",
+          "tag": "Point first",
+          "why": "The ask leads, one picture makes the case, and it ends with a question they can answer."
+        },
+        {
+          "text": "If this isn't approved today and it fails again, that's on this committee. Every other food bank replaced theirs years ago.",
+          "tag": "Pressures",
+          "why": "A blame warning and a claim about other food banks. You can't back up either one."
+        }
+      ],
+      "best": 1,
+      "principle": "Put the ask in the first sentence, give one picture they'll remember, and end with a clear question."
+    },
+    {
+      "id": "office-26-p1",
+      "day": 26,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft pitch, opening lines",
+      "setup": "You're drafting a pitch to move purchase requests to an online form. Two of nine departments use it now, and their approval times fell by half. The software quote is good for 60 days.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Every other department has already moved to the online form. If we don't decide today, we lose the price."
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "true",
+        "free"
+      ],
+      "tell": "Two of nine isn't every department, and the quote runs 60 days, not until today.",
+      "why": "An invented crowd and clock take away the room's chance to weigh it. The true version is strong enough to stand.",
+      "line": "Two departments already use it, and their approval times fell by half. The quote is good for 60 days. I'd like a decision this month."
+    },
+    {
+      "id": "office-27-s1",
+      "day": 27,
+      "type": "say",
+      "ctx": "Twenty minutes with your manager",
+      "setup": "You asked for 20 minutes to talk about moving up to senior coordinator. Your manager likes your work and is careful about promises.",
+      "lines": [
+        {
+          "who": "Mario",
+          "text": "So, next steps. Honestly, just keep doing what you're doing, and it'll come."
+        }
+      ],
+      "ask": "Don't accept the vague answer. Ask for criteria, a date or who decides.",
+      "push": [
+        "Budgets are tight this year.",
+        "It's not really my call."
+      ],
+      "secs": 45,
+      "model": [
+        "I'm glad it's going well. I'd like to be specific. What are the two or three things you'd need to see from me for senior coordinator? And when is the next review? I'll send you a short recap after this, so we're working from the same list.",
+        "Thanks, that's good to hear. To make it concrete: what would you need to see from me, who makes the decision, and when? If it isn't your call, I'd like to know whose it is. Can we write the list down today and check in on it in June?"
+      ],
+      "note": "\"Tight budgets\" and \"not my call\" are openings, not endings. Ask when budgets are set, and who does decide."
+    },
+    {
+      "id": "office-27-r1",
+      "day": 27,
+      "type": "reply",
+      "ctx": "Chat with your manager",
+      "setup": "You've decided to ask about the senior coordinator level. You message your manager to ask for 20 minutes this week. She replies within a minute.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Could I get 20 minutes with you this week?"
+        },
+        {
+          "who": "Tina",
+          "text": "Sure. What's it about?"
+        }
+      ],
+      "options": [
+        {
+          "text": "The senior coordinator level. I'd like to hear what you'd need to see from me, and when the next review is.",
+          "tag": "Point first",
+          "why": "She knows the topic and can come ready with real answers."
+        },
+        {
+          "text": "Oh, nothing big. Just a general catch-up on how things are going.",
+          "tag": "Hints",
+          "why": "She'll prepare for a chat, and the real question has no place on the agenda."
+        },
+        {
+          "text": "Sorry, I know you're busy. It's not urgent. I've just been wondering about maybe moving up at some point, if that's even possible.",
+          "tag": "Apologizes",
+          "why": "The ask is in there, wrapped in four ways of taking it back."
+        }
+      ],
+      "best": 0,
+      "principle": "Say what the meeting is for when you ask for it, so both of you can prepare."
+    },
+    {
+      "id": "office-27-p1",
+      "day": 27,
+      "type": "spot",
+      "ctx": "Manager's office, Friday",
+      "setup": "Scheduling for the east wing has had no owner since a colleague left. Your manager asks you to stay for a minute after the team meeting.",
+      "lines": [
+        {
+          "who": "Pam",
+          "text": "I'd like you to take on east wing scheduling for now. A coordinator position is likely to open in the fall, and you'd be well placed for it."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "dangling-carrot",
+      "why": "You can't tell whether the fall position is approved and open to you, or a hope offered in place of anything firm.",
+      "innocent": "A position really is planned, and she's telling you early so you can get ready.",
+      "other": "The position is a maybe, and it's being used to get extra work done now.",
+      "move": "ask",
+      "line": "I'm interested. Is the position approved, when would it post, and what would you need to see from me?"
+    }
+  ],
+  "missions": {
+    "1": "Count every request that reaches you at work today, by email, chat, phone or at your desk, and change nothing.",
+    "2": "Use the pause line once on a small work request, such as a meeting invite, a form to review or a favor asked in chat.",
+    "3": "Before one ordinary chat with a coworker, note what you expect, learn one thing about what they're working on, and then note what happened.",
+    "4": "Turn down one small thing at work in one sentence: an optional meeting, a supplier webinar, a committee or a lunch order.",
+    "5": "When a coworker or supplier pushes once after your no or your pause, repeat it in nearly the same words, or run the push ladder aloud if nobody pushes.",
+    "6": "Send one reopening message about something small at work, like a yes you gave too fast or a point you didn't make in a meeting.",
+    "7": "Call or message a work friend and ask two follow-up questions about something they're dealing with this week.",
+    "8": "Send one real work message, an email, a chat or a request form, with the ask or the answer in the first sentence.",
+    "9": "Make one suggestion about a process, a schedule or a supply order, with one reason the listener cares about and one example.",
+    "10": "In one work message or meeting, name the downside of your own suggestion before anyone else does, and say how you'd handle it.",
+    "11": "Ask one coworker, manager or supplier, \"What's your biggest concern about this?\" and repeat their answer back before you reply.",
+    "12": "Say one thing in the first ten minutes of a meeting, a call or a team chat thread, and remember that a question counts.",
+    "13": "Credit one coworker by name where others will see it, and send one recap of finished work that says what you did.",
+    "14": "Tell one coworker, by message or in person, one specific thing they did that helped you.",
+    "15": "Run the five checks on one real request from your inbox, such as a supplier offer or a forwarded ask, and write down the most innocent explanation too.",
+    "16": "Ask once what's driving a date at work, or leave one \"limited time\" supplier offer alone for 24 hours.",
+    "17": "Find the full price and the cancel terms of one subscription, service contract or standing commitment, and ask whether you'd agree to it today.",
+    "18": "Politely ask one question at work: how a number was worked out, who had concerns, or what a third option would be.",
+    "19": "Write a five-line factual recap of one work conversation, with what was decided, who does what and by when, then send it or keep it.",
+    "20": "Tell a coworker you trust one specific thing you appreciate, and state one small preference about how the two of you work together.",
+    "21": "Write down three people at work who were straightforward with you this week, and thank one of them.",
+    "22": "Make one small ask at work, such as ten minutes of someone's time or a look at their template, and write your guess of the answer first.",
+    "23": "Spend ten minutes with one person who uses something you run, a form, a schedule or a report, asking about the last time they used it, with no pitch.",
+    "24": "Write the one-page card for one real number, a budget request, a supplier price or your pay, with a target, a walk-away point and two outside numbers.",
+    "25": "Answer one work request with a trade or with two options instead of a plain yes.",
+    "26": "Give your sixty seconds to one coworker or friend, then ask, \"What did you take from that?\"",
+    "27": "Send your manager the invitation for 20 minutes on what the next step looks like and what they'd need to see from you.",
+    "28": "Tell one coworker or friend what you're working on next, and give them the date to ask you about it."
+  },
+  "roleplays": [
+    {
+      "id": "office-rp1",
+      "title": "Training the temp at month-end",
+      "fromDay": 5,
+      "scene": "The office kitchen on Thursday afternoon. Month-end close starts Monday.",
+      "them": "Monique, a warm, stretched office manager",
+      "want": "wants you to train the new temp every morning next week",
+      "you": "You have already decided to say no for next week, or to offer one morning the week after.",
+      "pushes": [
+        "surprise that you'd say no",
+        "a compliment: \"you explain things better than anyone\"",
+        "\"it's only mornings\"",
+        "\"I already told the agency you'd do it\""
+      ],
+      "yield": "you state your answer calmly twice in nearly the same words, or offer a trade she could live with",
+      "checks": [
+        "Did I put my answer in the first sentence?",
+        "Did I add a new reason when pushed?",
+        "Did I apologize more than once?"
+      ]
+    },
+    {
+      "id": "office-rp2",
+      "title": "The lunch for eighty",
+      "fromDay": 6,
+      "scene": "The HR coordinator's desk, the morning after a hallway conversation.",
+      "them": "Trevor, an upbeat HR coordinator who was relieved when you said yes yesterday",
+      "want": "wants you to keep running the whole staff appreciation lunch",
+      "you": "Yesterday you agreed too fast. You've come back to change your answer: you can book the caterer, but you can't run the event.",
+      "pushes": [
+        "\"but you said yes\"",
+        "\"I've already told the director\"",
+        "\"who else am I going to get?\"",
+        "\"it's barely any work\""
+      ],
+      "yield": "you restate the new answer plainly and say what you can still do",
+      "checks": [
+        "Did I go back plainly, without a long apology?",
+        "Did I say what I can do?",
+        "Did I end with a clear new answer?"
+      ]
+    },
+    {
+      "id": "office-rp3",
+      "title": "One minute with the operations director",
+      "fromDay": 10,
+      "scene": "The director's office. You asked for five minutes to propose one shared tracking sheet for building repair requests.",
+      "them": "Marta, a careful operations director who is polite and not convinced",
+      "want": "wants to know what it costs, what could go wrong, and why it can't wait",
+      "you": "You give your idea in about a minute, then answer her three questions one at a time.",
+      "pushes": [
+        "a question about cost or effort",
+        "a question about what could go wrong",
+        "\"why now?\"",
+        "\"I'm not sure I see the problem\""
+      ],
+      "yield": "you name the strongest objection yourself and answer it, then make a clear ask",
+      "checks": [
+        "Was my ask in the first sentence?",
+        "Did I give a reason that matters to her?",
+        "Did I name the main objection and answer it?"
+      ]
+    },
+    {
+      "id": "office-rp4",
+      "title": "\"What we did\" in the staff meeting",
+      "fromDay": 13,
+      "scene": "The weekly staff meeting. A colleague is presenting the overtime tracker you built.",
+      "them": "Russ, a confident colleague who says \"we\" a lot and tends to keep talking",
+      "want": "wants to finish his update and move to the next item",
+      "you": "You built the tracker, and he entered the data. You want your part on the record, without a fight.",
+      "pushes": [
+        "talks over your first words",
+        "\"it was a team effort\"",
+        "\"let's not get into who did what\"",
+        "moves on to the next item"
+      ],
+      "yield": "you finish your sentence, state your part plainly and credit him by name for his",
+      "checks": [
+        "Did I finish my sentence after being cut off?",
+        "Did I state my part plainly?",
+        "Did I credit him for his part without accusing him?"
+      ]
+    },
+    {
+      "id": "office-rp5",
+      "title": "The copier offer that ends Friday",
+      "fromDay": 16,
+      "scene": "A phone call on Wednesday. A second quote from another supplier is due next Tuesday.",
+      "them": "Colleen, a friendly account manager for an office equipment supplier",
+      "want": "wants you to sign a five-year copier lease by Friday to keep a discount",
+      "you": "You want to know what's driving Friday, and you're ready to pass if it can't wait until Tuesday.",
+      "pushes": [
+        "\"the promotion ends Friday\"",
+        "\"my manager approved this price just for you\"",
+        "\"prices go up next quarter\"",
+        "an offer to email the contract right now"
+      ],
+      "yield": "you ask what's driving the date and say what you'll do if it can't wait",
+      "checks": [
+        "Did I ask what's driving the date?",
+        "Did I say what I'll do if it can't wait?",
+        "Did I stay curious instead of accusing?"
+      ]
+    },
+    {
+      "id": "office-rp6",
+      "title": "The weekly report nobody budgeted for",
+      "fromDay": 25,
+      "scene": "A video call between two departments. Your team already sends them a monthly report.",
+      "them": "Nadia, a brisk, friendly department head from another team",
+      "want": "wants a weekly report and a two-day turnaround, with nothing else changing",
+      "you": "You're willing to help if something moves: a deadline, the scope, or who enters the data.",
+      "pushes": [
+        "\"it's a small thing\"",
+        "\"you did it for the other team\"",
+        "one more extra right after you agree",
+        "\"can't you just fit it in?\""
+      ],
+      "yield": "you offer a trade in \"If you..., then I...\" form, or two options to choose from",
+      "checks": [
+        "Did I trade instead of giving?",
+        "Did I use \"If you..., then I...\"?",
+        "Did I keep a friendly tone?"
+      ]
+    },
+    {
+      "id": "office-rp7",
+      "title": "The next-level conversation",
+      "fromDay": 27,
+      "scene": "A 20-minute meeting you asked for, about the senior coordinator level.",
+      "them": "Denise, your manager, who likes your work, is careful about promises and tends to be vague",
+      "want": "wants to keep you motivated without committing to anything",
+      "you": "You want to leave with written criteria, a date, the name of whoever decides, or an agreed next step.",
+      "pushes": [
+        "\"just keep doing what you're doing\"",
+        "\"budgets are tight this year\"",
+        "\"it's not really my call\"",
+        "warm praise that changes the subject"
+      ],
+      "yield": "you ask for specific criteria, a date or who decides, and she then gives a specific answer",
+      "checks": [
+        "Did I ask for criteria, a date or who decides?",
+        "Did I let a vague answer go by?",
+        "Did I end with a next step?"
+      ]
+    }
+  ]
+}

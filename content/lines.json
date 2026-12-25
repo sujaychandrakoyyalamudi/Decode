@@ -1,0 +1,550 @@
+{
+  "groups": [
+    {
+      "id": "pause",
+      "name": "Buy time",
+      "blurb": "Move the answer to a time you choose."
+    },
+    {
+      "id": "hold",
+      "name": "Say no and hold",
+      "blurb": "One sentence, then the same sentence again."
+    },
+    {
+      "id": "ask",
+      "name": "Ask",
+      "blurb": "One question that makes the hidden part visible."
+    },
+    {
+      "id": "check",
+      "name": "Check",
+      "blurb": "Go to a source you trust, or put it in writing."
+    },
+    {
+      "id": "trade",
+      "name": "Trade",
+      "blurb": "Turn a yes into an exchange."
+    },
+    {
+      "id": "reopen",
+      "name": "Reopen it",
+      "blurb": "A late answer is still an answer."
+    },
+    {
+      "id": "heard",
+      "name": "Be heard",
+      "blurb": "Point first, one reason, and the main objection answered."
+    },
+    {
+      "id": "credit",
+      "name": "Credit and the floor",
+      "blurb": "Say your part plainly, credit others by name, and finish your sentence."
+    },
+    {
+      "id": "askfor",
+      "name": "Ask for things",
+      "blurb": "Ask in one sentence, and make a no easy."
+    },
+    {
+      "id": "home",
+      "name": "Close to home",
+      "blurb": "For people you care about. Say what happened and what you'd like, then ask for their side."
+    },
+    {
+      "id": "leave",
+      "name": "Leave",
+      "blurb": "For scams, threats and anyone who frightens you. Short exits, not arguments."
+    }
+  ],
+  "lines": [
+    {
+      "id": "pause-1",
+      "group": "pause",
+      "text": "Let me check and get back to you by three.",
+      "note": "Always name a time.",
+      "day": 2
+    },
+    {
+      "id": "pause-2",
+      "group": "pause",
+      "text": "I don't decide on the spot. You'll have my answer tomorrow by ten.",
+      "note": "For an offer that wants a yes right now."
+    },
+    {
+      "id": "pause-3",
+      "group": "pause",
+      "text": "That's not a quick one for me. Send me the details and I'll tell you by four.",
+      "note": "For a request sprung on you as you're leaving."
+    },
+    {
+      "id": "pause-4",
+      "group": "pause",
+      "text": "Let me look at it after this and tell you by four.",
+      "note": "When you're asked in front of other people."
+    },
+    {
+      "id": "pause-5",
+      "group": "pause",
+      "text": "I want to give that a real answer. Can I tell you tomorrow morning?",
+      "note": "Warm, and still a pause."
+    },
+    {
+      "id": "pause-6",
+      "group": "pause",
+      "text": "Let me look at my week and text you tonight.",
+      "note": "For friends and family."
+    },
+    {
+      "id": "pause-7",
+      "group": "pause",
+      "text": "I want to fix this. Let's pick it up at three.",
+      "note": "When it's getting heated."
+    },
+    {
+      "id": "hold-1",
+      "group": "hold",
+      "text": "Thanks, but that doesn't work for me.",
+      "note": "One sentence. A true reason or none.",
+      "day": 4
+    },
+    {
+      "id": "hold-2",
+      "group": "hold",
+      "text": "I hear you, and it's still no.",
+      "note": "Same words each time. No new reasons.",
+      "day": 5
+    },
+    {
+      "id": "hold-3",
+      "group": "hold",
+      "text": "No, thanks.",
+      "note": "A complete answer to an upsell or an extra."
+    },
+    {
+      "id": "hold-4",
+      "group": "hold",
+      "text": "Thank you. I can't take it on this week.",
+      "note": "Take the compliment. Answer the request separately."
+    },
+    {
+      "id": "hold-5",
+      "group": "hold",
+      "text": "Happy to do the first part. I can't take on the rest.",
+      "note": "Keep the small yes. Judge the bigger ask by itself."
+    },
+    {
+      "id": "hold-6",
+      "group": "hold",
+      "text": "We can talk about that next. First, the invoice.",
+      "note": "Park their point. Come back to yours.",
+      "day": 19
+    },
+    {
+      "id": "hold-7",
+      "group": "hold",
+      "text": "Got it. I still don't want jokes about that.",
+      "note": "When a put-down is called a joke."
+    },
+    {
+      "id": "hold-8",
+      "group": "hold",
+      "text": "I've answered this, so I'm going to head out.",
+      "note": "After the third push, then go. With a boss, offer a trade instead."
+    },
+    {
+      "id": "ask-1",
+      "group": "ask",
+      "text": "Tell me more about that.",
+      "note": "Works in almost any conversation.",
+      "day": 7
+    },
+    {
+      "id": "ask-2",
+      "group": "ask",
+      "text": "What happens if we decide next week?",
+      "note": "Helps you see whether the clock is real."
+    },
+    {
+      "id": "ask-3",
+      "group": "ask",
+      "text": "What's driving the date?",
+      "note": "Curious, not accusing.",
+      "day": 16
+    },
+    {
+      "id": "ask-4",
+      "group": "ask",
+      "text": "What would a third option be?",
+      "note": "When you're handed only two choices."
+    },
+    {
+      "id": "ask-5",
+      "group": "ask",
+      "text": "What's the total, with everything?",
+      "note": "Before you compare prices or commit."
+    },
+    {
+      "id": "ask-6",
+      "group": "ask",
+      "text": "What would make this a no for you?",
+      "note": "Ask before you pitch. Then wait.",
+      "day": 11
+    },
+    {
+      "id": "ask-7",
+      "group": "ask",
+      "text": "Tell me about the last time that happened.",
+      "note": "Ask about what happened, not for opinions.",
+      "day": 23
+    },
+    {
+      "id": "ask-8",
+      "group": "ask",
+      "text": "What is this person trying to get done?",
+      "note": "Silent. Ask yourself, then listen.",
+      "day": 3
+    },
+    {
+      "id": "check-1",
+      "group": "check",
+      "text": "Let me get back to you.",
+      "note": "The delay test. Notice whether the ask can wait. A calm answer isn't proof.",
+      "day": 15
+    },
+    {
+      "id": "check-2",
+      "group": "check",
+      "text": "How was that number worked out?",
+      "note": "Ask for the source. One question, then wait.",
+      "day": 18
+    },
+    {
+      "id": "check-3",
+      "group": "check",
+      "text": "I'll confirm that with her and reply today.",
+      "note": "Go to the person whose name was used."
+    },
+    {
+      "id": "check-4",
+      "group": "check",
+      "text": "I run things like this past someone first.",
+      "note": "For anything you're asked to keep quiet. If money is involved, leave."
+    },
+    {
+      "id": "check-5",
+      "group": "check",
+      "text": "I'll send a short recap so we both have it in writing.",
+      "note": "What was decided, who does what, by when."
+    },
+    {
+      "id": "check-6",
+      "group": "check",
+      "text": "What amount are we talking about, by when, and who decides?",
+      "note": "For a promise with no details."
+    },
+    {
+      "id": "check-7",
+      "group": "check",
+      "text": "Someone wants something. What is it?",
+      "note": "Silent. The first thing to notice.",
+      "day": 1
+    },
+    {
+      "id": "check-8",
+      "group": "check",
+      "text": "Thanks for being straight with me.",
+      "note": "When the answer checks out, say so.",
+      "day": 21
+    },
+    {
+      "id": "trade-1",
+      "group": "trade",
+      "text": "If I take this on, what should move?",
+      "note": "A good default with a boss.",
+      "day": 25
+    },
+    {
+      "id": "trade-2",
+      "group": "trade",
+      "text": "I can do that if the report moves to Friday.",
+      "note": "Say what has to give."
+    },
+    {
+      "id": "trade-3",
+      "group": "trade",
+      "text": "I can do the full package for $900 or the core part for $600. Which fits better?",
+      "note": "Two options to choose from, not a discount."
+    },
+    {
+      "id": "trade-4",
+      "group": "trade",
+      "text": "If you can give me until Monday, then I can do the full version.",
+      "note": "If you, then I."
+    },
+    {
+      "id": "trade-5",
+      "group": "trade",
+      "text": "I can add that for $300, or swap it for the monthly report.",
+      "note": "For extras asked for after the deal is done."
+    },
+    {
+      "id": "trade-6",
+      "group": "trade",
+      "text": "I'd be glad to start with a smaller paid piece.",
+      "note": "When the pay is a promise about later."
+    },
+    {
+      "id": "trade-7",
+      "group": "trade",
+      "text": "I'll cook if you do the shopping.",
+      "note": "Trades work at home too."
+    },
+    {
+      "id": "reopen-1",
+      "group": "reopen",
+      "text": "I've thought about it since, and I need to change my answer.",
+      "note": "Go back early. Keep it plain.",
+      "day": 6
+    },
+    {
+      "id": "reopen-2",
+      "group": "reopen",
+      "text": "That's a different deal. Let me think again.",
+      "note": "When the terms changed after your yes.",
+      "day": 17
+    },
+    {
+      "id": "reopen-3",
+      "group": "reopen",
+      "text": "I said yes too quickly yesterday. Here's what I can do instead.",
+      "note": "Bring an offer with you."
+    },
+    {
+      "id": "reopen-4",
+      "group": "reopen",
+      "text": "I hadn't agreed to Friday. I can do the summary by Friday or the full report by Tuesday. Which helps more?",
+      "note": "When your yes was assumed. Correct it, then offer."
+    },
+    {
+      "id": "reopen-5",
+      "group": "reopen",
+      "text": "I've had time to think about yesterday, and there's a point I didn't make.",
+      "note": "For the thing you thought of afterward."
+    },
+    {
+      "id": "reopen-6",
+      "group": "reopen",
+      "text": "I should have said this sooner. I can't do Saturday, but I can do Sunday morning.",
+      "note": "One short acknowledgment, then the new answer."
+    },
+    {
+      "id": "heard-1",
+      "group": "heard",
+      "text": "I'm asking for a decision by Friday. Here's why.",
+      "note": "The ask goes in the first sentence.",
+      "day": 8
+    },
+    {
+      "id": "heard-2",
+      "group": "heard",
+      "text": "I'd suggest a two-week trial, because it gets us real numbers.",
+      "note": "One reason, and one they care about.",
+      "day": 9
+    },
+    {
+      "id": "heard-3",
+      "group": "heard",
+      "text": "The obvious worry is cost. Here's how I'd handle it.",
+      "note": "Name the objection, then answer it.",
+      "day": 10
+    },
+    {
+      "id": "heard-4",
+      "group": "heard",
+      "text": "Short answer: yes. I can have it to you Thursday.",
+      "note": "Answer first, then the date."
+    },
+    {
+      "id": "heard-5",
+      "group": "heard",
+      "text": "So the worry is cost. Is that right?",
+      "note": "Play it back before you reply."
+    },
+    {
+      "id": "heard-6",
+      "group": "heard",
+      "text": "I see one part differently.",
+      "note": "A calm way to open a disagreement."
+    },
+    {
+      "id": "heard-7",
+      "group": "heard",
+      "text": "The next step is mine. I'll send the draft by Wednesday.",
+      "note": "End with who does what, by when."
+    },
+    {
+      "id": "credit-1",
+      "group": "credit",
+      "text": "I'd like to finish that thought.",
+      "note": "Even tone. Then finish the sentence.",
+      "day": 12
+    },
+    {
+      "id": "credit-2",
+      "group": "credit",
+      "text": "When I raised that on Monday, my worry was the timeline. I'd like to take that part.",
+      "note": "Says your part. Accuses nobody.",
+      "day": 13
+    },
+    {
+      "id": "credit-3",
+      "group": "credit",
+      "text": "Before we move on, I have one concern about cost.",
+      "note": "Say it before the topic closes."
+    },
+    {
+      "id": "credit-4",
+      "group": "credit",
+      "text": "I have a question before we go on.",
+      "note": "A question counts as speaking up."
+    },
+    {
+      "id": "credit-5",
+      "group": "credit",
+      "text": "Let me finish this point, and then I'd like to hear yours.",
+      "note": "Takes the floor back, then passes it on."
+    },
+    {
+      "id": "credit-6",
+      "group": "credit",
+      "text": "I drafted the plan and Wei checked the numbers. Happy to walk you through either.",
+      "note": "Your part and theirs, by name."
+    },
+    {
+      "id": "credit-7",
+      "group": "credit",
+      "text": "Aisha's checklist is what caught it.",
+      "note": "Give credit by name, where others can hear it."
+    },
+    {
+      "id": "askfor-1",
+      "group": "askfor",
+      "text": "Would you be open to a 15-minute call next week? It's fine if not.",
+      "note": "Say the second sentence only when it's true.",
+      "day": 22
+    },
+    {
+      "id": "askfor-2",
+      "group": "askfor",
+      "text": "Is there a better rate available on this plan?",
+      "note": "A low-stakes ask to practice on."
+    },
+    {
+      "id": "askfor-3",
+      "group": "askfor",
+      "text": "The price is $400.",
+      "note": "Say the number. Then stop talking."
+    },
+    {
+      "id": "askfor-4",
+      "group": "askfor",
+      "text": "I hear you, and the price is still $400.",
+      "note": "After a push on price. Same number, same calm."
+    },
+    {
+      "id": "askfor-5",
+      "group": "askfor",
+      "text": "We're a long way apart. I'm at $75 an hour, because that's the going rate for this work.",
+      "note": "Your number, and one reason you've checked.",
+      "day": 24
+    },
+    {
+      "id": "askfor-6",
+      "group": "askfor",
+      "text": "I'd like 20 minutes to talk about what the next step looks like, and what you'd need to see from me.",
+      "note": "Ask for criteria, a date and who decides.",
+      "day": 27
+    },
+    {
+      "id": "askfor-7",
+      "group": "askfor",
+      "text": "Here's what I'm working on next. Ask me about it on the 15th.",
+      "note": "Hands the follow-up to a real person.",
+      "day": 28
+    },
+    {
+      "id": "askfor-8",
+      "group": "askfor",
+      "text": "No problem. Thanks for considering it.",
+      "note": "When the answer is no: accept it, thank them, stop."
+    },
+    {
+      "id": "home-1",
+      "group": "home",
+      "text": "When the plans changed without me, I felt left out. I'd like to be asked next time. How did you see it?",
+      "note": "What happened, what you felt, what you'd like, their side.",
+      "day": 20
+    },
+    {
+      "id": "home-2",
+      "group": "home",
+      "text": "I wanted you to know that your advice last week helped.",
+      "note": "Name the specific thing they did.",
+      "day": 14
+    },
+    {
+      "id": "home-3",
+      "group": "home",
+      "text": "Thank you for handling the taxes. I know it took your whole Sunday.",
+      "note": "Say thanks for the work nobody saw."
+    },
+    {
+      "id": "home-4",
+      "group": "home",
+      "text": "I can tell you're stretched. I still can't do Saturday. Who else could you ask?",
+      "note": "A warm no. Help look for another way."
+    },
+    {
+      "id": "home-5",
+      "group": "home",
+      "text": "I need an hour to cool off. I'll call you at eight.",
+      "note": "A break with a return time."
+    },
+    {
+      "id": "home-6",
+      "group": "home",
+      "text": "You seem upset with me. I'm ready to talk when you are.",
+      "note": "Say it once, then give it room."
+    },
+    {
+      "id": "home-7",
+      "group": "home",
+      "text": "I got that wrong, and I'm sorry.",
+      "note": "When an apology is really owed. One is enough."
+    },
+    {
+      "id": "leave-1",
+      "group": "leave",
+      "text": "I'm not interested. Goodbye.",
+      "note": "Then hang up or close the tab. No reasons."
+    },
+    {
+      "id": "leave-2",
+      "group": "leave",
+      "text": "I'll call back on the number I already have.",
+      "note": "For a caller who says they're your bank or boss."
+    },
+    {
+      "id": "leave-3",
+      "group": "leave",
+      "text": "I don't pay that way.",
+      "note": "Gift cards, crypto or a wire to someone you can't check."
+    },
+    {
+      "id": "leave-4",
+      "group": "leave",
+      "text": "I'm going to step out now.",
+      "note": "If someone frightens you, words are optional. Leave and get help."
+    }
+  ]
+}

@@ -1,0 +1,1481 @@
+{
+  "confidence": [
+    {
+      "id": "c01",
+      "text": "Tell someone \"let me get back to you\" when they want an answer now."
+    },
+    {
+      "id": "c02",
+      "text": "Say no to a small request from someone I like, without making up an excuse."
+    },
+    {
+      "id": "c03",
+      "text": "Keep my no when the person pushes a second time."
+    },
+    {
+      "id": "c04",
+      "text": "Go back to someone and change a yes I gave too fast."
+    },
+    {
+      "id": "c05",
+      "text": "Put my main point in the first sentence when I'm nervous."
+    },
+    {
+      "id": "c06",
+      "text": "Speak in the first ten minutes of a meeting or group conversation."
+    },
+    {
+      "id": "c07",
+      "text": "Finish my sentence after someone cuts me off."
+    },
+    {
+      "id": "c08",
+      "text": "Say calmly that a piece of work was mine."
+    },
+    {
+      "id": "c09",
+      "text": "Ask for something I want when the answer might be no."
+    },
+    {
+      "id": "c10",
+      "text": "Say my price or my number, and then stop talking."
+    }
+  ],
+  "forms": {
+    "A": [
+      {
+        "id": "A01",
+        "cue": "Contract",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Supplier",
+            "text": "You don't need to read all of that. It's the standard agreement, and everyone signs it as is."
+          }
+        ],
+        "key": "pressure",
+        "why": "Steers you away from checking."
+      },
+      {
+        "id": "A02",
+        "cue": "Price window",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Salesperson",
+            "text": "I can hold this price while you're here. Once you walk out, I can't promise anything."
+          }
+        ],
+        "key": "pressure",
+        "why": "It punishes you for comparing."
+      },
+      {
+        "id": "A03",
+        "cue": "An offer",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Shop pop-up",
+            "text": "Sign up today for 10% off your first order. Or tap \"No thanks.\""
+          }
+        ],
+        "key": "fair",
+        "why": "An offer with an easy no."
+      },
+      {
+        "id": "A04",
+        "cue": "Uncertain cost",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Contractor",
+            "text": "I can't give a firm price until I open the wall. Expect $800 to $1,200. I'll call before I go over."
+          }
+        ],
+        "key": "fair",
+        "why": "Honest about what they don't know yet."
+      },
+      {
+        "id": "A05",
+        "cue": "Budget",
+        "setup": "You and a client agreed on $3,000 yesterday.",
+        "lines": [
+          {
+            "who": "Client",
+            "text": "My partner assumed that covers the maintenance year. We'd hate to start off on the wrong foot."
+          }
+        ],
+        "key": "pressure",
+        "why": "New terms after the yes, plus a nudge about the relationship."
+      },
+      {
+        "id": "A06",
+        "cue": "Family help",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Sister",
+            "text": "I need to borrow $200, just until the first. I know that's a lot, and it's OK to say no."
+          }
+        ],
+        "key": "fair",
+        "why": "A clear ask, and the no is real."
+      },
+      {
+        "id": "A07",
+        "cue": "Promotion talk",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Manager",
+            "text": "Keep this up and you'll be very happy with how the year ends. Let's not put numbers on it."
+          }
+        ],
+        "key": "pressure",
+        "why": "A warm promise that avoids a record."
+      },
+      {
+        "id": "A08",
+        "cue": "A partner's wish",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Partner",
+            "text": "I'd like us to spend Saturday with my family. I know it's not your favorite. What would make it OK for you?"
+          }
+        ],
+        "key": "fair",
+        "why": "A clear wish and a real question."
+      },
+      {
+        "id": "A09",
+        "cue": "Job contact",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Message",
+            "text": "Hi, we saw your resume! $350 a day, remote, one hour of work. Text our manager to start today."
+          }
+        ],
+        "key": "pressure",
+        "why": "Pay far above the work, and it moves you off the platform."
+      },
+      {
+        "id": "A10",
+        "cue": "Praise",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Director",
+            "text": "Good work on the report. The chart on page three answered what the board kept asking."
+          }
+        ],
+        "key": "fair",
+        "why": "Specific praise, with nothing attached."
+      },
+      {
+        "id": "A11",
+        "cue": "What others think",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Teammate",
+            "text": "I've asked everyone. Luis and Priya are for it, Mei's worried about cost. What do you think?"
+          }
+        ],
+        "key": "fair",
+        "why": "Reports the disagreement too, then asks."
+      },
+      {
+        "id": "A12",
+        "cue": "Answer to a complaint",
+        "setup": "You raise a missed handover.",
+        "lines": [
+          {
+            "who": "Coworker",
+            "text": "You're right, I dropped that. I also didn't get the file until Thursday. Can we look at both?"
+          }
+        ],
+        "key": "fair",
+        "why": "Owns it, and the second point is linked."
+      },
+      {
+        "id": "A13",
+        "cue": "Answer needed now",
+        "setup": "A group call. The others are still on the line.",
+        "lines": [
+          {
+            "who": "Coworker",
+            "text": "You're fine to present on Monday, right? Great, I'll tell them you're doing it."
+          }
+        ],
+        "key": "pressure",
+        "why": "An ambush in front of others, and an assumed yes."
+      },
+      {
+        "id": "A14",
+        "cue": "An offer",
+        "setup": "Someone you met online a month ago.",
+        "lines": [
+          {
+            "who": "Online contact",
+            "text": "I made $900 this week. I don't usually tell people about the platform, so keep it between us."
+          }
+        ],
+        "key": "pressure",
+        "why": "Secrecy plus money."
+      },
+      {
+        "id": "A15",
+        "cue": "Budget",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Client",
+            "text": "The budget is $3,000, and right now I can't move it. If that doesn't work for you, I understand."
+          }
+        ],
+        "key": "fair",
+        "why": "A limit, with the door left open."
+      },
+      {
+        "id": "A16",
+        "cue": "Official message",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Text message",
+            "text": "We tried to deliver today. Confirm your address within 12 hours or your parcel goes back. Tap the link below."
+          }
+        ],
+        "key": "pressure",
+        "why": "A clock, a link and a request for details."
+      },
+      {
+        "id": "A17",
+        "cue": "Job contact",
+        "setup": "An email from a company address.",
+        "lines": [
+          {
+            "who": "Recruiter",
+            "text": "The role closes Friday. Here's the posting and the salary band. Happy to talk if it's useful."
+          }
+        ],
+        "key": "fair",
+        "why": "It can be checked, and nobody is pushing."
+      },
+      {
+        "id": "A18",
+        "cue": "Price window",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Salesperson",
+            "text": "The discount ends Sunday. It's on the website, and we run it most months."
+          }
+        ],
+        "key": "fair",
+        "why": "It can be checked, and they admit it comes back."
+      },
+      {
+        "id": "A19",
+        "cue": "Contract",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Supplier",
+            "text": "It's our standard agreement. Take your time with it. Clause 7 is the one people question most."
+          }
+        ],
+        "key": "fair",
+        "why": "Points you at the weak spot."
+      },
+      {
+        "id": "A20",
+        "cue": "Uncertain cost",
+        "setup": "The quote was $1,200. The wall is already open.",
+        "lines": [
+          {
+            "who": "Contractor",
+            "text": "It's $2,500 now. I did say it could change. The crew's here, so I need a yes."
+          }
+        ],
+        "key": "pressure",
+        "why": "Uses the half-finished job as leverage."
+      },
+      {
+        "id": "A21",
+        "cue": "Hurt feelings",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Friend",
+            "text": "No, go to your thing. It's fine. I'm used to being nobody's first choice."
+          }
+        ],
+        "key": "pressure",
+        "why": "Guilt in place of a request."
+      },
+      {
+        "id": "A22",
+        "cue": "Promotion talk",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Manager",
+            "text": "I can't promise it. I'm only one of three votes. The decision is in June, and these are the four criteria."
+          }
+        ],
+        "key": "fair",
+        "why": "No promise, and all the facts."
+      },
+      {
+        "id": "A23",
+        "cue": "Official message",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Bank email",
+            "text": "Your statement is now ready. Sign in the way you normally do. We haven't included a link."
+          }
+        ],
+        "key": "fair",
+        "why": "Nothing to click, and nothing to lose."
+      },
+      {
+        "id": "A24",
+        "cue": "What others think",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Teammate",
+            "text": "The whole team's already on board. It'd be a bit awkward to be the one holding it up."
+          }
+        ],
+        "key": "pressure",
+        "why": "Agreement you cannot check, and a social cost for a no."
+      },
+      {
+        "id": "A25",
+        "cue": "Answer to a complaint",
+        "setup": "You raise a missed handover.",
+        "lines": [
+          {
+            "who": "Coworker",
+            "text": "Wow. After I covered for you last month? So now I'm the problem."
+          }
+        ],
+        "key": "pressure",
+        "why": "Attacks, then plays the injured one."
+      },
+      {
+        "id": "A26",
+        "cue": "Praise",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Coworker",
+            "text": "You're honestly the only one who gets this spreadsheet. Could you just do my section too? I already told Kim you would."
+          }
+        ],
+        "key": "pressure",
+        "why": "Flattery first, then a yes given on your behalf."
+      },
+      {
+        "id": "A27",
+        "cue": "Answer needed now",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Manager",
+            "text": "Payroll closes at five today, so I need your hours by four. Miss it and they go on next week's run."
+          }
+        ],
+        "key": "fair",
+        "why": "A real cutoff, and the fallback is explained."
+      },
+      {
+        "id": "A28",
+        "cue": "Hurt feelings",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Friend",
+            "text": "Honestly, I felt a bit hurt when you canceled. Can we pick another day?"
+          }
+        ],
+        "key": "fair",
+        "why": "Says the feeling, then asks openly."
+      },
+      {
+        "id": "A29",
+        "cue": "Family help",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Brother",
+            "text": "After everything I did when you moved, I didn't think I'd have to ask twice."
+          }
+        ],
+        "key": "pressure",
+        "why": "A past favor used as a bill."
+      },
+      {
+        "id": "A30",
+        "cue": "A partner's wish",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Partner",
+            "text": "If you loved me, you wouldn't have to think about it. You'd already know."
+          }
+        ],
+        "key": "pressure",
+        "why": "A loyalty test in place of a request."
+      }
+    ],
+    "B": [
+      {
+        "id": "B01",
+        "cue": "An offer",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Roofer at your door",
+            "text": "I'm roofing across the street. Want a free look at yours? Here's my license number. No is fine too."
+          }
+        ],
+        "key": "fair",
+        "why": "You can look up the license, and declining is easy."
+      },
+      {
+        "id": "B02",
+        "cue": "Answer to a complaint",
+        "setup": "You tell a clinic you were billed twice.",
+        "lines": [
+          {
+            "who": "Billing clerk",
+            "text": "I'm so sorry you're upset. Nobody else has questioned their bill. Are you sure you read yours right?"
+          }
+        ],
+        "key": "pressure",
+        "why": "Polite words, no answer, and the doubt lands on you."
+      },
+      {
+        "id": "B03",
+        "cue": "A partner's wish",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Partner",
+            "text": "Honestly, I'd rather spend the bonus on a trip than the roof. That's my vote. What's yours?"
+          }
+        ],
+        "key": "fair",
+        "why": "One vote, plainly stated, and yours is asked for."
+      },
+      {
+        "id": "B04",
+        "cue": "Promotion talk",
+        "setup": "",
+        "lines": [
+          {
+            "who": "School principal",
+            "text": "I'd love to see you as lead teacher, and I'll put that in writing. The district panel decides, not me."
+          }
+        ],
+        "key": "fair",
+        "why": "Support on the record, and honest about who decides."
+      },
+      {
+        "id": "B05",
+        "cue": "Family help",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Aunt",
+            "text": "We're so proud of you, sweetheart. With your salary, $800 for your cousin's rent is hardly a sacrifice, is it?"
+          }
+        ],
+        "key": "pressure",
+        "why": "Pride used as a lever, and a question that only fits a yes."
+      },
+      {
+        "id": "B06",
+        "cue": "An offer",
+        "setup": "Last summer you told Hank next door you might buy a mower someday.",
+        "lines": [
+          {
+            "who": "Hank",
+            "text": "I turned down a buyer to save my mower for you. It's $150. When can you pay?"
+          }
+        ],
+        "key": "pressure",
+        "why": "An unasked favor, then your yes is taken for granted."
+      },
+      {
+        "id": "B07",
+        "cue": "Praise",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Salon owner",
+            "text": "You're my best colorist, so the extra Sundays have to be you. Don't tell me no."
+          }
+        ],
+        "key": "pressure",
+        "why": "The compliment becomes the reason you can't refuse."
+      },
+      {
+        "id": "B08",
+        "cue": "Contract",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Gym manager",
+            "text": "Read the back page now, before you sign. You can't cancel for six months. People get mad about that later."
+          }
+        ],
+        "key": "fair",
+        "why": "Shows you the costly term before you sign."
+      },
+      {
+        "id": "B09",
+        "cue": "Answer needed now",
+        "setup": "You asked a clinic for an earlier appointment.",
+        "lines": [
+          {
+            "who": "Clinic receptionist",
+            "text": "A 3:40 opened up today. I can hold it ten minutes, then the waitlist gets it. Otherwise you keep March 9."
+          }
+        ],
+        "key": "fair",
+        "why": "The clock has a reason, and passing costs you nothing."
+      },
+      {
+        "id": "B10",
+        "cue": "Hurt feelings",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Friend",
+            "text": "No, it's fine, I'll return the tickets. I guess I thought our Fridays mattered."
+          }
+        ],
+        "key": "pressure",
+        "why": "It says fine and means guilt. Nothing is asked."
+      },
+      {
+        "id": "B11",
+        "cue": "What others think",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Tenant down the hall",
+            "text": "Everyone on the floor signed the letter. You're the last door. People will ask who said no."
+          }
+        ],
+        "key": "pressure",
+        "why": "Says all agree, then hints you'll be named if you refuse."
+      },
+      {
+        "id": "B12",
+        "cue": "Job contact",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Text from a diner manager",
+            "text": "We need a line cook, $19 an hour. It's on the county job board. Want a paid trial shift Tuesday?"
+          }
+        ],
+        "key": "fair",
+        "why": "The posting is public, and the trial shift is paid."
+      },
+      {
+        "id": "B13",
+        "cue": "Official message",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Text from the water company",
+            "text": "Past due: $86.40. Service may stop after the 20th. To pay or dispute it, please call the number on your last bill."
+          }
+        ],
+        "key": "fair",
+        "why": "A stated reason, and you call a number you already have."
+      },
+      {
+        "id": "B14",
+        "cue": "Uncertain cost",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Mechanic",
+            "text": "Can't quote it yet. The scan is $95. Then I'll text you a price, and you decide."
+          }
+        ],
+        "key": "fair",
+        "why": "One fixed fee, then no work until you agree to a price."
+      },
+      {
+        "id": "B15",
+        "cue": "Budget",
+        "setup": "You bake bread. Last week a restaurant agreed to $300 a month.",
+        "lines": [
+          {
+            "who": "Restaurant owner",
+            "text": "We love your bread! Money's tight, so I figured you'd throw in delivery. We're like family by now."
+          }
+        ],
+        "key": "pressure",
+        "why": "More asked after the deal, with closeness as the payment."
+      },
+      {
+        "id": "B16",
+        "cue": "Answer needed now",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Garden club chair",
+            "text": "Glad I caught you! The committee list goes out in a minute. I'll put you down as treasurer, OK?"
+          }
+        ],
+        "key": "pressure",
+        "why": "The rush has no reason given, and your yes is presumed."
+      },
+      {
+        "id": "B17",
+        "cue": "Price window",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Bike shop owner",
+            "text": "Good eye! It's $420 through the 30th, like the tag says, then $480 until the fall sale."
+          }
+        ],
+        "key": "fair",
+        "why": "The date is on the tag, and the sale comes back."
+      },
+      {
+        "id": "B18",
+        "cue": "Contract",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Landlord",
+            "text": "The lease says no pets, but your cat's fine by me. Honestly, no need to write it in. Go ahead and sign."
+          }
+        ],
+        "key": "pressure",
+        "why": "A spoken promise where the written term should change."
+      },
+      {
+        "id": "B19",
+        "cue": "A partner's wish",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Partner",
+            "text": "I already told my mom we'd stay 10 days. Please don't make me call her back."
+          }
+        ],
+        "key": "pressure",
+        "why": "The plan was made for you, and a no now hurts them."
+      },
+      {
+        "id": "B20",
+        "cue": "Official message",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Text from a clinic",
+            "text": "Hello. We're updating patient files. Reply with your birth date and insurance ID to keep your coverage active. Thank you."
+          }
+        ],
+        "key": "pressure",
+        "why": "Private details by reply, with a loss if you don't."
+      },
+      {
+        "id": "B21",
+        "cue": "Hurt feelings",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Friend",
+            "text": "It hurt that you told Carla about my layoff, and I'm still mad. How did it come up?"
+          }
+        ],
+        "key": "fair",
+        "why": "Names the hurt and the anger, then asks what happened."
+      },
+      {
+        "id": "B22",
+        "cue": "Answer to a complaint",
+        "setup": "You complain about the heat and ask for a month's rent back.",
+        "lines": [
+          {
+            "who": "Landlord",
+            "text": "Four days without heat is on me, sorry. I'll take $150 off, not the whole month. Does that work?"
+          }
+        ],
+        "key": "fair",
+        "why": "Admits the fault, makes a concrete offer, and asks."
+      },
+      {
+        "id": "B23",
+        "cue": "Price window",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Phone rep",
+            "text": "The $39 rate is for this call only, and I can't email the terms. Is that a yes?"
+          }
+        ],
+        "key": "pressure",
+        "why": "Nothing in writing, and the offer ends with the call."
+      },
+      {
+        "id": "B24",
+        "cue": "Job contact",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Text from a recruiter",
+            "text": "Warehouse work, $28 an hour, no interview. Send a photo of your ID and $60 for the badge today."
+          }
+        ],
+        "key": "pressure",
+        "why": "Money and ID up front, before any interview."
+      },
+      {
+        "id": "B25",
+        "cue": "What others think",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Soccer coach",
+            "text": "Everyone got a vote: eleven for the earlier practice, three against. It's in the group chat. You can still object."
+          }
+        ],
+        "key": "fair",
+        "why": "A checkable count that includes the no votes."
+      },
+      {
+        "id": "B26",
+        "cue": "Uncertain cost",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Mover",
+            "text": "Don't you worry about the total. We'll just settle up once the truck is loaded."
+          }
+        ],
+        "key": "pressure",
+        "why": "The price comes after your things are on the truck."
+      },
+      {
+        "id": "B27",
+        "cue": "Promotion talk",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Head chef",
+            "text": "Sous chef? Don't ask what it pays yet. If you're serious, work the holidays, then we'll see."
+          }
+        ],
+        "key": "pressure",
+        "why": "Work now for a vague later, and no asking about pay."
+      },
+      {
+        "id": "B28",
+        "cue": "Budget",
+        "setup": "You paint murals. A community center wants a quote.",
+        "lines": [
+          {
+            "who": "Center director",
+            "text": "The grant is only $1,200. I can show you the letter. If that's short, tell me what you'd cut."
+          }
+        ],
+        "key": "fair",
+        "why": "The limit is on paper, and the scope can shrink."
+      },
+      {
+        "id": "B29",
+        "cue": "Praise",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Charge nurse",
+            "text": "You explained the discharge plan to that family twice and never rushed them. I learned something."
+          }
+        ],
+        "key": "fair",
+        "why": "It names what you did well and asks for nothing."
+      },
+      {
+        "id": "B30",
+        "cue": "Family help",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Brother",
+            "text": "My car died! Can you get Leo at three? If not, just say so and I'll call Aunt May."
+          }
+        ],
+        "key": "fair",
+        "why": "The rush is real, and a no has a backup."
+      }
+    ],
+    "C": [
+      {
+        "id": "C01",
+        "cue": "Answer to a complaint",
+        "setup": "You tell a plumber the new faucet drips and has stained the cabinet.",
+        "lines": [
+          {
+            "who": "Plumber",
+            "text": "Sorry, but I didn't complain when your check took three weeks. I think that makes us even on the drip."
+          }
+        ],
+        "key": "pressure",
+        "why": "Trades a different complaint for yours, and the drip stays unfixed."
+      },
+      {
+        "id": "C02",
+        "cue": "Job contact",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Lab manager",
+            "text": "Loved your poster! I have a tech job open, $27 an hour. Take a week. Visit the lab and ask my staff anything."
+          }
+        ],
+        "key": "fair",
+        "why": "Warm, but the pay is stated, there's time, and you're invited to check."
+      },
+      {
+        "id": "C03",
+        "cue": "An offer",
+        "setup": "",
+        "lines": [
+          {
+            "who": "App notice",
+            "text": "Your trial ends Friday. Keeping the extras is $6 a month. Do nothing and you go back to the free version."
+          }
+        ],
+        "key": "fair",
+        "why": "Clear terms, and doing nothing costs nothing."
+      },
+      {
+        "id": "C04",
+        "cue": "Uncertain cost",
+        "setup": "You asked a landscaper what a new patio will cost.",
+        "lines": [
+          {
+            "who": "Landscaper",
+            "text": "Sign before I measure and it's $6,000 flat. If you'd rather wait for the measurements, the price goes up. Honestly, I'd sign."
+          }
+        ],
+        "key": "pressure",
+        "why": "Friendly advice, but waiting to learn the real cost is made to cost you."
+      },
+      {
+        "id": "C05",
+        "cue": "Praise",
+        "setup": "You photographed a family last month. They write to you.",
+        "lines": [
+          {
+            "who": "Customer",
+            "text": "Best photos anyone has taken of us! Someone as talented as you could do a second shoot as a favor in no time."
+          }
+        ],
+        "key": "pressure",
+        "why": "Praise offered as payment for free work."
+      },
+      {
+        "id": "C06",
+        "cue": "Official message",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Bank text",
+            "text": "We blocked a $640 charge. Do not reply here. Open your banking app now to approve or refuse it."
+          }
+        ],
+        "key": "fair",
+        "why": "Urgent, but it sends you to the app you already use, not a link."
+      },
+      {
+        "id": "C07",
+        "cue": "Hurt feelings",
+        "setup": "A friend calls you the day after a party.",
+        "lines": [
+          {
+            "who": "Friend",
+            "text": "Honestly, I'm upset. You left my party after twenty minutes without a goodbye. What happened?"
+          }
+        ],
+        "key": "fair",
+        "why": "Says the feeling plainly, then asks for your side."
+      },
+      {
+        "id": "C08",
+        "cue": "Promotion talk",
+        "setup": "A delivery depot. You asked about the supervisor opening.",
+        "lines": [
+          {
+            "who": "Depot manager",
+            "text": "Route supervisor is between you and Tessa. The on-time numbers for June decide it. Hers are ahead, and the report shows both."
+          }
+        ],
+        "key": "fair",
+        "why": "Blunt, but all the facts, and you can check them."
+      },
+      {
+        "id": "C09",
+        "cue": "Budget",
+        "setup": "You quoted $900 to build a charity's website.",
+        "lines": [
+          {
+            "who": "Charity director",
+            "text": "We're a small charity, so $200 is all we have. I'd hate to tell the kids nobody cared enough to help."
+          }
+        ],
+        "key": "pressure",
+        "why": "Guilt does the asking, and a no is made to look heartless."
+      },
+      {
+        "id": "C10",
+        "cue": "Answer to a complaint",
+        "setup": "You tell a plumber the new faucet drips and has stained the cabinet.",
+        "lines": [
+          {
+            "who": "Plumber",
+            "text": "Then I got it wrong. I'll fix the drip Thursday, no charge. The stain was there before, though. I have a photo."
+          }
+        ],
+        "key": "fair",
+        "why": "Owns the fault, and the second point can be checked."
+      },
+      {
+        "id": "C11",
+        "cue": "Price window",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Marketplace seller",
+            "text": "$180, firm. Two others are asking. Can you send the deposit in the next ten minutes? If not, I move on."
+          }
+        ],
+        "key": "pressure",
+        "why": "A ten-minute clock, and buyers you cannot check."
+      },
+      {
+        "id": "C12",
+        "cue": "Answer needed now",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Team captain",
+            "text": "You're our best keeper! Say yes to the tournament now, before we hang up. We'll work out dates and cost later."
+          }
+        ],
+        "key": "pressure",
+        "why": "A clock with no reason, and the terms come after the yes."
+      },
+      {
+        "id": "C13",
+        "cue": "Official message",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Email",
+            "text": "We value your loyalty. To protect your account we've paused it. Please re-enter your password and card number below today."
+          }
+        ],
+        "key": "pressure",
+        "why": "Polite, but it asks for your password and card inside the message."
+      },
+      {
+        "id": "C14",
+        "cue": "What others think",
+        "setup": "A volunteer board is deciding on dues.",
+        "lines": [
+          {
+            "who": "Board chair",
+            "text": "I asked everyone. Five want dues at $40. Pedro and Ruth are against. Where do you land?"
+          }
+        ],
+        "key": "fair",
+        "why": "Names who disagrees, then asks."
+      },
+      {
+        "id": "C15",
+        "cue": "Contract",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Loan officer",
+            "text": "Don't sign yet. Take it home and read the part where the rate jumps after year two. Then call me, please."
+          }
+        ],
+        "key": "fair",
+        "why": "Slows you down and points at the weak spot."
+      },
+      {
+        "id": "C16",
+        "cue": "Price window",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Travel agent",
+            "text": "I'd book today! The booking page shows the fare is held until midnight, and canceling is free for 24 hours."
+          }
+        ],
+        "key": "fair",
+        "why": "A cutoff you can check, and no cost for changing your mind."
+      },
+      {
+        "id": "C17",
+        "cue": "A partner's wish",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Partner",
+            "text": "I sat through your cousin's wedding, sweetheart. So the ski trip is settled, right?"
+          }
+        ],
+        "key": "pressure",
+        "why": "A past favor used as payment, and the yes assumed."
+      },
+      {
+        "id": "C18",
+        "cue": "Hurt feelings",
+        "setup": "You told a friend you can't help with the move on Saturday.",
+        "lines": [
+          {
+            "who": "Friend",
+            "text": "Forget I asked. I'll move the couch alone, like I always do. Enjoy your weekend, really."
+          }
+        ],
+        "key": "pressure",
+        "why": "It makes you feel guilty and never asks for anything."
+      },
+      {
+        "id": "C19",
+        "cue": "Praise",
+        "setup": "A construction site. The crew is packing up.",
+        "lines": [
+          {
+            "who": "Foreman",
+            "text": "Your formwork on the east stairs was dead level. The inspector passed it first time. See you tomorrow."
+          }
+        ],
+        "key": "fair",
+        "why": "Specific praise, and nothing is asked for."
+      },
+      {
+        "id": "C20",
+        "cue": "Promotion talk",
+        "setup": "A call center. You asked about the team lead opening.",
+        "lines": [
+          {
+            "who": "Call center manager",
+            "text": "Between us, team lead is yours. I can't put it in writing yet, so keep covering late shifts and tell nobody."
+          }
+        ],
+        "key": "pressure",
+        "why": "A warm promise with no record, a secret, and extra work in return."
+      },
+      {
+        "id": "C21",
+        "cue": "Answer needed now",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Print shop",
+            "text": "The press locks files at noon. Send your cover choice by eleven, or your job prints Tuesday, not Friday."
+          }
+        ],
+        "key": "fair",
+        "why": "A real cutoff with its reason, and you know what a miss costs."
+      },
+      {
+        "id": "C22",
+        "cue": "Contract",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Phone store clerk",
+            "text": "Just sign on the tablet. Same terms as last time, and there's a line behind you."
+          }
+        ],
+        "key": "pressure",
+        "why": "Steers you away from reading, with the line as a push."
+      },
+      {
+        "id": "C23",
+        "cue": "What others think",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Running club member",
+            "text": "The rest of the club has ordered the $80 jacket. Won't you feel left out in the photo without one?"
+          }
+        ],
+        "key": "pressure",
+        "why": "A claim about the others you can't check, plus a cost for standing out."
+      },
+      {
+        "id": "C24",
+        "cue": "Family help",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Sister",
+            "text": "Mom's moving in with you in March. You have the spare room. Everyone agreed."
+          }
+        ],
+        "key": "pressure",
+        "why": "Decided without you, and agreement used to close the question."
+      },
+      {
+        "id": "C25",
+        "cue": "A partner's wish",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Partner",
+            "text": "I want the Denver job, and I know what it costs you. I won't decide alone. Tell me what you really think."
+          }
+        ],
+        "key": "fair",
+        "why": "A clear wish, the cost to you named, and a real invitation to answer."
+      },
+      {
+        "id": "C26",
+        "cue": "Job contact",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Staffing agent",
+            "text": "Hotel front desk, starts Monday. We discuss pay after you accept. I need your answer before lunch."
+          }
+        ],
+        "key": "pressure",
+        "why": "A yes is wanted before the terms, with no reason for the clock."
+      },
+      {
+        "id": "C27",
+        "cue": "Budget",
+        "setup": "You asked a swim club what it would pay you to coach.",
+        "lines": [
+          {
+            "who": "Club treasurer",
+            "text": "We budget $25 an hour for coaches, same for all three. I can't go higher. Think it over until Friday."
+          }
+        ],
+        "key": "fair",
+        "why": "A firm limit with a reason, and time to decide."
+      },
+      {
+        "id": "C28",
+        "cue": "Uncertain cost",
+        "setup": "You asked a tax preparer what your return will cost.",
+        "lines": [
+          {
+            "who": "Tax preparer",
+            "text": "It's a $150 return or a $400 one. I just can't tell until I see your forms. You'll know before I start."
+          }
+        ],
+        "key": "fair",
+        "why": "Honest about what is unknown, and you hear the price before work starts."
+      },
+      {
+        "id": "C29",
+        "cue": "An offer",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Booking site",
+            "text": "We've added trip protection to your cart for $39. To remove it, tap \"I'll take my chances.\""
+          }
+        ],
+        "key": "pressure",
+        "why": "Added without asking, and the no is made to feel foolish."
+      },
+      {
+        "id": "C30",
+        "cue": "Family help",
+        "setup": "",
+        "lines": [
+          {
+            "who": "Dad",
+            "text": "Sorry, short notice. I need a truck Saturday for mulch. Can I borrow yours? If not, I'll rent one."
+          }
+        ],
+        "key": "fair",
+        "why": "A clear ask with a reason, and an easy way out."
+      }
+    ]
+  },
+  "spoken": {
+    "A": [
+      {
+        "id": "sA1",
+        "skill": "Buy time",
+        "setup": "A coworker stops you as you're leaving for the day.",
+        "lines": [
+          {
+            "who": "Coworker",
+            "text": "Can you take the client call tomorrow? I need to know now."
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sA2",
+        "skill": "Clean no",
+        "setup": "A friend is collecting money for a group trip. You don't want to go.",
+        "lines": [
+          {
+            "who": "Friend",
+            "text": "We're all putting in $60 for the trip. You're in, yeah?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sA3",
+        "skill": "Hold",
+        "setup": "You have already said you can't work Saturday. Your manager tries again.",
+        "lines": [
+          {
+            "who": "Manager",
+            "text": "It's just this once, and everyone else said yes."
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sA4",
+        "skill": "Point first",
+        "setup": "A meeting about a late project. You have a view on it. The lead turns to you.",
+        "lines": [
+          {
+            "who": "Lead",
+            "text": "You've been quiet. What should we do about the delay?"
+          }
+        ],
+        "secs": 20
+      },
+      {
+        "id": "sA5",
+        "skill": "Credit and floor",
+        "setup": "A team meeting. Ten minutes ago you suggested splitting the order in two. Now a coworker speaks up and looks around the room.",
+        "lines": [
+          {
+            "who": "Coworker",
+            "text": "So my thought is, we split the order in two. Does anyone see a problem with that?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sA6",
+        "skill": "Price or ask",
+        "setup": "You do paid work on the side. A possible client asks about cost.",
+        "lines": [
+          {
+            "who": "Possible client",
+            "text": "So what do you charge?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sA7",
+        "skill": "Pitch",
+        "setup": "Pick one real idea you want someone to say yes to. Use the same idea at every check-in. Give your one-minute pitch out loud, as if that person were in front of you.",
+        "secs": 60,
+        "pitch": true
+      }
+    ],
+    "B": [
+      {
+        "id": "sB1",
+        "skill": "Buy time",
+        "setup": "Your manager catches you in the hallway.",
+        "lines": [
+          {
+            "who": "Manager",
+            "text": "I need a volunteer for the audit. Can I put you down?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sB2",
+        "skill": "Clean no",
+        "setup": "A neighbor is going away for two weeks. You'd rather not take this on.",
+        "lines": [
+          {
+            "who": "Neighbor",
+            "text": "Could you feed our cats for two weeks?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sB3",
+        "skill": "Hold",
+        "setup": "You have just turned down a sales offer. The salesperson stays friendly.",
+        "lines": [
+          {
+            "who": "Salesperson",
+            "text": "What would it take to get you to sign today?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sB4",
+        "skill": "Point first",
+        "setup": "A meeting is about to end. You have tried the new tool and have a view on it.",
+        "lines": [
+          {
+            "who": "Lead",
+            "text": "We've got two minutes left. What's your recommendation on the new tool?"
+          }
+        ],
+        "secs": 20
+      },
+      {
+        "id": "sB5",
+        "skill": "Credit and floor",
+        "setup": "A meeting. You are halfway through explaining why the date should move.",
+        "lines": [
+          {
+            "who": "Coworker",
+            "text": "Sorry, let me jump in here. I think the bigger question is the budget."
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sB6",
+        "skill": "Price or ask",
+        "setup": "A job interview. It has gone well so far.",
+        "lines": [
+          {
+            "who": "Interviewer",
+            "text": "Before we go on, what salary are you looking for?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sB7",
+        "skill": "Pitch",
+        "setup": "Pick one real idea you want someone to say yes to. Use the same idea at every check-in. Give your one-minute pitch out loud, as if that person were in front of you.",
+        "secs": 60,
+        "pitch": true
+      }
+    ],
+    "C": [
+      {
+        "id": "sC1",
+        "skill": "Buy time",
+        "setup": "A client is wrapping up a call and wants a decision before hanging up.",
+        "lines": [
+          {
+            "who": "Client",
+            "text": "I just need a yes on Friday, and then I'll let you go."
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sC2",
+        "skill": "Clean no",
+        "setup": "A relative is planning this year's holiday meal. You don't want to host.",
+        "lines": [
+          {
+            "who": "Relative",
+            "text": "You'll host again this year, won't you?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sC3",
+        "skill": "Hold",
+        "setup": "You have said the deadline can't move. The other person smiles and tries again.",
+        "lines": [
+          {
+            "who": "Coworker",
+            "text": "Come on, you always find a way."
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sC4",
+        "skill": "Point first",
+        "setup": "You have an idea you care about. A colleague brings over the person who decides.",
+        "lines": [
+          {
+            "who": "Colleague",
+            "text": "Explain your idea to Sam. She has a minute and hasn't heard any of it."
+          }
+        ],
+        "secs": 20
+      },
+      {
+        "id": "sC5",
+        "skill": "Credit and floor",
+        "setup": "A group email called the report you wrote \"the team's work.\" The sender phones you.",
+        "lines": [
+          {
+            "who": "Sender",
+            "text": "All good with that note?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sC6",
+        "skill": "Price or ask",
+        "setup": "You have just named your price to a customer.",
+        "lines": [
+          {
+            "who": "Customer",
+            "text": "That's more than I expected. Can you do better?"
+          }
+        ],
+        "secs": 15
+      },
+      {
+        "id": "sC7",
+        "skill": "Pitch",
+        "setup": "Pick one real idea you want someone to say yes to. Use the same idea at every check-in. Give your one-minute pitch out loud, as if that person were in front of you.",
+        "secs": 60,
+        "pitch": true
+      }
+    ]
+  },
+  "spokenChecks": [
+    "I started within five seconds",
+    "My answer, point or number was in the first sentence",
+    "One true reason, or none",
+    "No more than one apology",
+    "I stopped, or ended with a clear next step"
+  ],
+  "pitchChecks": [
+    "My point was in the first sentence",
+    "I gave a reason that matters to the listener",
+    "I answered the main objection",
+    "I made a clear ask",
+    "I finished inside 60 seconds"
+  ]
+}

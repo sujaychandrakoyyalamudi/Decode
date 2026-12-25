@@ -1,0 +1,15 @@
+{
+  "name": "decode",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Decode: a 28-day practice app for holding your ground, being heard, telling a fair ask from pressure, and asking honestly.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "validate": "node tools/validate-content.mjs",
+    "build": "node tools/build-sw.mjs",
+    "serve": "node tools/serve.mjs",
+    "e2e": "node tools/e2e.mjs"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,1419 @@
+{
+  "groups": [
+    {
+      "id": "clock",
+      "name": "Clock and wear-down",
+      "blurb": "Each one shortens your time to think, or keeps asking until a no costs more than a yes."
+    },
+    {
+      "id": "steps",
+      "name": "Small steps and sunk costs",
+      "blurb": "A small yes, or what you've already put in, is used to pull a bigger yes."
+    },
+    {
+      "id": "frames",
+      "name": "Frames, numbers and choices",
+      "blurb": "The way the number, the question or the options are set up does the persuading."
+    },
+    {
+      "id": "feelings",
+      "name": "Debt, guilt and feelings",
+      "blurb": "A feeling is doing the work that a reason should be doing."
+    },
+    {
+      "id": "group",
+      "name": "Group and status",
+      "blurb": "Other people, rank or an audience are brought in so that a no costs more."
+    },
+    {
+      "id": "info",
+      "name": "Information and promises",
+      "blurb": "The thing you'd need to know stays vague, missing or just out of reach."
+    },
+    {
+      "id": "blame",
+      "name": "Blame and memory",
+      "blurb": "The conversation moves from what happened to what's wrong with you or your memory."
+    },
+    {
+      "id": "credit",
+      "name": "Workplace credit and airtime",
+      "blurb": "Who did the work, and who gets to finish a sentence, gets blurred."
+    },
+    {
+      "id": "online",
+      "name": "Online and scams",
+      "blurb": "Messages and sites built to move your money or your details before you can check with anyone."
+    }
+  ],
+  "tactics": [
+    {
+      "id": "false-deadline",
+      "n": 1,
+      "name": "False deadline",
+      "group": "clock",
+      "aka": [
+        "Artificial urgency",
+        "Being rushed"
+      ],
+      "def": "A date invented or exaggerated so you won't check.",
+      "sounds": [
+        "I need a yes by noon or we lose the slot.",
+        "I'd love to give you longer, but it has to be signed tonight."
+      ],
+      "why": "Time pressure cuts comparison, and waiting starts to feel like losing.",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "move": "ask",
+      "counter": "Ask what's driving the date, then decide on your own clock.",
+      "reply": "What's driving noon? If it can't wait until tomorrow, I'll have to pass.",
+      "fair": "A payroll cutoff, explained along with what happens if you miss it.",
+      "day": 16
+    },
+    {
+      "id": "exploding-offer",
+      "n": 2,
+      "name": "Exploding offer",
+      "group": "clock",
+      "aka": [
+        "Now-or-never offer"
+      ],
+      "def": "An offer that dies if you stop to think or compare.",
+      "sounds": [
+        "This is only good while you're in the room."
+      ],
+      "why": "It keeps you from looking at alternatives, and your alternatives are your bargaining power.",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "move": "pause",
+      "counter": "Say when you'll answer, and let the offer go if it can't wait that long.",
+      "reply": "I don't decide something this size on the spot. You'll have my answer by ten tomorrow.",
+      "fair": "A job offer with a week to decide, because a second candidate is waiting.",
+      "day": null
+    },
+    {
+      "id": "fake-scarcity",
+      "n": 3,
+      "name": "Fake scarcity",
+      "group": "clock",
+      "aka": [
+        "Artificial scarcity"
+      ],
+      "def": "A shortage you can't check.",
+      "sounds": [
+        "Only two left, and three people are looking at them.",
+        "Spots are going fast. I wouldn't wait on this one."
+      ],
+      "why": "People read scarce as valuable, so a shortage makes the thing look better and waiting look risky.",
+      "evidence": "moderate",
+      "checks": [
+        "speed",
+        "fog"
+      ],
+      "move": "check",
+      "counter": "Check again later on your own, and accept ahead of time that it may be gone.",
+      "reply": "I'll look again tomorrow. If it's gone, it's gone.",
+      "fair": "A venue with one open Saturday in June that shows you the calendar.",
+      "day": null
+    },
+    {
+      "id": "ambush-ask",
+      "n": 4,
+      "name": "Ambush ask",
+      "group": "clock",
+      "aka": [
+        "Drive-by request"
+      ],
+      "def": "A real request sprung when you can't prepare, or when you're tired or leaving.",
+      "sounds": [
+        "Quick one before you go: you can take over the audit, right?",
+        "While I've got you, can I put you down for Saturday?"
+      ],
+      "why": "Surprise and momentum make a no feel like holding everyone up.",
+      "checks": [
+        "speed"
+      ],
+      "move": "pause",
+      "counter": "Skip the answer on the spot, ask for the details, and say when you'll reply.",
+      "reply": "That's not a quick one for me. Send me the details and I'll tell you by four.",
+      "fair": "A coworker who just remembered something and is happy to wait.",
+      "day": 2
+    },
+    {
+      "id": "wear-down",
+      "n": 5,
+      "name": "Wear-down",
+      "group": "clock",
+      "aka": [
+        "Badgering",
+        "Pestering"
+      ],
+      "def": "Repeating the ask until refusing costs more than giving in.",
+      "sounds": [
+        "Come on. Just this once. I'm going to keep asking.",
+        "I know you said no yesterday. I'm just checking whether today is different."
+      ],
+      "why": "Each refusal takes effort, and one yes ends it.",
+      "checks": [
+        "exit"
+      ],
+      "move": "hold",
+      "counter": "Repeat your answer in the same words with no new reasons, and after the third time, say you've answered and go, or offer a trade if it's your boss.",
+      "reply": "I hear you, and it's still no.",
+      "fair": "One follow-up after a real silence, from someone who then takes your answer.",
+      "day": 5
+    },
+    {
+      "id": "foot-in-door",
+      "n": 6,
+      "name": "Foot in the door",
+      "group": "steps",
+      "def": "A tiny yes, then the real ask.",
+      "sounds": [
+        "Could you look at one slide? Great. While you're in there, could you fix the deck?"
+      ],
+      "why": "We like to act in line with what we just did. The pull is real, and small.",
+      "evidence": "moderate",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "move": "hold",
+      "counter": "Keep the small yes, and judge the bigger ask as if it had come first.",
+      "reply": "Happy to do the one slide. I can't take on the deck.",
+      "fair": "Work that really did grow, where they say so and ask again.",
+      "day": 17
+    },
+    {
+      "id": "low-ball",
+      "n": 7,
+      "name": "Low-ball",
+      "group": "steps",
+      "aka": [
+        "Lowballing"
+      ],
+      "def": "You agree, then the terms get worse. It isn't the same as a very low first offer.",
+      "sounds": [
+        "So we're set at $400. Oh, setup is another $150.",
+        "Glad you're in. I should have mentioned that it's every Saturday, not only this one."
+      ],
+      "why": "Once we've decided, we tend to defend the decision, even after the terms change.",
+      "evidence": "moderate",
+      "checks": [
+        "fog",
+        "debt"
+      ],
+      "move": "pause",
+      "counter": "Treat the new terms as a new offer, and take time to decide again.",
+      "reply": "That's a different deal. At $550 I need to think again.",
+      "fair": "A cost nobody could have known, offered with a free way out.",
+      "day": 17
+    },
+    {
+      "id": "bait-switch",
+      "n": 8,
+      "name": "Bait and switch",
+      "group": "steps",
+      "def": "The advertised thing is gone and a pricier one is ready.",
+      "sounds": [
+        "That one just sold, but you'll like this one better."
+      ],
+      "why": "You've spent the time and already pictured having it, so leaving with nothing feels like a loss.",
+      "checks": [
+        "fog"
+      ],
+      "move": "hold",
+      "counter": "Stay with what you came for, and leave without it if it isn't there.",
+      "reply": "I came for that one. Call me if it comes back.",
+      "fair": "A real sellout, with a rain check and no push toward the pricier one.",
+      "day": null
+    },
+    {
+      "id": "sunk-cost",
+      "n": 9,
+      "name": "Sunk-cost hook",
+      "group": "steps",
+      "aka": [
+        "Sunk cost fallacy"
+      ],
+      "def": "Using what you've already put in to get more from you.",
+      "sounds": [
+        "You've given this eight months. It'd be a waste to stop now."
+      ],
+      "why": "Past effort feels like a reason, though it's gone either way.",
+      "checks": [
+        "debt"
+      ],
+      "move": "ask",
+      "counter": "Set the past aside, and ask whether the next step is worth it on its own.",
+      "reply": "The eight months are spent. Is the next one worth it on its own?",
+      "fair": "A friend pointing out that the last step is small and helps you.",
+      "day": null
+    },
+    {
+      "id": "nibble",
+      "n": 10,
+      "name": "Nibble",
+      "group": "steps",
+      "aka": [
+        "Scope creep"
+      ],
+      "def": "Small extras asked for after the deal is done.",
+      "sounds": [
+        "Perfect. And you'll throw in the training, right?",
+        "While you're at it, could you also update the old pages? It shouldn't take long."
+      ],
+      "why": "Next to the whole deal the extra looks tiny, so refusing it seems petty.",
+      "checks": [
+        "exit",
+        "fog"
+      ],
+      "move": "trade",
+      "counter": "Put a price on the extra, or swap it for something already in the deal.",
+      "reply": "I can add training for $300, or swap it for the monthly report.",
+      "fair": "A client who forgot something and expects to pay for it.",
+      "day": 25
+    },
+    {
+      "id": "assumed-yes",
+      "n": 11,
+      "name": "Assumed yes",
+      "group": "steps",
+      "aka": [
+        "Assumptive close"
+      ],
+      "def": "Talking as if you already agreed.",
+      "sounds": [
+        "I told them you'd have it Friday.",
+        "Great, I'll put you down for two tickets."
+      ],
+      "why": "Correcting it feels like breaking a promise you never made.",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "move": "trade",
+      "counter": "Say plainly that you hadn't agreed, then offer what you can do.",
+      "reply": "I hadn't agreed to Friday. I can do the summary by Friday or the full report by Tuesday. Which helps more?",
+      "fair": "An honest mix-up, cleared up with a quick apology.",
+      "day": 6
+    },
+    {
+      "id": "extreme-anchor",
+      "n": 12,
+      "name": "Extreme anchor",
+      "group": "frames",
+      "aka": [
+        "Anchoring",
+        "Lowball offer"
+      ],
+      "def": "An opening number far from anything reasonable.",
+      "sounds": [
+        "We were thinking $15 an hour.",
+        "I'll give you $300 for the car. Cash."
+      ],
+      "why": "First numbers pull later ones, even for professionals.",
+      "evidence": "strong",
+      "checks": [
+        "fog"
+      ],
+      "move": "hold",
+      "counter": "Answer from your own number, say it with one reason, and stop talking.",
+      "reply": "We're a long way apart. I'm at $75 an hour, because this kind of work runs $60 to $80.",
+      "fair": "An honest limit, such as \"$500 is all I have, and I get it if that doesn't work.\"",
+      "day": 24
+    },
+    {
+      "id": "door-in-face",
+      "n": 13,
+      "name": "Door in the face",
+      "group": "frames",
+      "aka": [
+        "Rejection then retreat"
+      ],
+      "def": "A huge ask you'll refuse, then the one they wanted.",
+      "sounds": [
+        "Could you run the whole event? No? Then just registration?"
+      ],
+      "why": "Their retreat feels like a concession you should match.",
+      "evidence": "moderate",
+      "checks": [
+        "debt"
+      ],
+      "move": "hold",
+      "counter": "Judge the second ask on its own, as if the first had never been made.",
+      "reply": "Registration on its own is a no for me too.",
+      "fair": "Someone trimming the ask after hearing your limits.",
+      "day": null
+    },
+    {
+      "id": "false-choice",
+      "n": 14,
+      "name": "False choice",
+      "group": "frames",
+      "aka": [
+        "False dilemma",
+        "Either-or"
+      ],
+      "def": "Two options offered as the only ones.",
+      "sounds": [
+        "Do you want to start Monday or Tuesday?",
+        "Either we ship it as it is, or we miss the quarter."
+      ],
+      "why": "Choosing between the two skips the question of whether to do it at all.",
+      "checks": [
+        "exit"
+      ],
+      "move": "ask",
+      "counter": "Ask about an option that wasn't offered, such as later, smaller or not at all.",
+      "reply": "What would waiting until March look like?",
+      "fair": "Two open slots on a real calendar, after you've said you want to book.",
+      "day": 18
+    },
+    {
+      "id": "good-cop-bad-cop",
+      "n": 15,
+      "name": "Good cop, bad cop",
+      "group": "frames",
+      "def": "One harsh, one kind, same goal.",
+      "sounds": [
+        "I'm on your side, but my partner will never accept that."
+      ],
+      "why": "After the harsh one, the kind one is a relief, and you want to reward that relief.",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "move": "ask",
+      "counter": "Treat the two as one side, and ask what they propose together.",
+      "reply": "What are the two of you proposing together?",
+      "fair": "Two people who truly disagree, and can each say why.",
+      "day": null
+    },
+    {
+      "id": "absent-decider",
+      "n": 16,
+      "name": "Absent decider",
+      "group": "frames",
+      "aka": [
+        "Higher authority",
+        "My hands are tied"
+      ],
+      "def": "A boss or policy you can't talk to, given as the reason nothing can change.",
+      "sounds": [
+        "I'd love to, but my manager won't approve it.",
+        "It's policy. There's nothing I can do on my end."
+      ],
+      "why": "You give ground, they give none, and there's nobody to argue with.",
+      "checks": [
+        "fog"
+      ],
+      "move": "check",
+      "counter": "Find out who can decide, and keep your terms where they are until that person is in the conversation.",
+      "reply": "Who can approve it? Let's bring them in before I change anything.",
+      "fair": "A real approval limit, with a process and a date.",
+      "day": null
+    },
+    {
+      "id": "loaded-question",
+      "n": 17,
+      "name": "Loaded question",
+      "group": "frames",
+      "def": "A question with the accusation built in.",
+      "sounds": [
+        "Why are you always so defensive?",
+        "When are you going to start taking this seriously?"
+      ],
+      "why": "Any straight answer accepts the premise, so you end up arguing about your character.",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "move": "ask",
+      "counter": "Say in a few words that you see it differently, then ask what happened.",
+      "reply": "I don't see it as always. What happened today that you want to talk about?",
+      "fair": "A clumsy question from someone who listens to the answer.",
+      "day": null
+    },
+    {
+      "id": "topic-switch",
+      "n": 18,
+      "name": "Topic switch",
+      "group": "frames",
+      "aka": [
+        "Whataboutism",
+        "Deflection"
+      ],
+      "def": "Changing the subject by answering your point with a complaint of their own.",
+      "sounds": [
+        "What about the time you were late?"
+      ],
+      "why": "You start defending yourself, and your point disappears.",
+      "checks": [
+        "debt"
+      ],
+      "move": "hold",
+      "counter": "Park their point for later without arguing it, and come back to yours.",
+      "reply": "We can talk about that next. First, the invoice.",
+      "fair": "The other issue really is linked, and they come back to yours.",
+      "day": 19
+    },
+    {
+      "id": "drip-pricing",
+      "n": 19,
+      "name": "Drip pricing",
+      "group": "frames",
+      "aka": [
+        "Hidden fees",
+        "Junk fees"
+      ],
+      "def": "Fees that appear one step at a time.",
+      "sounds": [
+        "Rooms from $89 a night.",
+        "Your total with resort fee, service fee and taxes: $141."
+      ],
+      "why": "Having started, people often stick with it even after they see the total.",
+      "evidence": "moderate",
+      "checks": [
+        "fog"
+      ],
+      "move": "ask",
+      "counter": "Ask for the all-in total before you compare or commit.",
+      "reply": "What's the total, with everything?",
+      "fair": "Optional extras, listed up front with their prices.",
+      "day": null
+    },
+    {
+      "id": "cherry-picked",
+      "n": 20,
+      "name": "Cherry-picked numbers",
+      "group": "frames",
+      "aka": [
+        "Cherry-picking",
+        "Misleading statistics"
+      ],
+      "def": "True figures chosen to mislead.",
+      "sounds": [
+        "Clients see up to 300% growth.",
+        "Nine out of ten customers we surveyed would recommend us."
+      ],
+      "why": "A number feels like proof, and few people ask about the rest.",
+      "checks": [
+        "fog"
+      ],
+      "move": "ask",
+      "counter": "Ask for the typical result, and how many cases it comes from.",
+      "reply": "What's the typical result, and out of how many?",
+      "fair": "A highlight, with the full data offered beside it.",
+      "day": null
+    },
+    {
+      "id": "unasked-favor",
+      "n": 21,
+      "name": "Unasked favor",
+      "group": "feelings",
+      "aka": [
+        "Strings attached",
+        "You owe me"
+      ],
+      "def": "A favor you didn't ask for, then the bill.",
+      "sounds": [
+        "After I put your name forward, I figure you can cover my weekend."
+      ],
+      "why": "Kindness makes us want to give back. Whether that comes from a sense of debt or from liking the person is disputed.",
+      "evidence": "moderate",
+      "checks": [
+        "debt"
+      ],
+      "move": "hold",
+      "counter": "Thank them for the favor, and answer the request as a separate question.",
+      "reply": "Thanks for putting my name in. The weekend's a separate question, and I can't.",
+      "fair": "A friend who helps and takes no for an answer.",
+      "day": 17
+    },
+    {
+      "id": "guilt-trip",
+      "n": 22,
+      "name": "Guilt trip",
+      "group": "feelings",
+      "def": "Your no is turned into harm done to them.",
+      "sounds": [
+        "Fine. I'll do it alone, like always.",
+        "No, go and enjoy your weekend. I'll manage somehow."
+      ],
+      "why": "Giving in ends the guilty feeling fast.",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "move": "hold",
+      "counter": "Acknowledge how they feel, keep your answer, and help look for another way.",
+      "reply": "I can tell you're stretched. I still can't do Saturday. Who else could you ask?",
+      "fair": "Honest hurt, such as \"I was sad you missed my birthday,\" which calls for listening.",
+      "day": 20
+    },
+    {
+      "id": "flattery-ask",
+      "n": 23,
+      "name": "Flattery, then the ask",
+      "group": "feelings",
+      "aka": [
+        "Buttering up"
+      ],
+      "def": "Praise used as a lever.",
+      "sounds": [
+        "You're the only one good enough to fix this.",
+        "Nobody explains things the way you do. Could you run Friday's training?"
+      ],
+      "why": "Saying no seems to hand back the compliment.",
+      "evidence": "moderate",
+      "checks": [
+        "debt"
+      ],
+      "move": "hold",
+      "counter": "Accept the compliment, and answer the request separately.",
+      "reply": "Thank you. I can't take it on this week.",
+      "fair": "Specific praise with nothing attached.",
+      "day": null
+    },
+    {
+      "id": "vague-fear",
+      "n": 24,
+      "name": "Vague fear",
+      "group": "feelings",
+      "aka": [
+        "Scare tactic"
+      ],
+      "def": "Hinting at disaster without numbers.",
+      "sounds": [
+        "If you skip the coverage, don't come crying when it breaks."
+      ],
+      "why": "Fear pushes us toward whatever ends it soonest.",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "move": "ask",
+      "counter": "Ask how likely it is and what it would cost, in numbers.",
+      "reply": "How often does that happen, and what would the repair cost?",
+      "fair": "A specific risk, with numbers, and the choice left to you.",
+      "day": null
+    },
+    {
+      "id": "victim-stance",
+      "n": 25,
+      "name": "Victim stance",
+      "group": "feelings",
+      "aka": [
+        "Playing the victim"
+      ],
+      "def": "Their hardship is used to close your topic.",
+      "sounds": [
+        "I can't believe you'd bring this up after the week I've had."
+      ],
+      "why": "Next to their bad week, raising your point feels cruel, so it never gets raised.",
+      "checks": [
+        "debt"
+      ],
+      "move": "pause",
+      "counter": "Acknowledge the hard week, and set a time to come back to your point.",
+      "reply": "That sounds rough. Let's talk tomorrow at six, because I do need to sort this out.",
+      "fair": "Someone who really is overwhelmed, and is willing to talk about it another day.",
+      "day": null
+    },
+    {
+      "id": "silent-treatment",
+      "n": 26,
+      "name": "Silent treatment",
+      "group": "feelings",
+      "aka": [
+        "Stonewalling",
+        "Cold shoulder"
+      ],
+      "def": "Going cold and ignoring you as punishment.",
+      "sounds": [
+        "Do whatever you want. (Then three days of silence.)"
+      ],
+      "why": "Being shut out hurts, so people give in to end it.",
+      "checks": [
+        "exit",
+        "debt"
+      ],
+      "move": "hold",
+      "counter": "Say once that you're ready to talk, then carry on with your day.",
+      "reply": "You seem upset with me. I'm ready to talk when you are.",
+      "fair": "Someone who needs to cool off and says when they'll be back, as in \"I'll call you at eight.\"",
+      "day": null
+    },
+    {
+      "id": "tactical-anger",
+      "n": 27,
+      "name": "Tactical anger",
+      "group": "feelings",
+      "aka": [
+        "Angry outburst",
+        "Yelling"
+      ],
+      "def": "Sudden temper that makes you back down.",
+      "sounds": [
+        "Are you kidding me? I don't have time for this!"
+      ],
+      "why": "Giving way ends the scene, so people often do.",
+      "checks": [
+        "exit",
+        "speed"
+      ],
+      "move": "pause",
+      "counter": "Name a time to pick it up when things are calmer, and if you're afraid of the person, leave and get help instead of using a line.",
+      "reply": "I want to fix this. Let's pick it up at three.",
+      "fair": "Real frustration that comes with specifics, and then cools.",
+      "day": null
+    },
+    {
+      "id": "love-bombing",
+      "n": 28,
+      "name": "Love bombing",
+      "group": "feelings",
+      "def": "Intense affection early, later used as leverage.",
+      "sounds": [
+        "I know it's only been two weeks, but I've never felt this way. Move in with me.",
+        "After everything I've given you, you can't give me one weekend?"
+      ],
+      "why": "Fast closeness builds a picture you don't want to lose.",
+      "evidence": "weak",
+      "checks": [
+        "speed",
+        "debt"
+      ],
+      "move": "pause",
+      "counter": "Keep your own pace, say so kindly, notice how a slower answer is taken, and if it's met with threats, stop and get help.",
+      "reply": "I like you, and I go slow. Let's keep it to weekends for now.",
+      "fair": "An enthusiastic person who's fine with slower.",
+      "day": null
+    },
+    {
+      "id": "backhanded-compliment",
+      "n": 29,
+      "name": "Backhanded compliment",
+      "group": "feelings",
+      "aka": [
+        "Negging"
+      ],
+      "def": "Praise with a sting.",
+      "sounds": [
+        "You're surprisingly articulate."
+      ],
+      "why": "It unsettles you, so you look for their approval.",
+      "checks": [
+        "fog",
+        "debt"
+      ],
+      "move": "ask",
+      "counter": "Repeat the stinging word as a question, then wait.",
+      "reply": "Surprisingly?",
+      "fair": "An awkward compliment, quickly fixed.",
+      "day": null
+    },
+    {
+      "id": "confirmshaming",
+      "n": 30,
+      "name": "Confirmshaming",
+      "group": "feelings",
+      "def": "A \"no\" button written to embarrass or shame you.",
+      "sounds": [
+        "No thanks, I hate saving money."
+      ],
+      "why": "The way out is worded so that taking it describes you as foolish.",
+      "checks": [
+        "exit",
+        "debt"
+      ],
+      "move": "hold",
+      "counter": "Tap it anyway, since the wording is theirs and the choice is yours.",
+      "reply": "It only means no.",
+      "fair": "A button that says \"No thanks.\"",
+      "day": null
+    },
+    {
+      "id": "false-consensus",
+      "n": 31,
+      "name": "False consensus",
+      "group": "group",
+      "aka": [
+        "Bandwagon pressure",
+        "Peer pressure"
+      ],
+      "def": "Claiming everyone already agrees.",
+      "sounds": [
+        "The whole team's happy with this. You're the last one.",
+        "All the other parents have already signed off."
+      ],
+      "why": "Other people's agreement counts as evidence, and standing alone is uncomfortable. Even one ally makes it much easier to hold your view.",
+      "evidence": "strong",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "move": "ask",
+      "counter": "Ask who had concerns and what they were.",
+      "reply": "Who had concerns, and what were they?",
+      "fair": "A vote or a sign-off list you can see.",
+      "day": 18
+    },
+    {
+      "id": "borrowed-authority",
+      "n": 32,
+      "name": "Borrowed authority",
+      "group": "group",
+      "aka": [
+        "Name-dropping",
+        "Appeal to authority"
+      ],
+      "def": "Rank used in place of a reason.",
+      "sounds": [
+        "The VP wants this by Friday.",
+        "This comes from the top, so let's not overthink it."
+      ],
+      "why": "People defer to authority, so a senior name can stand in for a reason.",
+      "evidence": "strong",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "move": "check",
+      "counter": "Offer to help, then confirm the request with the person whose name was used.",
+      "reply": "Happy to help. Did she ask for Friday, or is that our guess? I'll confirm with her.",
+      "fair": "A forwarded note from the VP that says what she needs and by when.",
+      "day": 18
+    },
+    {
+      "id": "triangulation",
+      "n": 33,
+      "name": "Triangulation",
+      "group": "group",
+      "aka": [
+        "People are saying"
+      ],
+      "def": "Criticism from people who aren't there.",
+      "sounds": [
+        "A few people have said you're hard to work with."
+      ],
+      "why": "You can't question someone who isn't in the room, so the criticism can't be checked or answered.",
+      "checks": [
+        "fog",
+        "debt"
+      ],
+      "move": "ask",
+      "counter": "Show you want to fix it, then ask what happened and who you can talk to.",
+      "reply": "I'd like to fix that. What happened, and who should I talk to?",
+      "fair": "HR passing on a concern it must keep confidential, with specifics.",
+      "day": null
+    },
+    {
+      "id": "loyalty-test",
+      "n": 34,
+      "name": "Loyalty test",
+      "group": "group",
+      "def": "Your yes is made the proof of your trust, loyalty or love.",
+      "sounds": [
+        "If you trusted me, you wouldn't need a contract.",
+        "A real team player wouldn't be counting hours."
+      ],
+      "why": "A practical question becomes a judgment on you.",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "move": "hold",
+      "counter": "Say you do trust them, and keep the practical request as it is.",
+      "reply": "I do trust you. I'd want this in writing with anyone.",
+      "fair": "A friend hurt by your tone, who says so.",
+      "day": null
+    },
+    {
+      "id": "public-corner",
+      "n": 35,
+      "name": "Public corner",
+      "group": "group",
+      "aka": [
+        "Put on the spot"
+      ],
+      "def": "Asking in front of an audience.",
+      "sounds": [
+        "Let's go around the table. You'll donate, won't you?"
+      ],
+      "why": "Saying no in public costs face, and the audience is part of the ask.",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "move": "pause",
+      "counter": "Move your answer out of the room, to a time after the audience has gone.",
+      "reply": "Let me look at it after this and tell you by four.",
+      "fair": "An open call for volunteers, with nobody singled out.",
+      "day": null
+    },
+    {
+      "id": "veiled-threat",
+      "n": 36,
+      "name": "Veiled threat",
+      "group": "group",
+      "aka": [
+        "Implied threat"
+      ],
+      "def": "Hinting at a cost without saying it.",
+      "sounds": [
+        "People who question this don't tend to last."
+      ],
+      "why": "The cost is left unsaid, so you fill in the worst version yourself.",
+      "checks": [
+        "exit",
+        "fog"
+      ],
+      "move": "ask",
+      "counter": "Ask in writing what was meant and keep the answer, and if you feel unsafe, skip the question and get help.",
+      "reply": "Can you tell me what you mean by that?",
+      "fair": "An ally warning you honestly about the culture.",
+      "day": null
+    },
+    {
+      "id": "strategic-vagueness",
+      "n": 37,
+      "name": "Strategic vagueness",
+      "group": "info",
+      "aka": [
+        "Vague promise"
+      ],
+      "def": "A promise with no amount, date or owner.",
+      "sounds": [
+        "We'll take care of you at year end.",
+        "Let's see how it goes. I'm sure we can make it worth your while."
+      ],
+      "why": "With no details to weigh, you fill the gap with hope.",
+      "checks": [
+        "fog"
+      ],
+      "move": "check",
+      "counter": "Ask for the amount, the date and who decides, then send a short recap.",
+      "reply": "What amount are we talking about, by when, and who decides? I'll send a recap.",
+      "fair": "Someone who doesn't know yet, and tells you when they will.",
+      "day": null
+    },
+    {
+      "id": "omission",
+      "n": 38,
+      "name": "Omission",
+      "group": "info",
+      "aka": [
+        "Half-truth",
+        "Fine print"
+      ],
+      "def": "Leaving out the fact that would change your mind.",
+      "sounds": [
+        "There's a small service plan. (Left out: it runs 36 months.)"
+      ],
+      "why": "We don't notice what's missing, and nothing false was said.",
+      "checks": [
+        "fog"
+      ],
+      "move": "ask",
+      "counter": "Ask an open question that invites the part you haven't heard.",
+      "reply": "What do people wish they'd known before signing?",
+      "fair": "Something forgotten, and corrected right away.",
+      "day": null
+    },
+    {
+      "id": "jargon-flood",
+      "n": 39,
+      "name": "Jargon flood",
+      "group": "info",
+      "aka": [
+        "Technobabble"
+      ],
+      "def": "Complexity used to stop questions.",
+      "sounds": [
+        "It's a standard indexed instrument. I assumed you'd know that."
+      ],
+      "why": "People hide confusion to save face, so the questions stop.",
+      "checks": [
+        "fog"
+      ],
+      "move": "ask",
+      "counter": "Ask for the plain version, and ask what you could lose.",
+      "reply": "Explain it the way you would to a new customer. What can I lose?",
+      "fair": "An expert using normal shop talk, glad to explain.",
+      "day": null
+    },
+    {
+      "id": "moving-goalposts",
+      "n": 40,
+      "name": "Moving goalposts",
+      "group": "info",
+      "aka": [
+        "Raising the bar"
+      ],
+      "def": "The standard changes once you meet it.",
+      "sounds": [
+        "Good. Now we'd need to see two more quarters.",
+        "Great work on all three. Before we talk about the title, I'd like to see one more project."
+      ],
+      "why": "Being nearly there keeps you going, and each new bar seems to be the final one.",
+      "checks": [
+        "fog"
+      ],
+      "move": "check",
+      "counter": "Name what was agreed and what's done, ask what changed, and write down the new list.",
+      "reply": "In March we agreed on three things, and they're done. What changed? Let's write down the new list.",
+      "fair": "Conditions changed for everyone, and they say so.",
+      "day": 19
+    },
+    {
+      "id": "dangling-carrot",
+      "n": 41,
+      "name": "Dangling carrot",
+      "group": "info",
+      "aka": [
+        "Work for exposure"
+      ],
+      "def": "A future reward for free work now.",
+      "sounds": [
+        "Do this one free and there'll be plenty of paid work.",
+        "We can't pay for this first one, but think of the exposure."
+      ],
+      "why": "The reward is vivid, and the odds are never stated.",
+      "checks": [
+        "fog"
+      ],
+      "move": "trade",
+      "counter": "Offer a smaller paid piece in place of the free one.",
+      "reply": "I'd be glad to start with a smaller paid piece.",
+      "fair": "A written pilot with a price and an end date.",
+      "day": null
+    },
+    {
+      "id": "just-joking",
+      "n": 42,
+      "name": "Just joking",
+      "group": "info",
+      "aka": [
+        "Can't you take a joke"
+      ],
+      "def": "Humor as cover for a put-down.",
+      "sounds": [
+        "Relax, it was a joke."
+      ],
+      "why": "Objecting makes you look humorless, so your reaction becomes the problem.",
+      "checks": [
+        "debt"
+      ],
+      "move": "hold",
+      "counter": "Take their word that it was a joke, and say what you want anyway.",
+      "reply": "Got it. I still don't want jokes about that.",
+      "fair": "A joke that misfired, followed by a real \"sorry.\"",
+      "day": null
+    },
+    {
+      "id": "convenient-helplessness",
+      "n": 43,
+      "name": "Convenient helplessness",
+      "group": "info",
+      "aka": [
+        "Weaponized incompetence",
+        "Strategic incompetence"
+      ],
+      "def": "Doing it badly, or claiming to, so you take over.",
+      "sounds": [
+        "You're so much better at the schedule than I am.",
+        "I'd only mess it up. It's quicker if you do it."
+      ],
+      "why": "Fixing it yourself feels faster than explaining, so the job becomes yours.",
+      "checks": [
+        "debt"
+      ],
+      "move": "trade",
+      "counter": "Offer to show them once, and hand the job back.",
+      "reply": "I'll show you once, and then it's yours.",
+      "fair": "Someone new who's trying.",
+      "day": null
+    },
+    {
+      "id": "darvo",
+      "n": 44,
+      "name": "DARVO",
+      "group": "blame",
+      "aka": [
+        "Deny, attack, reverse victim and offender"
+      ],
+      "def": "Deny, attack, then claim to be the real victim.",
+      "sounds": [
+        "I never said that. You're paranoid. I'm the one being attacked here."
+      ],
+      "why": "You end up on trial, and onlookers may believe you less. In early research, onlookers who had learned the pattern were less swayed by it.",
+      "evidence": "weak",
+      "checks": [
+        "debt"
+      ],
+      "move": "hold",
+      "counter": "Skip your own defense, state one fact and say what you'd like done, and if you're afraid of this person, leave and get help instead.",
+      "reply": "I'm not going to argue about me. The report went out without my name, and I'd like that fixed today.",
+      "fair": "Someone wrongly accused, who denies it with specifics.",
+      "day": 19
+    },
+    {
+      "id": "reality-denial",
+      "n": 45,
+      "name": "Reality denial",
+      "group": "blame",
+      "aka": [
+        "Gaslighting"
+      ],
+      "def": "Repeated denial of events until you doubt your own memory.",
+      "sounds": [
+        "That never happened. You always make things up."
+      ],
+      "why": "It comes from someone you trust, often when there's nobody else to check with. The research is thin and the word gaslighting is overused, so keep it for a repeated pattern, not one disagreement about what happened.",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "move": "check",
+      "counter": "Check outside the conversation, with dated notes you keep private and a person you trust, and if you're afraid of this person, get help instead of arguing.",
+      "reply": "We remember it differently. I'm not going to argue about it.",
+      "fair": "Two honest people with different memories of one event.",
+      "day": null
+    },
+    {
+      "id": "blame-shift",
+      "n": 46,
+      "name": "Blame shift",
+      "group": "blame",
+      "aka": [
+        "Passing the buck"
+      ],
+      "def": "Their miss becomes your fault.",
+      "sounds": [
+        "If you'd reminded me, I wouldn't have missed it.",
+        "Well, nobody told me it was due today."
+      ],
+      "why": "There's usually a grain of truth in it, which makes it hard to push back.",
+      "checks": [
+        "debt"
+      ],
+      "move": "hold",
+      "counter": "Offer the help you can give, say whose job it was, and turn to the fix.",
+      "reply": "I can send reminders. The deadline was still yours. How do we recover?",
+      "fair": "You really did drop your part.",
+      "day": null
+    },
+    {
+      "id": "rewritten-agreement",
+      "n": 47,
+      "name": "Rewritten agreement",
+      "group": "blame",
+      "aka": [
+        "Revisionist history"
+      ],
+      "def": "Changing what was agreed, and sounding certain.",
+      "sounds": [
+        "We said draft, not final."
+      ],
+      "why": "With no record, the more confident memory wins.",
+      "checks": [
+        "fog"
+      ],
+      "move": "check",
+      "counter": "Go by your record, and offer to settle the new version now.",
+      "reply": "My note from the 4th says final. If that's changed, let's agree on the new version now.",
+      "fair": "An honest misunderstanding, which a recap also fixes.",
+      "day": null
+    },
+    {
+      "id": "idea-taken",
+      "n": 48,
+      "name": "Idea taken",
+      "group": "credit",
+      "aka": [
+        "Idea theft",
+        "Taking credit"
+      ],
+      "def": "Your idea, presented as theirs.",
+      "sounds": [
+        "What I've been thinking is, we should move the launch."
+      ],
+      "why": "Rooms remember an idea better than who said it first.",
+      "checks": [
+        "fog"
+      ],
+      "move": "hold",
+      "counter": "Welcome the support, say plainly when you raised it, and ask to take a part of the work.",
+      "reply": "Glad that's landing. When I raised that on Monday, my worry was the timeline. I'd like to take that part.",
+      "fair": "Two people reaching the same idea, or an honest slip.",
+      "day": 13
+    },
+    {
+      "id": "credit-fog",
+      "n": 49,
+      "name": "Credit fog",
+      "group": "credit",
+      "aka": [
+        "The royal we"
+      ],
+      "def": "\"We\" used to hide who did what.",
+      "sounds": [
+        "We pulled it together last night."
+      ],
+      "why": "Correcting a \"we\" can look petty.",
+      "checks": [
+        "fog"
+      ],
+      "move": "check",
+      "counter": "Set the record straight generously by naming who did which part, including the others.",
+      "reply": "I drafted the plan and Wei checked the numbers. Happy to walk you through either.",
+      "fair": "A leader sharing credit with a real team.",
+      "day": null
+    },
+    {
+      "id": "praise-and-dump",
+      "n": 50,
+      "name": "Praise and dump",
+      "group": "credit",
+      "aka": [
+        "Voluntold",
+        "Office housework"
+      ],
+      "def": "A compliment wrapped around work nobody wants.",
+      "sounds": [
+        "You're so organized. You should take the notes.",
+        "You're so good with people. You should handle the complaint calls."
+      ],
+      "why": "Refusing seems to reject the compliment.",
+      "checks": [
+        "debt"
+      ],
+      "move": "trade",
+      "counter": "Thank them, then propose a rotation or a swap.",
+      "reply": "Thanks. Let's rotate the notes. I can take next week's if someone takes today's.",
+      "fair": "A fair rotation, where your turn has come up.",
+      "day": null
+    },
+    {
+      "id": "steamroll",
+      "n": 51,
+      "name": "Steamroll",
+      "group": "credit",
+      "aka": [
+        "Railroading",
+        "Talking over"
+      ],
+      "def": "Interrupting or talking over you, or closing the topic before you can object.",
+      "sounds": [
+        "OK, so we're all agreed. Moving on.",
+        "Let me stop you there. We've covered this, so here's what we'll do."
+      ],
+      "why": "Momentum makes interrupting feel rude.",
+      "checks": [
+        "speed"
+      ],
+      "move": "hold",
+      "counter": "Speak before the topic closes, in one sentence that names your point.",
+      "reply": "Before we move on, I have one concern about cost.",
+      "fair": "A meeting running over, where the chair comes back to you.",
+      "day": 12
+    },
+    {
+      "id": "impersonation",
+      "n": 52,
+      "name": "Impersonation",
+      "group": "online",
+      "aka": [
+        "Imposter scam",
+        "Phishing"
+      ],
+      "def": "Posing as your boss, bank, an agency or family.",
+      "sounds": [
+        "It's the CEO. I'm in a meeting. I need you to handle something quietly.",
+        "This is your bank's fraud team. To protect your account, read me the code we just sent."
+      ],
+      "why": "Authority, urgency and secrecy arrive at once, which leaves no room to check.",
+      "checks": [
+        "speed",
+        "secrecy"
+      ],
+      "move": "leave",
+      "counter": "Hang up or close the message, then call the number you already have.",
+      "reply": "I'll call back on the number I already have.",
+      "fair": "Your bank really asking you to confirm a charge, and even then you call the number on your card.",
+      "day": 15
+    },
+    {
+      "id": "odd-payment",
+      "n": 53,
+      "name": "Odd payment method",
+      "group": "online",
+      "aka": [
+        "Gift card scam"
+      ],
+      "def": "A demand to pay by gift card, crypto, wire or payment app, to someone you can't check.",
+      "sounds": [
+        "Buy four $500 gift cards and read me the codes.",
+        "The fee has to go by wire today. We can't take cards for this."
+      ],
+      "why": "These payments are fast and hard to reverse, so the money is gone before anyone can check.",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "move": "leave",
+      "counter": "End the contact and pay nothing, since you owe no reply, and report it to the Federal Trade Commission.",
+      "reply": "I don't pay that way. Goodbye.",
+      "fair": "A friend you know in person, asking to split dinner.",
+      "day": null
+    },
+    {
+      "id": "overpayment",
+      "n": 54,
+      "name": "Overpayment",
+      "group": "online",
+      "aka": [
+        "Fake check scam",
+        "Refund scam"
+      ],
+      "def": "A check for too much, and a request to send part back.",
+      "sounds": [
+        "I sent $2,400 by mistake. Just send me back $1,900."
+      ],
+      "why": "The money seems to have arrived. When the check bounces, you owe the bank.",
+      "checks": [
+        "debt",
+        "speed"
+      ],
+      "move": "leave",
+      "counter": "Send nothing back, leave the money alone, and call your bank, because a fake check can take weeks to bounce.",
+      "reply": "I don't send refunds on checks. Please cancel it and send the right amount.",
+      "fair": "A customer who overpays by card and waits for the card refund.",
+      "day": null
+    },
+    {
+      "id": "slow-build-scam",
+      "n": 55,
+      "name": "Slow-build romance or investment",
+      "group": "online",
+      "aka": [
+        "Romance scam",
+        "Investment scam"
+      ],
+      "def": "Weeks of warmth, then a money request or a \"platform.\"",
+      "sounds": [
+        "My uncle taught me how to trade. Start with $200.",
+        "I'd be on a plane to see you tomorrow, but my account is frozen. Could you help with the fee?"
+      ],
+      "why": "Trust is built slowly, and small early wins look like proof.",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "move": "leave",
+      "counter": "Send nothing, stop replying, and tell someone in your life about the request.",
+      "reply": "I don't send money to people I haven't met. Goodbye.",
+      "fair": "A new friend who never brings up money.",
+      "day": null
+    },
+    {
+      "id": "fake-job",
+      "n": 56,
+      "name": "Fake job or task work",
+      "group": "online",
+      "aka": [
+        "Task scam",
+        "Job scam"
+      ],
+      "def": "Easy pay for simple tasks, then a deposit to \"unlock\" it.",
+      "sounds": [
+        "Earn $40 for every app you rate. Add $50 to open the next level.",
+        "You're hired! Before your first shift, please buy the starter kit through this link."
+      ],
+      "why": "Hope does part of the work, and small early payouts look like proof.",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "move": "leave",
+      "counter": "Stop replying and send nothing, because real work doesn't ask you to pay to get paid.",
+      "reply": "I don't pay to get paid.",
+      "fair": "A recruiter with a company address, a job page and an interview.",
+      "day": null
+    },
+    {
+      "id": "subscription-trap",
+      "n": 57,
+      "name": "Subscription trap",
+      "group": "online",
+      "aka": [
+        "Free trial trap"
+      ],
+      "def": "Easy to join, hard to leave.",
+      "sounds": [
+        "Start your 7-day trial for $1.",
+        "To cancel, call us on a weekday between ten and four."
+      ],
+      "why": "Forgetting and friction do the selling. The trial renews while you're busy, and leaving takes more steps than joining.",
+      "checks": [
+        "exit",
+        "fog"
+      ],
+      "move": "check",
+      "counter": "Before you enter a card, find the cancel page and set a calendar alert for the day before it renews.",
+      "reply": "How do I cancel, and what does it cost after the trial?",
+      "fair": "A trial that simply ends.",
+      "day": null
+    },
+    {
+      "id": "quiz-funnel",
+      "n": 58,
+      "name": "Quiz funnel",
+      "group": "online",
+      "def": "A long quiz, a flattering \"profile,\" then a personal price.",
+      "sounds": [
+        "Your results: high potential. Your plan is ready.",
+        "Your personal plan is ready. Your price is reserved for the next 10 minutes."
+      ],
+      "why": "Each small answer commits you a little more. The flattering profile fits nearly everyone but feels written for you, which is known as the Barnum effect.",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "move": "ask",
+      "counter": "Ask yourself what the result said that isn't true of most people, then look up the price.",
+      "reply": "What did it tell me that isn't true of most people?",
+      "fair": "A quiz that shows the price and the full result first.",
+      "day": 1
+    },
+    {
+      "id": "secrecy-demand",
+      "n": 59,
+      "name": "Secrecy demand",
+      "group": "online",
+      "aka": [
+        "Keep this between us"
+      ],
+      "def": "You're told to keep it secret from the one person who'd spot it.",
+      "sounds": [
+        "Don't mention this to your bank. They'll only slow it down.",
+        "Let's keep this between us for now. Your manager doesn't need to be in the loop."
+      ],
+      "why": "It cuts you off from a second opinion, right when one would help most.",
+      "checks": [
+        "secrecy"
+      ],
+      "move": "check",
+      "counter": "Say you check things like this with someone first, then do it, and if money is involved, stop there and leave.",
+      "reply": "I run things like this past someone first.",
+      "fair": "A surprise party, or a confidentiality agreement you're free to show a lawyer.",
+      "day": 15
+    }
+  ]
+}

@@ -1,0 +1,585 @@
+{
+  "myths": [
+    {
+      "id": "eye-cues",
+      "claim": "Eye movements show when someone is lying",
+      "verdict": "myth",
+      "body": "Which way someone looks tells you nothing about whether they're lying. The idea comes from NLP, which says people look one way when they remember and another way when they make something up. Three studies by one team tested it and found no such pattern, and people who were taught the rule were no better at telling truth from lies.",
+      "instead": "Ask for a detail you can check, then check it.",
+      "cite": "Wiseman et al. (2012)"
+    },
+    {
+      "id": "nlp",
+      "claim": "NLP is a proven way to read and influence people",
+      "verdict": "myth",
+      "body": "NLP, short for neuro-linguistic programming, is a brand, not a finding. One review of decades of journal studies found that only a small share supported its claims, and a separate review of NLP for health problems found few good studies and little evidence that it helps. The useful parts, like listening and asking, were never its own.",
+      "instead": "Keep the plain parts: listen, play back what you heard, and ask.",
+      "cite": "Witkowski (2010); Sturt et al. (2012)"
+    },
+    {
+      "id": "microexpressions",
+      "claim": "Microexpression training lets you catch lies",
+      "verdict": "myth",
+      "body": "Microexpressions are split-second flashes of feeling on a face. In one experiment, people trained with a well-known microexpression tool were no better at telling truth from lies than people given fake training or none. The researchers note that these flashes are rare and show up in truthful people too.",
+      "instead": "Leave faces alone, listen to what is said, and ask about the part you can check.",
+      "cite": "Jordan et al. (2019)"
+    },
+    {
+      "id": "body-language",
+      "claim": "You can spot a lie from body language",
+      "verdict": "myth",
+      "body": "Across a very large body of studies, people judging truth from lies were right about 54 percent of the time. A coin gets 50. People who judge credibility for a living scored no better, mainly because the signs themselves are faint, not because people watch for the wrong ones.",
+      "instead": "Check the request, not the person: ask what happens if you wait, and confirm with a source you trust.",
+      "cite": "Bond & DePaulo (2006); Hartwig & Bond (2011)"
+    },
+    {
+      "id": "93-percent",
+      "claim": "93 percent of communication is nonverbal",
+      "verdict": "myth",
+      "body": "The number comes from two 1967 experiments in which people judged how a speaker felt from single words, a tone of voice and a photo of a face. Albert Mehrabian, who ran them, has said the figures apply only when someone is talking about feelings or attitudes. They say nothing about how much your words count in a meeting, a pitch or a request.",
+      "instead": "Work on the words first: put your point in the first sentence.",
+      "cite": "Mehrabian & Wiener (1967); Mehrabian & Ferris (1967)"
+    },
+    {
+      "id": "power-pose",
+      "claim": "Power poses change your hormones and your performance",
+      "verdict": "myth",
+      "body": "A 2022 review that pooled many experiments found no reliable effect of posture on hormones. People did say they felt somewhat more confident when upright than when slumped, but most studies had no neutral posture to compare with, so slumping may simply feel worse. Effects on what people actually did were weaker and less reliable.",
+      "instead": "Sit or stand upright if it feels better, then put your effort into your first sentence.",
+      "cite": "Körner et al. (2022)"
+    },
+    {
+      "id": "mirroring",
+      "claim": "Mirroring someone builds rapport",
+      "verdict": "contested",
+      "body": "In the best-known study, people copied a stranger's mannerisms without noticing, and people who were copied liked the other person more. A later rerun of part of that work found the copying for smiles but not for the other gestures. That is thin support for copying someone on purpose.",
+      "instead": "Listen, and play back what you heard in your own words.",
+      "cite": "Chartrand & Bargh (1999); Förster et al. (2022)"
+    },
+    {
+      "id": "21-days",
+      "claim": "It takes 21 days to form a habit",
+      "verdict": "myth",
+      "body": "The number traces back to a 1960 self-help book by a plastic surgeon, who noticed that patients took about three weeks to get used to a new face. When researchers tracked people building real habits, about two months was typical, and the range ran from a few days to most of a year.",
+      "instead": "Treat the 28 sessions as a start, and keep practicing the two moves you use most.",
+      "cite": "Gardner (2012); Singh et al. (2024)"
+    },
+    {
+      "id": "name-the-feeling",
+      "claim": "Always name the feeling first",
+      "verdict": "contested",
+      "body": "It depends. In one study, putting a strong feeling into words eased it, and doing the same with a mild feeling made it worse. In another, naming a feeling before trying to see the situation differently left people feeling worse than skipping the naming did.",
+      "instead": "Name a strong feeling if that helps you, and for a mild one just carry on.",
+      "cite": "Levy-Gigi & Shamay-Tsoory (2022); Nook et al. (2021)"
+    },
+    {
+      "id": "love-languages",
+      "claim": "Everyone has a love language, and partners should match it",
+      "verdict": "weak",
+      "body": "A 2024 review found little support for the main ideas: that each person has one preferred love language, that there are exactly five, and that couples are happier when they match. In the studies it covered, every kind of care went with happier relationships, whatever people said they preferred.",
+      "instead": "Ask the person what they'd like.",
+      "cite": "Impett, Park & Muise (2024)"
+    },
+    {
+      "id": "divorce-prediction",
+      "claim": "Gottman can predict divorce with 90 percent accuracy",
+      "verdict": "contested",
+      "body": "The famous figure came from formulas worked out after the researchers already knew which couples had split up. When two other researchers built a formula that way on half of a survey sample and tried it on the other half, it did far worse, and most of the divorces it predicted did not happen. His descriptions of how couples argue still have some support.",
+      "instead": "Skip the prediction and keep the practical part: raise a problem gently, with one example and what you'd like.",
+      "cite": "Heyman & Slep (2001)"
+    },
+    {
+      "id": "cynics",
+      "claim": "Cynics see people more clearly",
+      "verdict": "myth",
+      "body": "Many people assume cynics are sharper. In data from a very large number of people in many countries, the more cynical scored no better on thinking and knowledge tests, and often worse. In one lab study, people who trust more were better at spotting lies, not worse.",
+      "instead": "Start from trust, and run the five checks on the request when something feels off.",
+      "cite": "Stavrova & Ehlebracht (2019); Carter & Weber (2010)"
+    },
+    {
+      "id": "gut-feeling",
+      "claim": "Trust your gut about people",
+      "verdict": "contested",
+      "body": "When people judge whether someone is telling the truth just by watching and listening, they are right only a little more often than a coin flip. Being suspicious does not fix it. In one study it helped people catch more lies and made them doubt more true statements, so the gains and losses canceled out.",
+      "instead": "Treat a gut feeling as a reason to ask a question, not as an answer, and if the feeling is fear, leave first.",
+      "cite": "Bond & DePaulo (2006); Kim & Levine (2011)"
+    }
+  ],
+  "resources": [
+    {
+      "topic": "Spotting pressure and scams",
+      "items": [
+        {
+          "title": "How To Avoid a Scam",
+          "by": "Federal Trade Commission",
+          "kind": "Article",
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+          "free": true,
+          "start": true,
+          "note": "The four signs of a scam, and what to do when you see one. Pairs with the five checks."
+        },
+        {
+          "title": "Deceptive Patterns",
+          "by": "Harry Brignull",
+          "kind": "Article",
+          "url": "https://deceptive.design/",
+          "free": true,
+          "note": "Names and examples of tricks built into apps and checkouts, such as fake urgency, hidden costs and plans that are hard to cancel."
+        },
+        {
+          "title": "Calling Bullshit: Syllabus",
+          "by": "Carl Bergstrom and Jevin West, University of Washington",
+          "kind": "Course",
+          "url": "https://callingbullshit.org/syllabus.html",
+          "free": true,
+          "note": "A university course on misleading numbers and charts. The readings are linked, and the lectures are on video."
+        },
+        {
+          "title": "Influence, New and Expanded",
+          "by": "Robert Cialdini",
+          "kind": "Book",
+          "free": false,
+          "note": "Why these tactics work on careful people. Library: borrow it free with Libby and a library card."
+        },
+        {
+          "title": "Nobody's Fool",
+          "by": "Daniel Simons and Christopher Chabris",
+          "kind": "Book",
+          "free": false,
+          "note": "How scams and hoaxes use habits of thinking that usually serve us well. Library: borrow it free with Libby and a library card."
+        },
+        {
+          "title": "Duped",
+          "by": "Timothy R. Levine",
+          "kind": "Book",
+          "free": false,
+          "note": "A researcher on why we believe what we're told, careful people included. Academic in tone. Library: borrow it free with Libby and a library card."
+        }
+      ]
+    },
+    {
+      "topic": "Holding your ground",
+      "items": [
+        {
+          "title": "Assert Yourself!",
+          "by": "Centre for Clinical Interventions",
+          "kind": "Workbook",
+          "url": "https://www.cci.health.wa.gov.au/resources/looking-after-yourself/assertiveness",
+          "free": true,
+          "start": true,
+          "note": "A full workbook in ten modules from a public clinic in Western Australia, including saying no and handling criticism."
+        },
+        {
+          "title": "Dialectical Behavior Therapy (DBT): DBT-RU Channel",
+          "by": "Rutgers DBT clinic, listed by UC Berkeley health services",
+          "kind": "Video",
+          "url": "https://uhs.berkeley.edu/publications/dialectical-behavior-therapy-dbt-dbt-ru-channel",
+          "free": true,
+          "note": "Short skill videos. Look for interpersonal effectiveness, which covers asking for things and saying no. The page links to the channel."
+        },
+        {
+          "title": "Defy",
+          "by": "Sunita Sah",
+          "kind": "Book",
+          "free": false,
+          "note": "Why we go along with things we doubt, by a researcher who studies it. Library: borrow it free with Libby and a library card."
+        }
+      ]
+    },
+    {
+      "topic": "Being heard",
+      "items": [
+        {
+          "title": "Write shorter messages",
+          "by": "Todd Rogers and Jessica Lasky-Fink, Harvard Kennedy School",
+          "kind": "Article",
+          "url": "https://www.hks.harvard.edu/sites/default/files/HKSEE/HKSEE%20PDFs/Write%20shorter%20messages.pdf",
+          "free": true,
+          "start": true,
+          "note": "A short PDF on field tests where shorter, plainer messages got more replies. Goes with Day 8."
+        },
+        {
+          "title": "How to Speak",
+          "by": "Patrick Winston, MIT OpenCourseWare",
+          "kind": "Video",
+          "url": "https://ocw.mit.edu/courses/res-tll-005-how-to-speak-january-iap-2018/",
+          "free": true,
+          "note": "A lecture of about an hour on how to open, structure and end a talk."
+        },
+        {
+          "title": "Think Fast, Talk Smart: Communication Techniques",
+          "by": "Matt Abrahams, Stanford Graduate School of Business",
+          "kind": "Podcast",
+          "url": "https://podcasts.apple.com/us/podcast/think-fast-talk-smart-communication-techniques/id1494989268",
+          "free": true,
+          "note": "Interviews on speaking clearly, including when you have had no time to prepare. Good for commutes."
+        },
+        {
+          "title": "My First Meeting",
+          "by": "Toastmasters International",
+          "kind": "Community",
+          "url": "https://www.toastmasters.org/membership/my-first-meeting",
+          "free": true,
+          "note": "Real people, a clock and feedback, which no app can give. Visiting a club as a guest is free. Joining costs money."
+        }
+      ]
+    },
+    {
+      "topic": "Credit at work",
+      "items": [
+        {
+          "title": "Get your work recognized: write a brag document",
+          "by": "Julia Evans",
+          "kind": "Article",
+          "url": "https://jvns.ca/blog/brag-documents/",
+          "free": true,
+          "start": true,
+          "note": "How to keep a running list of what you did, so credit does not depend on memory. Goes with Day 13 and the work log."
+        },
+        {
+          "title": "My coworker is taking credit for my ideas",
+          "by": "Alison Green, Ask a Manager",
+          "kind": "Article",
+          "url": "https://www.askamanager.org/2016/11/my-coworker-is-taking-credit-for-my-ideas.html",
+          "free": true,
+          "note": "Wording for asking a coworker to name you, and lines for speaking up in the meeting yourself."
+        },
+        {
+          "title": "My coworker is taking credit for my ideas and work",
+          "by": "Alison Green, Ask a Manager",
+          "kind": "Article",
+          "url": "https://www.askamanager.org/2010/02/my-coworker-is-taking-credit-for-my.html",
+          "free": true,
+          "note": "For a coworker who leans on your help and gets the praise. The advice is to step back and do your own work."
+        }
+      ]
+    },
+    {
+      "topic": "Influence and negotiation",
+      "items": [
+        {
+          "title": "Power and Negotiation: Lecture Notes",
+          "by": "Ofer Sharone, MIT OpenCourseWare",
+          "kind": "Course",
+          "url": "https://ocw.mit.edu/courses/15-665-power-and-negotiation-spring-2014/pages/lecture-notes/",
+          "free": true,
+          "start": true,
+          "note": "Lecture slides from a graduate course. Good background for Days 24 and 25. Some slides refer to exercises done only in class."
+        },
+        {
+          "title": "BATNA 101: How to Boost Your Power at the Bargaining Table",
+          "by": "Program on Negotiation at Harvard Law School",
+          "kind": "Article",
+          "url": "https://www.pon.harvard.edu/freemium/batna-basics-boost-your-power-at-the-bargaining-table/",
+          "free": true,
+          "note": "A short report on working out your best alternative before you negotiate. Free in exchange for your email address."
+        },
+        {
+          "title": "Dealing with Difficult People",
+          "by": "Program on Negotiation at Harvard Law School",
+          "kind": "Article",
+          "url": "https://www.pon.harvard.edu/freemium/dealing-with-difficult-people/",
+          "free": true,
+          "note": "A short report on hard-bargaining moves and how to answer them. Free in exchange for your email address."
+        },
+        {
+          "title": "Getting to Yes",
+          "by": "Roger Fisher, William Ury and Bruce Patton",
+          "kind": "Book",
+          "free": false,
+          "note": "The standard framework: interests, options and your best alternative. Library: borrow it free with Libby and a library card."
+        },
+        {
+          "title": "Negotiation Genius",
+          "by": "Deepak Malhotra and Max Bazerman",
+          "kind": "Book",
+          "free": false,
+          "note": "The evidence side of negotiating, from two researchers who teach it. Library: borrow it free with Libby and a library card."
+        },
+        {
+          "title": "You Have More Influence Than You Think",
+          "by": "Vanessa Bohns",
+          "kind": "Book",
+          "free": false,
+          "note": "The case for asking, by a researcher who studies how often people say yes. Library: borrow it free with Libby and a library card."
+        },
+        {
+          "title": "Never Split the Difference",
+          "by": "Chris Voss with Tahl Raz",
+          "kind": "Book",
+          "free": false,
+          "note": "Useful phrasing for questions. Read it as stories, not research. Library: borrow it free with Libby and a library card."
+        }
+      ]
+    },
+    {
+      "topic": "Starting a business",
+      "items": [
+        {
+          "title": "How to talk to users",
+          "by": "Gustaf Alströmer, Y Combinator",
+          "kind": "Video",
+          "url": "https://www.ycombinator.com/library/Iq-how-to-talk-to-users",
+          "free": true,
+          "start": true,
+          "note": "A short talk, with a transcript, on who to interview, how to run the conversation and how to read what you hear. For Day 23."
+        },
+        {
+          "title": "Eric Migicovsky: How to Talk to Users",
+          "by": "Y Combinator",
+          "kind": "Video",
+          "url": "https://www.youtube.com/watch?v=MT4Ig2uqjTc",
+          "free": true,
+          "note": "An earlier lecture on the same skill: ask about their life and the last time it happened, not about your idea."
+        },
+        {
+          "title": "How to Build a Startup",
+          "by": "Steve Blank, Udacity",
+          "kind": "Course",
+          "url": "https://www.udacity.com/course/how-to-build-a-startup--ep245",
+          "free": true,
+          "note": "The whole customer-development method, step by step. Listed as a free course."
+        },
+        {
+          "title": "How Mentoring Works",
+          "by": "SCORE",
+          "kind": "Mentoring",
+          "url": "https://www.score.org/find-mentor",
+          "free": true,
+          "note": "Free one-on-one mentoring for people starting or running a US business. Use this page to ask for a mentor."
+        },
+        {
+          "title": "The Mom Test",
+          "by": "Rob Fitzpatrick",
+          "kind": "Book",
+          "free": false,
+          "note": "A short book on asking what people did, not what they think of your idea. Library, or low cost to buy."
+        }
+      ]
+    },
+    {
+      "topic": "Calm and social anxiety",
+      "items": [
+        {
+          "title": "Stepping Out of Social Anxiety",
+          "by": "Centre for Clinical Interventions",
+          "kind": "Workbook",
+          "url": "https://www.cci.health.wa.gov.au/resources/looking-after-yourself/social-anxiety",
+          "free": true,
+          "start": true,
+          "note": "The closest free match to treatment: a ten-module workbook, with modules on safety behaviors and attention."
+        },
+        {
+          "title": "Social Anxiety Disorder: What You Need to Know",
+          "by": "National Institute of Mental Health",
+          "kind": "Article",
+          "url": "https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness",
+          "free": true,
+          "note": "When it is more than shyness, what treatment looks like, and how to find help."
+        },
+        {
+          "title": "Small Talk",
+          "by": "Greater Good in Action, UC Berkeley",
+          "kind": "Article",
+          "url": "https://ggia.berkeley.edu/practice/small_talk",
+          "free": true,
+          "note": "A ten-minute practice: one short conversation with someone you don't know. A gentle version of the Day 3 mission."
+        },
+        {
+          "title": "How to Be Yourself",
+          "by": "Ellen Hendriksen",
+          "kind": "Book",
+          "free": false,
+          "note": "A readable account of the approach behind Day 3, by a clinical psychologist. Library: borrow it free with Libby and a library card."
+        }
+      ]
+    },
+    {
+      "topic": "Close relationships",
+      "items": [
+        {
+          "title": "Active Listening",
+          "by": "Greater Good in Action, UC Berkeley",
+          "kind": "Article",
+          "url": "https://ggia.berkeley.edu/practice/active_listening",
+          "free": true,
+          "start": true,
+          "note": "A ten-minute practice in steps: say back what you heard, ask, and hold the advice. Goes with Day 20."
+        },
+        {
+          "title": "How to Disagree Better: Strategies for Constructive Conversations",
+          "by": "Julia Minson on the Harvard EdCast",
+          "kind": "Podcast",
+          "url": "https://www.gse.harvard.edu/ideas/edcast/26/02/how-disagree-better-strategies-constructive-conversations",
+          "free": true,
+          "note": "Staying open to the other side without giving in. Her book has the same title, so try the library too."
+        },
+        {
+          "title": "Difficult Conversations",
+          "by": "Douglas Stone, Bruce Patton and Sheila Heen",
+          "kind": "Book",
+          "free": false,
+          "note": "Separating what was said from what you concluded about it. Library: borrow it free with Libby and a library card."
+        }
+      ]
+    },
+    {
+      "topic": "Thinking clearly",
+      "items": [
+        {
+          "title": "Calibrate Your Judgment",
+          "by": "Clearer Thinking",
+          "kind": "Tool",
+          "url": "https://www.clearerthinking.org/tools/calibrate-your-judgment",
+          "free": true,
+          "start": true,
+          "note": "Practice for learning what 70 percent sure feels like. Pairs with the predictions you make before missions. Needs a free account."
+        }
+      ]
+    },
+    {
+      "topic": "Getting the books",
+      "items": [
+        {
+          "title": "Libby",
+          "by": "OverDrive",
+          "kind": "Tool",
+          "url": "https://www.overdrive.com/apps/libby",
+          "free": true,
+          "start": true,
+          "note": "Ebooks and audiobooks on your phone, free with a public library card."
+        }
+      ]
+    }
+  ],
+  "sos": [
+    {
+      "id": "rushed",
+      "title": "I'm being pushed for an answer",
+      "when": "Someone wants a yes right now",
+      "steps": [
+        "**Pause.** Breathe out. You can answer later.",
+        "Say one line and name a time. Skip the apology, then stop talking.",
+        "If they push, **ask** what's driving the date. If it can't wait and you can't check it, pass."
+      ],
+      "lines": [
+        "Let me check and get back to you by three.",
+        "I don't decide on the spot. You'll have my answer tomorrow by ten.",
+        "What's driving the date? If it can't wait until tomorrow, I'll have to pass."
+      ],
+      "after": "Decide on your own clock, then go back with a clear yes, no or trade by the time you named."
+    },
+    {
+      "id": "regret",
+      "title": "I said yes and wish I hadn't",
+      "when": "A quick yes is sitting badly with you",
+      "steps": [
+        "A late answer is still an answer. Go back soon, before plans get built on your yes.",
+        "Lead with the change, in one sentence. One short sorry if it costs them something. No invented excuse.",
+        "**Trade** if you honestly can: say what you can do. If there's nothing, stop there."
+      ],
+      "lines": [
+        "I've thought about it since, and I need to change my answer.",
+        "I said yes too fast. I can't take that on.",
+        "I can't do what I agreed to. Here's what I can do."
+      ],
+      "after": "Put the new arrangement in a two-line recap, so you both have the same version."
+    },
+    {
+      "id": "pushed-again",
+      "title": "They keep pushing after my no",
+      "when": "You said no, and the ask keeps coming back",
+      "steps": [
+        "**Hold.** Acknowledge them briefly, then give the same answer in nearly the same words.",
+        "Add no new reasons. Each one is something new to argue with.",
+        "After the third push, stop repeating. Offer a **trade**, the safer move with a boss, or end the conversation."
+      ],
+      "lines": [
+        "I hear you, and it's still no.",
+        "If I take this on, what should move?",
+        "I've answered this, so I'm going to head out."
+      ],
+      "after": "If it comes up again tomorrow, give the same answer in the same words."
+    },
+    {
+      "id": "blank",
+      "title": "My mind went blank",
+      "when": "You can't find the words and they're waiting",
+      "steps": [
+        "**Pause.** Buy time before anything else. Say you need a second, and take it.",
+        "Put your attention on them. What did they just say? Play it back, or **ask** about it.",
+        "Still blank? Move the answer to later. A late reply still counts."
+      ],
+      "lines": [
+        "Give me a second to think.",
+        "Tell me more about that.",
+        "I'd like to think that over. I'll get back to you by end of day."
+      ],
+      "after": "Write down the one sentence you wanted, and if it still matters tomorrow, go back and say it."
+    },
+    {
+      "id": "talked-over",
+      "title": "I'm being talked over",
+      "when": "You were cut off, or the topic is closing without you",
+      "steps": [
+        "**Hold.** Take the floor back with one line, in an even voice. No apology, no wind-up.",
+        "Finish your sentence. Then stop.",
+        "Cut off again? Say you'll send your point after this, and do it."
+      ],
+      "lines": [
+        "I'd like to finish that thought.",
+        "Before we move on, I have one point.",
+        "I'll send the rest of my point after this."
+      ],
+      "after": "Send your point in two lines to the group, so it's in writing under your name."
+    },
+    {
+      "id": "credit",
+      "title": "Someone took credit for my work",
+      "when": "Your idea or work was presented as someone else's",
+      "steps": [
+        "Start from the generous reading. It may be an honest slip, so skip the accusation.",
+        "**Hold.** State your part as a plain fact, in one calm line. Credit others by name where it's true.",
+        "Not settled? Talk to the person in private next. Your manager comes after that."
+      ],
+      "lines": [
+        "Glad that's landing. I raised it earlier, and I'd like to take that part.",
+        "That part was my work. I'm happy to walk anyone through it.",
+        "I'd like to present the part I worked on."
+      ],
+      "after": "Send a two-line recap that says who did what, and add the work to your own log with today's date."
+    },
+    {
+      "id": "heated",
+      "title": "It got heated",
+      "when": "Voices are rising, yours or theirs",
+      "steps": [
+        "Slow it down. Breathe out, speak more slowly and say less.",
+        "**Pause.** Stop arguing the point. Ask for a break and name a time to pick it up.",
+        "Leaving is always allowed. If you feel unsafe, skip the lines and just **leave**."
+      ],
+      "lines": [
+        "I want to sort this out. Let's pick it up at three.",
+        "I need ten minutes. Then I'll come back to this.",
+        "I'm going to step out now."
+      ],
+      "after": "When you're both calm, reopen it with one fact and one request, and if this person frightens you, skip that and open the Help page, which lists people you can call."
+    },
+    {
+      "id": "off",
+      "title": "Something feels off",
+      "when": "A request or message doesn't sit right",
+      "steps": [
+        "**Pause.** Don't click, pay, sign or send anything yet. A message can wait.",
+        "**Check** the request, not the person. Hurried? Told to keep quiet? Unclear cost? Made to feel you owe? Penalty for saying no?",
+        "None or one: treat it as fair, and ask if unsure. Two or more: pause and check. Secrecy plus money, or fear: **leave**."
+      ],
+      "lines": [
+        "Let me get back to you.",
+        "I run things like this past someone first.",
+        "I'll call back on the number I already have."
+      ],
+      "after": "Confirm it through a number or address you already had, tell one person you trust, and if someone frightens you or money is already gone, the Help page lists who to call."
+    }
+  ]
+}
