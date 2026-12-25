@@ -27,7 +27,10 @@ const contentDir = arg('content');
 const shotsDir = arg('shots');
 const scale = Number(arg('scale', '1'));
 const PORT = Number(arg('port', '4317'));
-const BASE = `http://127.0.0.1:${PORT}/`;
+// Served from a sub-folder, as on GitHub Pages, so a path that only works at
+// the top of a site fails here.
+const SUBPATH = '/Decode';
+const BASE = `http://127.0.0.1:${PORT}${SUBPATH}/`;
 
 // iPhone 16 Pro: 402 x 874 points. The insets imitate the Home Screen app,
 // where the page runs under the status bar and above the home indicator.
@@ -38,7 +41,7 @@ if (shotsDir) fs.mkdirSync(shotsDir, { recursive: true });
 
 // With another content folder, the offline file list has to describe that folder.
 const overrides = contentDir ? { '/sw-assets.js': renderAssets({ content: path.resolve(contentDir) }).body } : null;
-const server = await startServer({ port: PORT, content: contentDir, overrides });
+const server = await startServer({ port: PORT, content: contentDir, overrides, base: SUBPATH });
 const browser = await chromium.launch();
 const context = await browser.newContext({
   viewport: VIEWPORT,

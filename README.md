@@ -49,7 +49,7 @@ GitHub Pages is free for public repositories. The site address is public, but an
 - Everything you enter is stored only on the device, in the browser's local storage.
 - The app makes no network requests except to load its own files. A content security policy in `index.html` blocks everything else.
 - Links to other sites, and to an AI app for optional role-play, open only when you tap them. Text you typed is never placed in a link.
-- iOS can clear the storage of a web app that has not been opened for a long time. Use **Settings → Save a backup file** every couple of weeks. The app reminds you.
+- Nothing is synced or backed up for you. Safari clears a site's storage after about a week without a visit. The Home Screen app is treated more gently, but iOS can still clear its storage, and removing the icon may delete the data with it. Use **Settings → Save a backup file** every couple of weeks. The app reminds you.
 
 ## Run it on a computer
 
