@@ -141,11 +141,11 @@
       "day": 3,
       "type": "spot",
       "ctx": "Sprint planning · whole team",
-      "setup": "Nine people are on the call. You fixed two billing bugs last month. The engineering manager is going through unassigned tickets and stops at one.",
+      "setup": "Nine people are on the call, and it is nearly over. You fixed two billing bugs last month. The engineering manager stops at one last unassigned ticket.",
       "lines": [
         {
           "who": "Elena",
-          "text": "I need an owner for the refund bug, and you know billing better than anyone here. Will you take it? If your plate's full, say so, and Nate and I will split it."
+          "text": "Before everyone drops: I need an owner for the refund bug, and you know billing better than anyone here. Will you take it? If your plate's full, say so, and Nate and I will split it."
         }
       ],
       "verdict": "fair",
@@ -676,7 +676,7 @@
       "lines": [
         {
           "who": "Fatima",
-          "text": "One script could send 10,000 reset emails an hour from our domain. It happened to the signup team in May. Your call: rate-limit it now, or log the risk."
+          "text": "One script could send up to 10,000 reset emails an hour from our domain. It happened to the signup team in May. Your call: rate-limit it now, or log the risk."
         }
       ],
       "verdict": "fair",
@@ -1476,7 +1476,7 @@
       "lines": [
         {
           "who": "Priya",
-          "text": "This is looking better. Before I approve, I'd also like the handler moved to the new pattern, and let's revisit the naming while we're in there."
+          "text": "This is looking better. I can't approve it yet, though. I'd also like the handler moved to the new pattern, and let's revisit the naming while we're in there. Then I'll see what else comes up."
         }
       ],
       "verdict": "pressure",
@@ -1485,7 +1485,7 @@
         "fog",
         "exit"
       ],
-      "tell": "Each finished list is followed by a new one, none of them is called the last, and approval waits each time.",
+      "tell": "Each finished list is followed by a new one, \"what else comes up\" promises another, and approval waits each time.",
       "why": "Nine days in, one more round always looks cheaper than asking where the finish line is.",
       "move": "check",
       "line": "I've done both lists. What changed? Let's write down everything that's left, and I'll do that list once."
@@ -1848,7 +1848,7 @@
       "lines": [
         {
           "who": "Petra",
-          "text": "OK, thanks, that's fair! Quick thought: what if we cut it to only the signup funnel chart? Would two weeks be enough time for that, or is it still too much?"
+          "text": "OK, thanks, that's fair! Quick thought: what about only the signup funnel chart? Would two weeks be enough time for that, or is it still too much?"
         }
       ],
       "verdict": "fair",

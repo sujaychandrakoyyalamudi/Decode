@@ -301,7 +301,7 @@
       "lines": [
         {
           "who": "Carmen",
-          "text": "I know you already said no, and I'm asking again anyway. The league moved opening day to the 28th, so Friday no longer matters. Would you look at the order again? If it's still no, I'll understand."
+          "text": "I know you already said no, and I'm asking again anyway. Good news: the league moved opening day to the 28th, so Friday no longer matters. Would you look at the order again? If it's still no, I'll understand."
         }
       ],
       "verdict": "fair",
@@ -750,7 +750,7 @@
       "lines": [
         {
           "who": "Andre",
-          "text": "I love the proposal, I really do. My director will never sign off on $4,800, though. If you can get it to $3,500, I can push it through this week."
+          "text": "I love the proposal. My director will never sign off on $4,800, though. Say yes to $3,500 on this call and I can push it through this week. Either way, I need an answer before we hang up."
         }
       ],
       "verdict": "pressure",
@@ -759,7 +759,7 @@
         "fog",
         "speed"
       ],
-      "tell": "The no is a guess about a director who isn't on the call, only your price is asked to move, and \"this week\" is the hurry.",
+      "tell": "The no is a guess about a director who isn't on the call, only your price is asked to move, and the answer is wanted before you hang up.",
       "why": "You give ground, they give none, and there is nobody to ask why.",
       "move": "check",
       "line": "Thanks. Has the director seen the quote? I'd like ten minutes with both of you before I change anything."
@@ -1119,7 +1119,7 @@
       "day": 17,
       "type": "spot",
       "ctx": "Email from a store owner",
-      "setup": "You write product descriptions for online shops at $30 each. A kitchenware store asked for one free sample to judge your style. You sent it yesterday.",
+      "setup": "You write product descriptions for online shops at $30 each. A kitchenware store with twelve products asked for one free sample to judge your style. You sent it yesterday.",
       "lines": [
         {
           "who": "Mateo",
@@ -1310,7 +1310,7 @@
       "lines": [
         {
           "who": "Raj",
-          "text": "We've gone through the numbers. Before we talk about a yearly contract, we'd want to see one more quarter, and at our second warehouse this time."
+          "text": "We've gone through the numbers, and they're fine. We're not ready to talk about a yearly contract, though. We'd want one more quarter first, at our second warehouse this time. Then we'll see where we are."
         }
       ],
       "verdict": "pressure",
@@ -1319,7 +1319,7 @@
         "fog",
         "exit"
       ],
-      "tell": "The agreed targets were met. A new, larger test appears with no reason and no new targets, and the contract talk waits on it.",
+      "tell": "The agreed targets were met. A new, larger test appears with no reason and no targets, the contract talk waits on it, and \"we'll see\" promises nothing.",
       "why": "Being nearly there keeps you going, so each new condition gets accepted.",
       "move": "check",
       "line": "In March we agreed on three targets, and they're met. What changed? Let's write down the new list."
@@ -1864,7 +1864,7 @@
         },
         {
           "who": "Amara",
-          "text": "That makes sense, and thank you for saying it plainly. Could we order just the 200 programs, at your regular price?"
+          "text": "That makes sense, and thank you for saying it plainly. What about just the 200 programs, at your regular price?"
         }
       ],
       "verdict": "fair",

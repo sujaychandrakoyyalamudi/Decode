@@ -15,7 +15,7 @@ It is a static website. It runs on GitHub Pages, installs to an iPhone Home Scre
 | 3 | See | Checking a request (not the person), deadlines, small steps, crowds, blame |
 | 4 | Ask | Small asks, learning from customers, knowing your numbers, trading, a short pitch |
 
-**A day** has a short lesson, drills where you answer out loud *before* you see a model answer, a recall card from earlier days, and one small mission with a real person. You pick an arena (tech, sales, student, office, founder, or home and relationships) and the drills are written for it. You can switch arena at any time.
+**A day** has a short lesson, drills where you answer out loud *before* you see a model answer, a recall card from earlier days, and one small mission with a real person. You pick an arena (tech, sales, student, office, founder, or home and relationships) and the drills are written for it. Everyday scenes and one scene a day from another arena are mixed in, in an order that changes from day to day, so an answer has to come from reading the scene. You can switch arena at any time.
 
 **Tools for real conversations:** a line for eight tight spots, a five-question check for a request, a three-minute plan before a conversation, a short write-up after one, a work log, a breathing reset and a voice check.
 

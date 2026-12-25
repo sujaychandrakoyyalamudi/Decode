@@ -66,7 +66,7 @@
       "lines": [
         {
           "who": "Wei",
-          "text": "Before you go: you can take the weekend feeding schedule for the rest of the semester, right? I need to put a name on the door sheet tonight."
+          "text": "Oh, one thing while I've got you: you can take the weekend feeding schedule for the rest of the semester, right? I need to put a name on the door sheet tonight."
         }
       ],
       "verdict": "pressure",
@@ -1688,7 +1688,7 @@
       "type": "spot",
       "own": true,
       "ctx": "Draft message to an alum",
-      "setup": "You heard an alum speak on a career panel last week. She works in a field you are curious about. You have never met her.",
+      "setup": "You heard an alum speak on a career panel last week. She told a story about her first failed project. She works in a field you are curious about, and you have never met her.",
       "lines": [
         {
           "who": "You",

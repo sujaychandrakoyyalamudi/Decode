@@ -366,7 +366,7 @@
       "lines": [
         {
           "who": "Wei",
-          "text": "Good news. I've put you down as the staff contact for the badge rollout. The vendor will call you tomorrow to set training dates."
+          "text": "All sorted. I've put you down as the staff contact for the badge rollout. The vendor will call you tomorrow to set training dates."
         }
       ],
       "verdict": "pressure",
@@ -537,7 +537,7 @@
       "lines": [
         {
           "who": "Hector",
-          "text": "No move-back date yet. The air quality report is due tomorrow, and I'll email you Wednesday morning either way."
+          "text": "No move-back date yet. The air quality report is due tomorrow, and I'll email you Wednesday morning, whatever it says."
         }
       ],
       "verdict": "fair",
@@ -681,7 +681,7 @@
       "lines": [
         {
           "who": "Pete",
-          "text": "The generator battery failed its load test twice this year. In an outage, the vaccine fridges hold for about four hours. A new battery is $1,900. Or I can retest next month. Your call."
+          "text": "The generator battery failed its load test twice this year. In an outage, the vaccine fridges hold for up to four hours. A new battery is $1,900. Or I can retest next month. Your call."
         }
       ],
       "verdict": "fair",
@@ -1306,7 +1306,7 @@
       "lines": [
         {
           "who": "Brent",
-          "text": "Thanks for these. To take it forward I'd also want a fourth quote and two references. Let's see how those look and go from there."
+          "text": "Thanks for these. I can't take it forward yet, though. I'd also want a fourth quote and two references for each firm. Let's see how those look and go from there."
         }
       ],
       "verdict": "pressure",
@@ -1315,7 +1315,7 @@
         "fog",
         "exit"
       ],
-      "tell": "You met the stated bar twice. A third one appears with no reason for the change, and \"go from there\" promises no end.",
+      "tell": "You met the stated bar twice. A third one appears with no reason for the change, \"go from there\" promises no end, and nothing moves until you meet it.",
       "why": "Being nearly there keeps you going, so each new condition gets met without anyone asking why it was added.",
       "move": "check",
       "line": "In May the requirement was three quotes. What changed? Can we write down everything that's needed, so this is the last round?"

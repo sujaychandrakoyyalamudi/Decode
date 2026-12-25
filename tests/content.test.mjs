@@ -10,7 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import * as E from '../js/engine.js';
-import { indexContent, itemsForDay } from '../js/content.js';
+import { indexContent, itemsForDay, guestPlan } from '../js/content.js';
 import { assessPages } from '../js/player.js';
 import { freshState } from '../js/store.js';
 import { backupDue, toReopen } from '../js/views/today.js';
@@ -78,6 +78,62 @@ for (const [label, dir] of [
         }
         assert.ok(arenas[id].missions[n] || arenas[id].missions[String(n)], `${where} has its own mission line`);
       }
+    }
+  });
+
+  test(`${label}: each drill day borrows one scene, and its answers cannot be read off their order`, () => {
+    const { content, arenas } = load(dir);
+    const names = (items) => new Set(items.flatMap((i) => i.lines.map((l) => l.who)).filter((who) => who !== 'You'));
+    const right = { 'the opposite of the last answer shown': 0, 'whichever answer has come up less': 0 };
+    let later = 0;
+    const lenders = new Set();
+    for (const id of ARENAS) {
+      const plan = guestPlan(arenas, id);
+      const again = guestPlan(arenas, id);
+      assert.deepEqual([...again].map(([n, it]) => [n, it.id]), [...plan].map(([n, it]) => [n, it.id]), `${id}: the plan is the same every time`);
+      const seen = new Set();
+      for (let n = 1; n <= E.TOTAL_DAYS; n++) {
+        const where = `${id} day ${n}`;
+        const plain = itemsForDay(arenas[id], arenas[SHARED], n);
+        const guest = plan.get(n) || null;
+        if (!DAY_KIND[n]) {
+          assert.equal(guest, null, `${where} is a check-in day and borrows nothing`);
+          continue;
+        }
+        assert.ok(guest, `${where} borrows a scene`);
+        assert.equal(guest.type, 'spot', where);
+        const lender = guest.id.split('-')[0];
+        assert.ok(lender !== id && ARENAS.includes(lender), `${where} borrows from another arena, not from ${lender}`);
+        assert.ok(guest.day <= n && guest.day >= n - 5, `${where} borrows a scene whose tactic has been taught (day ${guest.day})`);
+        assert.ok(!seen.has(guest.id), `${where} does not borrow ${guest.id} a second time`);
+        seen.add(guest.id);
+        lenders.add(lender);
+        if (dir === REAL) {
+          const taken = names(plain);
+          assert.ok(![...names([guest])].some((who) => taken.has(who)), `${where}: ${guest.id} reuses a name from the day's own scenes`);
+        }
+        // Nothing else about the day changes, and it is the same on every visit.
+        const items = itemsForDay(arenas[id], arenas[SHARED], n, guest);
+        assert.deepEqual(itemsForDay(arenas[id], arenas[SHARED], n, guest).map((i) => i.id), items.map((i) => i.id), `${where} is dealt the same way twice`);
+        assert.deepEqual(items.map((i) => i.id).sort(), [...plain.map((i) => i.id), guest.id].sort(), where);
+        assert.deepEqual(items.filter((i) => i.type !== 'spot'), plain.filter((i) => i.type !== 'spot'), `${where} keeps its other drills in order`);
+        const kinds = (list) => E.buildSteps({ day: content.day(n), items: list }).map((s) => s.kind);
+        assert.deepEqual(kinds(items), kinds(plain), `${where} keeps its steps`);
+        // Two ways of guessing that never read a scene.
+        const shown = items.filter((i) => i.type === 'spot').map((i) => i.verdict === 'pressure');
+        shown.forEach((pressure, i) => {
+          if (i === 0) return;
+          later += 1;
+          if (pressure !== shown[i - 1]) right['the opposite of the last answer shown'] += 1;
+          const pressureSoFar = shown.slice(0, i).filter(Boolean).length;
+          if (pressure === (pressureSoFar * 2 <= i)) right['whichever answer has come up less'] += 1;
+        });
+      }
+    }
+    assert.equal(lenders.size, ARENAS.length, 'every arena lends scenes');
+    // Without the borrowed scene both rules are right about four times in five.
+    for (const [rule, n] of Object.entries(right)) {
+      assert.ok(n / later < 0.72, `guessing "${rule}" is right on ${Math.round((100 * n) / later)}% of the scenes after the first`);
     }
   });
 

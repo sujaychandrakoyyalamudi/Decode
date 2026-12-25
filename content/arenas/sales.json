@@ -1294,7 +1294,7 @@
       "lines": [
         {
           "who": "Ivy",
-          "text": "Security signed off. Thank you for your patience. Now, before we sign, we'd also want a 90-day pilot at no charge. That's the next thing we need to see."
+          "text": "Security signed off. Thank you for your patience. Before we sign, we'll also need a 90-day pilot at no charge. I can't move it forward without that, and there may be a couple more items after it."
         }
       ],
       "verdict": "pressure",
@@ -1303,7 +1303,7 @@
         "fog",
         "exit"
       ],
-      "tell": "You met the last agreed step. A new one appears with no word on what changed, and the signature waits on it.",
+      "tell": "You met the last agreed step. A new one appears with no word on what changed, more may follow, and nothing moves until you agree.",
       "why": "Being nearly there keeps you chasing, and each new condition feels small next to the work already done.",
       "move": "check",
       "line": "In May we agreed the review was the last step, and it passed. What changed? Let's write down the full list."
@@ -1833,7 +1833,7 @@
       "lines": [
         {
           "who": "Hugo",
-          "text": "OK, a week on site was too much. Could you do one two-hour video session for the shift leads? If that doesn't work either, tell me, and we'll use the recorded course."
+          "text": "OK, a week on site was too much. Could you do one video session for the shift leads, up to two hours? If that doesn't work either, tell me, and we'll use the recorded course."
         }
       ],
       "verdict": "fair",

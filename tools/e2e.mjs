@@ -391,12 +391,16 @@ try {
   assert.equal(s.srs.d01.reps, 1);
   assert.ok(a2.say.n >= 2 && a2.reply.n >= 1, 'spoken drills were recorded');
   const judged = a2.spot.hit + a2.spot.miss + a2.spot.fa + a2.spot.cr + a2.spot.askP + a2.spot.askF + a2.spot.ambOk + a2.spot.ambNo;
-  assert.equal(judged, 2, 'two scenes were judged');
+  assert.equal(judged, 3, "three scenes were judged: the day's two and a borrowed one");
   assert.deepEqual(a2.spot, a2.spot1, 'all of them were first answers');
   assert.ok(day2.said.length >= 1, 'the say drill offers a text box');
   assert.equal(s.missions['2'].status, 'planned');
   assert.ok(!s.days['2'].plan, 'the plan draft is cleared once the mission is set');
   assert.equal(s.missions['2'].fear, 'They get annoyed and say so.');
+  // One scene of the day is borrowed from another arena, so the answers cannot be read off their order.
+  const scenes = Object.keys(s.items).filter((id) => /-02-p\d$/.test(id));
+  assert.equal(scenes.length, 3, `day 2 shows three scenes (${scenes.join(', ')})`);
+  assert.ok(scenes.some((id) => !id.startsWith('tech-') && !id.startsWith('every-')), 'one of them comes from another arena');
   step('day 2 opened, left three times, resumed each time, and completed');
   // The phone may reload a page left in the background. A finished session must not start again.
   const doneActivity = JSON.stringify(a2);

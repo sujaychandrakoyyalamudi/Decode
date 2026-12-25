@@ -752,7 +752,7 @@
       "day": 18,
       "type": "spot",
       "ctx": "Insurance renewal call",
-      "setup": "Your car insurance renews next month at $1,240 a year. The car is financed. You call your agent to ask about raising the deductible to $1,000 to bring the price down.",
+      "setup": "Your car insurance renews next month at $1,240 a year, with a $500 deductible. The car is financed. You call your agent to ask about raising the deductible to $1,000 to bring the price down.",
       "lines": [
         {
           "who": "Imani",
@@ -1000,12 +1000,12 @@
       "day": 23,
       "type": "spot",
       "own": true,
-      "ctx": "Draft chat to your provider",
-      "setup": "Your internet bill went from $55 to $70 in March. You'd like it lower. You haven't priced any other provider, and you have no plans to cancel this week.",
+      "ctx": "Draft message to an old friend",
+      "setup": "You have started selling a meal-kit subscription and earn a commission on each sign-up. You want an old friend to join. You are not doing any research. You plan to make your pitch once she is on the phone.",
       "lines": [
         {
           "who": "You",
-          "text": "Another provider has offered me $40 a month and can install on Friday. Could you match that? If not, no hard feelings, I'll switch on Friday."
+          "text": "Hi Tess. I'm doing some research on how people plan weeknight dinners. Could I have 15 minutes this week to ask about your last few? No worries if you're busy."
         }
       ],
       "verdict": "pressure",
@@ -1013,9 +1013,9 @@
         "true",
         "open"
       ],
-      "tell": "The $40 offer, the Friday install and the plan to switch are all invented. Polite wording doesn't change that.",
-      "why": "It may win a discount. If the answer is \"go ahead,\" you have nothing behind it. Asking what changed costs you nothing.",
-      "line": "My bill went from $55 to $70 in March. What changed then, and what can you offer if I stay?"
+      "tell": "There is no research. The call is a pitch, and the message hides that because she might say no if she knew.",
+      "why": "She'll see what the call is for within two minutes. You might get one sale, and your next message goes unanswered.",
+      "line": "I've started selling a meal-kit subscription. Could I tell you about it for ten minutes? A no is completely fine."
     },
     {
       "id": "every-23-s1",

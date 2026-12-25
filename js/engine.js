@@ -33,6 +33,16 @@ export function arenaForDay(choice, n) {
   return ARENA_IDS[(((n - 1) % ARENA_IDS.length) + ARENA_IDS.length) % ARENA_IDS.length];
 }
 
+/**
+ * The other arenas, in the order a day tries them when it borrows a scene.
+ * The order turns with the day, so each arena lends about equally often.
+ */
+export function guestOrder(arenaId, n) {
+  const others = ARENA_IDS.filter((a) => a !== arenaId);
+  const from = (((Number(n) + Math.max(0, ARENA_IDS.indexOf(arenaId))) % others.length) + others.length) % others.length;
+  return [...others.slice(from), ...others.slice(0, from)];
+}
+
 // --------------------------------------------------------------- vocabulary
 
 /** Five moves that work without knowing which tactic is in play, plus one exit. */

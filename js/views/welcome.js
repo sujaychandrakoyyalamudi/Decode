@@ -112,7 +112,7 @@ export default function welcome(ctx) {
       body: html`
         <div class="eyebrow">Step 1 of 3</div>
         <h1 class="h-l mt-s">Where do you want to practice first?</h1>
-        <p class="sub mt-s">Your drills come from the arena you pick, mixed with everyday scenes. You can switch any day.</p>
+        <p class="sub mt-s">Most drills come from the arena you pick. Everyday scenes, and one scene a day from another arena, are mixed in. You can switch any day.</p>
         <div class="list mt-l">
           ${[{ id: 'mix', name: 'Mix of all', blurb: 'A different arena each day' }, ...ARENAS].map(
             (a) => html`

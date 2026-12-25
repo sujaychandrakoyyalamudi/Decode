@@ -46,10 +46,10 @@ function attendance(state, today) {
 
 export function session(ctx, data) {
   if (!data || data.redirect) return { redirect: data?.redirect || '/today' };
-  const { n, day, arena, shared } = data;
+  const { n, day, arena, shared, guest } = data;
   const { store, content, today } = ctx;
   const week = content.week(day.week);
-  const items = itemsForDay(arena, shared, n);
+  const items = itemsForDay(arena, shared, n, guest);
   const itemById = new Map(items.map((i) => [i.id, i]));
   const replay = !!store.state.days[n]?.doneOn;
 
@@ -164,7 +164,9 @@ session.load = async (ctx) => {
   if (!day || !E.isDayOpen(s, n)) return { redirect: '/today' };
   const arenaId = E.arenaForDay(s.days[n]?.arena || s.profile.arena, n);
   const [arena, shared] = await Promise.all([ctx.content.arena(arenaId), ctx.content.shared()]);
-  return { n, day, arena, shared };
+  // One scene a day is borrowed from another arena. The day still runs without it.
+  const guest = await ctx.content.guestFor(arenaId, n).catch(() => null);
+  return { n, day, arena, shared, guest };
 };
 
 // ----------------------------------------------------------- five-minute set

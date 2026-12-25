@@ -27,7 +27,7 @@ export function arenaSheet(ctx, onPicked = null) {
   const sheet = openSheet({
     title: 'Choose your arena',
     content: html`
-      <p class="sub">Your drills come from the arena you pick, mixed with everyday scenes. Switch whenever you like.</p>
+      <p class="sub">Most drills come from the arena you pick. Everyday scenes, and one scene a day from another arena, are mixed in. Switch whenever you like.</p>
       <div class="list mt-m">
         ${options.map(
           (a) => html`
