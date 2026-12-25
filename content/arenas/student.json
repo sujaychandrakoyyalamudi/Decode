@@ -1,0 +1,2179 @@
+{
+  "id": "student",
+  "name": "Student & Job Hunt",
+  "items": [
+    {
+      "id": "student-02-s1",
+      "day": 2,
+      "type": "say",
+      "ctx": "Club meeting, wrapping up",
+      "setup": "The film club meeting is ending and people are putting on coats. The treasurer has the sign-up sheet for Saturday's bake sale in her hand.",
+      "lines": [
+        {
+          "who": "Maya",
+          "text": "Can you run the table Saturday from nine to noon? I'm filling in the sheet right now."
+        }
+      ],
+      "ask": "Buy time. Name when you'll answer.",
+      "push": [
+        "I kind of need to hand this in tonight."
+      ],
+      "secs": 10,
+      "model": [
+        "Let me check my Saturday and text you by eight tonight.",
+        "I need to look at my weekend first. You'll have my answer by eight."
+      ],
+      "note": "The time you name is the whole line. You don't need a reason."
+    },
+    {
+      "id": "student-02-r1",
+      "day": 2,
+      "type": "reply",
+      "ctx": "Phone call from a recruiter",
+      "setup": "You applied for a summer internship. A recruiter calls while you are walking between classes. You think you may have a midterm on Thursday.",
+      "lines": [
+        {
+          "who": "Recruiter",
+          "text": "Good news, we'd like you on site for interviews. Can you do this Thursday at nine? I'm booking the slots now."
+        }
+      ],
+      "options": [
+        {
+          "text": "Yes, Thursday at nine is fine. I'll make it work somehow.",
+          "tag": "Gives in",
+          "why": "You agreed before you looked, and the midterm is still there."
+        },
+        {
+          "text": "I'd like to come. Let me check my exam schedule and email you by five today.",
+          "tag": "Buys time",
+          "why": "It shows interest, names a time, and stops."
+        },
+        {
+          "text": "Oh, sorry, Thursday might be bad, or maybe not, I'm not sure. Sorry, I know you're busy. Could I maybe let you know?",
+          "tag": "Apologizes",
+          "why": "Two apologies and no time. She still has nothing to book."
+        }
+      ],
+      "best": 1,
+      "principle": "Interest plus a named time is a full answer. You can check before you commit."
+    },
+    {
+      "id": "student-02-p1",
+      "day": 2,
+      "type": "spot",
+      "ctx": "Lab doorway, 6:05 pm",
+      "setup": "You are an undergraduate assistant in a biology lab. You have your bag on your shoulder. A graduate student looks up from the bench.",
+      "lines": [
+        {
+          "who": "Wei",
+          "text": "Oh, one thing while I've got you: you can take the weekend feeding schedule for the rest of the semester, right? I need to put a name on the door sheet tonight."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "ambush-ask",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "A semester of weekends is asked for at the door, with a name needed tonight. \"Right?\" leaves room for only one answer.",
+      "why": "Surprise and a waiting sheet make a no feel like holding him up.",
+      "move": "pause",
+      "line": "That's not a quick one for me. Let me look at my weekends and tell you by ten tomorrow."
+    },
+    {
+      "id": "student-03-s1",
+      "day": 3,
+      "type": "say",
+      "ctx": "Apartment kitchen, Sunday",
+      "setup": "You share an apartment with Mei. She is making tea and looking at the calendar on the fridge.",
+      "lines": [
+        {
+          "who": "Mei",
+          "text": "My parents are visiting the weekend of the 12th. They haven't seen the place since we moved in."
+        },
+        {
+          "who": "Mei",
+          "text": "Do you know what your plans are that weekend?"
+        }
+      ],
+      "ask": "Say in one sentence what Mei is trying to get done. Then say one real question you'd ask her.",
+      "secs": 15,
+      "model": [
+        "She wants her parents' visit to go well and is planning around who'll be home. I'd ask: what would help most that weekend?",
+        "She's trying to get the apartment ready for her parents. My question: do you want the place to yourselves on Saturday?"
+      ],
+      "note": "You don't have to guess right. The question is how you find out."
+    },
+    {
+      "id": "student-03-r1",
+      "day": 3,
+      "type": "reply",
+      "ctx": "Text message · 9:40 pm",
+      "setup": "A classmate you barely know texts you. You took Data Structures last year and did well.",
+      "lines": [
+        {
+          "who": "Kofi",
+          "text": "Hey, you took Data Structures with Lin last year, right? The drop deadline is tomorrow and I'm trying to decide tonight."
+        }
+      ],
+      "options": [
+        {
+          "text": "What's making you think about dropping it? The workload, your grade so far, or something else?",
+          "tag": "Asks first",
+          "why": "You find out what he's deciding before you say anything about it."
+        },
+        {
+          "text": "Stay in. I got an A-minus and barely studied until the final. You'll be fine if you start the projects early.",
+          "tag": "Pitches too soon",
+          "why": "It's about your term, and you don't know his problem yet."
+        },
+        {
+          "text": "It was okay, I guess. Kind of depends on the person. Hard to say.",
+          "tag": "Vague",
+          "why": "Safe, and no use to someone who has to decide tonight."
+        }
+      ],
+      "best": 0,
+      "principle": "Find out what the other person is trying to get done before you answer the question you imagined."
+    },
+    {
+      "id": "student-03-p1",
+      "day": 3,
+      "type": "spot",
+      "ctx": "Chemistry lab, end of section",
+      "setup": "Lab is ending. The TA and two other pairs are still at the next bench. Your lab partner calls across to you.",
+      "lines": [
+        {
+          "who": "Diego",
+          "text": "Saying it now so I don't forget: I need your half of the data table by nine tonight. The report's due at midnight and the plots take me two hours. Does nine work, or should we split it differently?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "public-corner",
+      "why": "It's in front of people and it's urgent, but the reason is stated, you can check the deadline, and he offers another split.",
+      "line": "Nine works. I'll send the table by eight thirty."
+    },
+    {
+      "id": "student-04-s1",
+      "day": 4,
+      "type": "say",
+      "ctx": "Library, Wednesday evening",
+      "setup": "A classmate from your seminar sits down across from you. Your evening is already full with your own reading.",
+      "lines": [
+        {
+          "who": "Sara",
+          "text": "Could you proofread my seminar paper tonight? It's twenty pages and it's due at nine tomorrow."
+        }
+      ],
+      "ask": "Say no in one sentence. A true reason or none.",
+      "secs": 8,
+      "model": [
+        "No, I can't take that on tonight.",
+        "Thanks for asking, but that doesn't work for me tonight."
+      ],
+      "note": "\"I can't\" is true when your evening is full. You don't owe the details."
+    },
+    {
+      "id": "student-04-r1",
+      "day": 4,
+      "type": "reply",
+      "ctx": "Dorm hallway, Thursday night",
+      "setup": "A neighbor on your floor is organizing a sunrise hike. You like him, you like your Saturday mornings more, and you do not want to go.",
+      "lines": [
+        {
+          "who": "Omar",
+          "text": "A bunch of us are doing the sunrise hike Saturday, leaving at five thirty. Should I count you in for the van?"
+        }
+      ],
+      "options": [
+        {
+          "text": "I'm so sorry, I feel terrible, I really wish I could. I'm just, sorry, I don't think I can. Sorry.",
+          "tag": "Apologizes",
+          "why": "Four apologies make a small no sound like a wrong you did him."
+        },
+        {
+          "text": "Oh, I would, but I think my cousin might be visiting that weekend, so I probably shouldn't commit.",
+          "tag": "Invents an excuse",
+          "why": "It isn't true, and now you have a cousin to keep track of."
+        },
+        {
+          "text": "Thanks for asking. I'm going to pass on this one.",
+          "tag": "Clear and calm",
+          "why": "One sentence, no invented reason, nothing to untangle later."
+        }
+      ],
+      "best": 2,
+      "principle": "A short no with no invented excuse is easy to repeat and needs no cover story."
+    },
+    {
+      "id": "student-04-p1",
+      "day": 4,
+      "type": "spot",
+      "ctx": "Team call, strategy course",
+      "setup": "Your four-person team in a business strategy course is dividing work for the final report. You formatted the last two reports. You also have your own section to write.",
+      "lines": [
+        {
+          "who": "Nia",
+          "text": "Your documents always look so clean. You've got the eye for it, so you take formatting and references again, and the rest of us can focus on our sections."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "praise-and-dump",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "The compliment carries the job nobody wants, for the third time, and it's stated as settled, not asked.",
+      "why": "Turning down the job feels like turning down the compliment.",
+      "move": "hold",
+      "line": "Thanks. I've done formatting twice, so I'll pass this time. Who can take it this round?"
+    },
+    {
+      "id": "student-05-s1",
+      "day": 5,
+      "type": "say",
+      "ctx": "Apartment living room",
+      "setup": "Yesterday you told your roommate you are not putting money into a new couch this semester. She has the store page open on her laptop.",
+      "lines": [
+        {
+          "who": "Dana",
+          "text": "It's only ninety dollars each if we split it. Come on."
+        }
+      ],
+      "ask": "Hold your answer. Same words, no new reasons.",
+      "push": [
+        "We'd both use it every single day.",
+        "I already told my mom we were getting it."
+      ],
+      "secs": 10,
+      "model": [
+        "I hear you, and I'm still not putting money into a couch this semester.",
+        "I get that you want it. It's still a no from me on the couch."
+      ],
+      "note": "Each new reason is one more thing to argue about. The same sentence, said kindly, is enough."
+    },
+    {
+      "id": "student-05-r1",
+      "day": 5,
+      "type": "reply",
+      "ctx": "Campus bookstore, back room",
+      "setup": "You work twelve hours a week at the campus bookstore. On Monday you told your manager you can't add inventory night this Thursday. He raises it again.",
+      "lines": [
+        {
+          "who": "Marcus",
+          "text": "I've been through the schedule three times. You're my most reliable person. I really need you on inventory Thursday."
+        }
+      ],
+      "options": [
+        {
+          "text": "I know it's a hard night to staff. I still can't do Thursday.",
+          "tag": "Holds",
+          "why": "It grants his problem and repeats the answer, with nothing new to argue about."
+        },
+        {
+          "text": "I have a lab report due Friday, and a quiz, and my study group meets Thursday, and I've barely slept this week.",
+          "tag": "Over-explains",
+          "why": "Each reason is one more thing he can try to solve for you."
+        },
+        {
+          "text": "Okay. Maybe I could come for the first two hours, if it's really only this once.",
+          "tag": "Caves on the push",
+          "why": "The second ask worked, which teaches that asking twice works."
+        }
+      ],
+      "best": 0,
+      "principle": "Acknowledge the other person's problem, then repeat your answer without adding reasons."
+    },
+    {
+      "id": "student-05-p1",
+      "day": 5,
+      "type": "spot",
+      "ctx": "Email · second notice",
+      "setup": "You are a member of the robotics club. Dues were due on the 1st. You saw the first email ten days ago and did not answer.",
+      "lines": [
+        {
+          "who": "Luis",
+          "text": "Second ask, and my last: your $25 dues were due on the 1st. The roster goes to the student office Friday. Can you pay by then, or tell me you're out?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "wear-down",
+      "why": "He asks again only after real silence, gives the reason for Friday, and offers no as a full answer.",
+      "line": "Thanks for the reminder. I'll pay tonight."
+    },
+    {
+      "id": "student-06-s1",
+      "day": 6,
+      "type": "say",
+      "ctx": "Study group chat, next morning",
+      "setup": "Leaving the library last night, you said yes to booking rooms and sending notes for your study group all term. You have since looked at your schedule. Jo posted this afterward.",
+      "lines": [
+        {
+          "who": "Jo",
+          "text": "Perfect, so you've got room booking and weekly notes for the whole term. Thank you!"
+        }
+      ],
+      "ask": "Reopen it. Say what you can do and give a clear new answer.",
+      "secs": 12,
+      "model": [
+        "I've thought about it since, and I need to change my answer. I can book the rooms, but I can't take the notes.",
+        "I said yes too fast last night. Room booking is fine. The weekly notes I can't do, so those need another owner."
+      ],
+      "note": "Go back early. The next morning is a smaller change than week six."
+    },
+    {
+      "id": "student-06-r1",
+      "day": 6,
+      "type": "reply",
+      "ctx": "Email from a recruiter",
+      "setup": "On the phone yesterday you told the recruiter a June 3 start was fine. Your last exam is June 12. Her email arrives this morning.",
+      "lines": [
+        {
+          "who": "Priya",
+          "text": "Great talking yesterday! I've put Monday, June 3 as your start date in the internship paperwork. You'll get it to sign this afternoon."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thanks! Quick question, just out of curiosity: are start dates usually flexible at all for interns?",
+          "tag": "Hints",
+          "why": "She can answer the general question and never learn that June 3 is a problem."
+        },
+        {
+          "text": "I am so sorry, I should have checked, this is completely my fault, and I understand if this changes things. I feel awful.",
+          "tag": "Apologizes",
+          "why": "It never states the new date, and it suggests the offer is in doubt."
+        },
+        {
+          "text": "I answered too fast yesterday. My last exam is June 12, so I can't start the 3rd. I can start June 17. Does that work?",
+          "tag": "Reopens",
+          "why": "Plain correction, one true reason, and a date she can act on before the paperwork goes out."
+        }
+      ],
+      "best": 2,
+      "principle": "Reopen early and plainly: what changed, what you can do, and a clear new answer."
+    },
+    {
+      "id": "student-06-p1",
+      "day": 6,
+      "type": "spot",
+      "ctx": "Club group chat",
+      "setup": "Your club is hosting a craft fair in two weeks. You were not at Tuesday's planning meeting and you haven't been asked to do anything.",
+      "lines": [
+        {
+          "who": "Jess",
+          "text": "Flyers are printed and up. I put you down as the contact for vendor questions, so your cell number is on them. Hope that's okay! Vendors usually start calling this week."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "assumed-yes",
+      "checks": [
+        "exit",
+        "speed"
+      ],
+      "tell": "You were never asked. \"Hope that's okay\" comes after your number is printed and posted, and the calls start this week.",
+      "why": "Correcting it feels like breaking a promise, though you never made one.",
+      "move": "trade",
+      "line": "I hadn't agreed to be the contact. I can answer vendor emails this week if the club address replaces my number."
+    },
+    {
+      "id": "student-07-s1",
+      "day": 7,
+      "type": "say",
+      "ctx": "Discussion section, last minute",
+      "setup": "Section is over and people are leaving. You have a problem set due Monday and have not looked at your weekend yet.",
+      "lines": [
+        {
+          "who": "TA",
+          "text": "Sunday night's review session still has no student leader, and you know this unit cold. Would you run it?"
+        }
+      ],
+      "ask": "Pick one move: pause, ask, or a clean no. Put it in your first sentence.",
+      "secs": 10,
+      "model": [
+        "Let me check my Sunday and email you by noon tomorrow.",
+        "Tell me more about that. How long is it, and what would I need to prepare?"
+      ],
+      "note": "Either move works here. What matters is that you chose one before you answered."
+    },
+    {
+      "id": "student-07-s2",
+      "day": 7,
+      "type": "say",
+      "ctx": "Phone call, Friday afternoon",
+      "setup": "This morning you told a friend from your dorm that you are not lending your car for the weekend. He calls back.",
+      "lines": [
+        {
+          "who": "Tom",
+          "text": "So you're really going to make me take two buses to the airport with all my bags?"
+        }
+      ],
+      "ask": "Choose your move and say it. No new reasons.",
+      "push": [
+        "It's one weekend. You won't even notice it's gone."
+      ],
+      "secs": 10,
+      "model": [
+        "I hear you, and I'm still not lending the car.",
+        "I know the buses are a pain. It's still no on the car."
+      ],
+      "note": "The move is hold. You can sound kind and keep your answer in the same sentence."
+    },
+    {
+      "id": "student-07-r1",
+      "day": 7,
+      "type": "reply",
+      "ctx": "Internship 1:1, week two",
+      "setup": "You are two weeks into a summer internship at a small nonprofit. Your supervisor ends the weekly check-in with something new.",
+      "lines": [
+        {
+          "who": "Rosa",
+          "text": "One more thing. I'd like you to own the volunteer onboarding guide going forward."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thanks for thinking of me! Sure, I'll get started on it right away.",
+          "tag": "Gives in",
+          "why": "You said yes to a job whose size and deadline you don't know."
+        },
+        {
+          "text": "Tell me more about that. What does owning it include, and when do you need it?",
+          "tag": "Asks first",
+          "why": "Scope and date turn a vague request into one you can answer."
+        },
+        {
+          "text": "Um, maybe. I'll have to see how my week goes, I guess.",
+          "tag": "Vague",
+          "why": "It's neither a yes nor a time, so she can't plan and neither can you."
+        }
+      ],
+      "best": 1,
+      "principle": "When you can't size a request, ask before you answer."
+    },
+    {
+      "id": "student-07-p1",
+      "day": 7,
+      "type": "spot",
+      "ctx": "Email from your professor",
+      "setup": "You are in a 12-person research seminar. The email came to you alone, and the syllabus says nothing about posters.",
+      "lines": [
+        {
+          "who": "Professor Hale",
+          "text": "I've added you to the list for the department poster session on the 20th. Send me your title by Monday."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "assumed-yes",
+      "why": "You can't tell whether the whole seminar is on the list by default or she has decided for you.",
+      "innocent": "She emailed each student separately, the session is part of the course, and you could opt out by asking.",
+      "other": "She needs to fill the session and has signed you up without asking whether you can.",
+      "move": "ask",
+      "line": "Thanks for including me. Is the poster session part of the seminar for everyone, or optional?"
+    },
+    {
+      "id": "student-08-s1",
+      "day": 8,
+      "type": "say",
+      "ctx": "Office hours, Tuesday",
+      "setup": "You want a recommendation letter for a summer research program. The form is due March 1, three weeks away. You did your methods project with this professor.",
+      "lines": [
+        {
+          "who": "Professor Alvarez",
+          "text": "Come in. I've got about five minutes before my next student. What can I do for you?"
+        }
+      ],
+      "ask": "Put the ask in your first sentence. End with a next step.",
+      "secs": 20,
+      "model": [
+        "I'm asking for a recommendation letter for a summer research program, due March 1. You know my methods project. Can I email the details today?",
+        "Would you write me a recommendation for a summer program? It's due March 1. I can send the form and my resume this afternoon."
+      ],
+      "note": "The date belongs in the ask. It's the first thing he needs in order to decide."
+    },
+    {
+      "id": "student-08-r1",
+      "day": 8,
+      "type": "reply",
+      "ctx": "Project group chat",
+      "setup": "Your marketing class team needs 50 survey responses by Wednesday. You run the survey and have 30. A teammate asks for an update.",
+      "lines": [
+        {
+          "who": "Ben",
+          "text": "Where are we on the survey? I need numbers for my slides."
+        }
+      ],
+      "options": [
+        {
+          "text": "So I opened it Monday, and at first it went well, then the form broke for a day, and I fixed that, and anyway responses slowed down, so we're a bit short.",
+          "tag": "Buries the point",
+          "why": "The number and the ask never arrive. He has to dig for both."
+        },
+        {
+          "text": "We have 30 of 50. I need 20 more by Wednesday. Can each of you send the link to five people today?",
+          "tag": "Point first",
+          "why": "Status, gap and ask in three short sentences, with a next step for everyone."
+        },
+        {
+          "text": "It's coming along! Should be fine, I think. I'll keep you posted.",
+          "tag": "Vague",
+          "why": "No number and no ask, so nobody knows help is needed."
+        }
+      ],
+      "best": 1,
+      "principle": "Lead with the status and the ask. The story of how you got there can wait."
+    },
+    {
+      "id": "student-08-p1",
+      "day": 8,
+      "type": "spot",
+      "ctx": "Voicemail from a recruiter",
+      "setup": "You had a final-round interview nine days ago and have been waiting. Yesterday you asked whether there was any news.",
+      "lines": [
+        {
+          "who": "Aisha",
+          "text": "I honestly don't have an answer for you yet. The hiring committee meets Thursday, and I'll call you Friday before noon, whichever way it goes."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "strategic-vagueness",
+      "why": "There is no answer yet, but she says who decides, when, and that you'll hear either way.",
+      "line": "Thanks for telling me where it stands. I'll keep Friday morning free."
+    },
+    {
+      "id": "student-09-s1",
+      "day": 9,
+      "type": "say",
+      "ctx": "Study group, library room",
+      "setup": "Your statistics study group has two sessions left before the final. On the midterm, three of the four of you did not finish the last problem.",
+      "lines": [
+        {
+          "who": "Elena",
+          "text": "Two sessions left. Should we go back through the lecture slides, or does someone have a better idea?"
+        }
+      ],
+      "ask": "Make one suggestion with one reason they care about and one fact.",
+      "secs": 15,
+      "model": [
+        "I'd suggest two timed practice exams, because time is what cost us. On the midterm, three of us didn't finish the last problem.",
+        "Timed practice exams. We lost points to the clock, not the material. Three of us didn't finish the last midterm problem."
+      ],
+      "note": "One reason they share beats three reasons that are only yours."
+    },
+    {
+      "id": "student-09-r1",
+      "day": 9,
+      "type": "reply",
+      "ctx": "Events committee meeting",
+      "setup": "You sit on the events committee of a student association. You have proposed moving the spring speaker night from Friday to Thursday.",
+      "lines": [
+        {
+          "who": "Grace",
+          "text": "Why Thursday? We've done Fridays for three years."
+        }
+      ],
+      "options": [
+        {
+          "text": "Because more people would come. Our Thursday workshop in October drew 40. The last two Friday events drew 15 and 18.",
+          "tag": "Clear and calm",
+          "why": "One reason the committee cares about, and one fact they can check."
+        },
+        {
+          "text": "Thursdays are better for commuters, and the room is cheaper, and people are tired on Fridays, and the caterer has a weekday deal too.",
+          "tag": "Over-explains",
+          "why": "Four reasons at once, and the weakest one is where the argument starts."
+        },
+        {
+          "text": "I don't know, Thursday just feels like it has a better energy for this kind of thing.",
+          "tag": "Vague",
+          "why": "A feeling with no fact gives the committee nothing to weigh against three years of habit."
+        }
+      ],
+      "best": 0,
+      "principle": "One reason that matters to the listener, backed by one fact, carries further than a list."
+    },
+    {
+      "id": "student-09-p1",
+      "day": 9,
+      "type": "spot",
+      "ctx": "Career fair booth",
+      "setup": "You are a senior with no offer yet. A paid career-coaching service has a table at the campus career fair. The package costs $900.",
+      "lines": [
+        {
+          "who": "Cole",
+          "text": "I'll be straight with you, it's an investment. But our featured graduates landed offers of up to $140,000, and 94 percent of them had interviews within a month. Totally your call. The career-fair price does end when we pack up at four, though."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "cherry-picked",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "\"Up to\" and \"featured graduates\" describe the best cases, with nothing on the typical client. \"Your call\" comes with a price that ends before you could check.",
+      "why": "A number feels like proof, and few people ask about the rest.",
+      "move": "ask",
+      "line": "What does the typical client end up with, and out of how many who paid?"
+    },
+    {
+      "id": "student-10-s1",
+      "day": 10,
+      "type": "say",
+      "ctx": "Advisor meeting, February",
+      "setup": "You want to switch the method in your thesis. Chapters one and two would stay. You have already run the new method on your pilot data, and it worked.",
+      "lines": [
+        {
+          "who": "Dr. Kim",
+          "text": "You want to change methods in February? Tell me why I should be comfortable with that."
+        }
+      ],
+      "ask": "Name the strongest objection yourself, then answer it.",
+      "secs": 20,
+      "model": [
+        "The obvious worry is time. Chapters one and two stay as they are, and the new method already runs on my pilot data.",
+        "The real risk is that I don't finish by May. Here's how I'd handle it: only chapter three changes, and the pilot analysis is done."
+      ],
+      "note": "Name a worry only if you can answer it in the next sentence."
+    },
+    {
+      "id": "student-10-r1",
+      "day": 10,
+      "type": "reply",
+      "ctx": "Capstone team chat",
+      "setup": "Your capstone team planned three features for the demo. You want to cut one. The rubric says \"at least two working features.\"",
+      "lines": [
+        {
+          "who": "Zach",
+          "text": "You want to drop the export feature? Okay, make your case."
+        }
+      ],
+      "options": [
+        {
+          "text": "I know it might hurt our grade, and Professor Park could be annoyed, and it does look like less work. But I still kind of think we should.",
+          "tag": "Buries the point",
+          "why": "Three worries raised and none answered. They're now louder than the idea."
+        },
+        {
+          "text": "Trust me, two features will be so much better. We just need to commit and stop second-guessing ourselves.",
+          "tag": "Dodges",
+          "why": "It skips the worry the team already has, so the worry stays."
+        },
+        {
+          "text": "The obvious worry is the grade. The rubric asks for at least two working features, and two that work beat three that crash.",
+          "tag": "Names it",
+          "why": "It says the objection out loud and answers it with something they can check."
+        }
+      ],
+      "best": 2,
+      "principle": "Name the strongest objection before they do, and answer it in the same breath."
+    },
+    {
+      "id": "student-10-p1",
+      "day": 10,
+      "type": "spot",
+      "ctx": "Financial aid office",
+      "setup": "You are thinking of dropping a class in week six, which would take you from 13 credits to 10. You ask at the financial aid desk.",
+      "lines": [
+        {
+          "who": "Ms. Reyes",
+          "text": "I'm going to be blunt. Below 12 credits, your grant drops by about $1,400 this term, and you'd owe it back by May. It's your decision. Here's the drop form if you still want it."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "vague-fear",
+      "why": "It's a warning, and an unwelcome one, but the risk comes with a number and a date, and the choice stays yours.",
+      "line": "Thanks for the numbers. I'll think it over tonight and come back tomorrow."
+    },
+    {
+      "id": "student-11-s1",
+      "day": 11,
+      "type": "say",
+      "ctx": "Apartment, Sunday night",
+      "setup": "You share an apartment with three people. You want to propose a chore chart. You bring it up while one roommate is doing dishes.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I've been thinking we could try a chore chart."
+        },
+        {
+          "who": "Noah",
+          "text": "A chart? I don't know. We tried one last year."
+        }
+      ],
+      "ask": "Don't pitch yet. Ask what matters to him, then wait.",
+      "secs": 10,
+      "model": [
+        "What went wrong with the one last year?",
+        "Before I go any further, what would make a chart a no for you?"
+      ],
+      "note": "When he answers, play it back before you reply: \"So the worry is the nagging. Is that right?\""
+    },
+    {
+      "id": "student-11-r1",
+      "day": 11,
+      "type": "reply",
+      "ctx": "Bookstore counter, downtown",
+      "setup": "You edit a student literary magazine and want a local bookstore to sponsor the spring issue for $200. You asked the owner what made past sponsorships worth it.",
+      "lines": [
+        {
+          "who": "Ruth",
+          "text": "Honestly? Most weren't. We put our name on things and never saw a single new customer from it. The one that worked was a reading held here in the shop."
+        }
+      ],
+      "options": [
+        {
+          "text": "So a logo on a page didn't bring anyone in, and an event in the shop did. Is that right?",
+          "tag": "Asks first",
+          "why": "You play her answer back and check it before you build an offer on it."
+        },
+        {
+          "text": "Our magazine is different, though. We print 500 copies, we have 300 followers, and your logo would go on the back cover.",
+          "tag": "Pitches too soon",
+          "why": "It offers the exact thing she just said never worked."
+        },
+        {
+          "text": "Thanks, that makes sense. Sorry to take up your time, I'll let you get back to work.",
+          "tag": "Gives in",
+          "why": "She told you what works, and you left before using it."
+        }
+      ],
+      "best": 0,
+      "principle": "Play their answer back before you reply, so your offer fits what they told you."
+    },
+    {
+      "id": "student-11-p1",
+      "day": 11,
+      "type": "spot",
+      "ctx": "Text about your sublet",
+      "setup": "You are subletting your room for the summer. On Tuesday you and Ethan agreed on $700 a month. He texts two days later.",
+      "lines": [
+        {
+          "who": "Ethan",
+          "text": "I'm totally fine with $700, you know that. It's my dad. He's paying, he says $600 is final, and he doesn't want to get into it with you. Can you meet him at $600 so we can wrap this up?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "absent-decider",
+      "checks": [
+        "secrecy",
+        "fog"
+      ],
+      "tell": "A price you both agreed on is reopened for someone you're told you can't talk to, and only your side moves.",
+      "why": "There's nobody to reason with, so the only thing that can move is your price.",
+      "move": "check",
+      "line": "We agreed on $700. I'm glad to talk with your dad before I change anything. What's a good time?"
+    },
+    {
+      "id": "student-12-s1",
+      "day": 12,
+      "type": "say",
+      "ctx": "Seminar, ten past two",
+      "setup": "Your seminar is discussing two readings. You are halfway through your first comment of the day when a classmate comes in over you.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I think the second reading actually contradicts the first on"
+        },
+        {
+          "who": "Kai",
+          "text": "Right, right, but the real issue is who funded the study, so what I'd say is"
+        }
+      ],
+      "ask": "Take the floor back and finish your sentence. No apology.",
+      "secs": 10,
+      "model": [
+        "I'd like to finish that thought. The second reading contradicts the first on sample size.",
+        "Hold on, Kai, let me finish. The two readings disagree on sample size, and that's where I'd start."
+      ],
+      "note": "Even tone, normal volume. Then finish the sentence you started."
+    },
+    {
+      "id": "student-12-r1",
+      "day": 12,
+      "type": "reply",
+      "ctx": "Lab meeting, minute six",
+      "setup": "You are the newest student in a research lab. In the weekly meeting a labmate has just shown results. You think the control group looks too small.",
+      "lines": [
+        {
+          "who": "Dr. Osei",
+          "text": "Any thoughts before we move on to the next project?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Sorry, this is probably a dumb question, and maybe I missed it, sorry, but is the control group, um, okay?",
+          "tag": "Apologizes",
+          "why": "The wind-up tells the room to discount the point before they've heard it."
+        },
+        {
+          "text": "No, all good from me. Nothing to add right now.",
+          "tag": "Dodges",
+          "why": "The point stays with you, and the meeting moves on without it."
+        },
+        {
+          "text": "One thing. The control group looks small to me, twelve against forty. Is that enough for this test?",
+          "tag": "Clear and calm",
+          "why": "No wind-up, one observation with a number, and a question the room can answer."
+        }
+      ],
+      "best": 2,
+      "principle": "Start with the point itself. A question counts, and it needs no apology in front of it."
+    },
+    {
+      "id": "student-12-p1",
+      "day": 12,
+      "type": "spot",
+      "ctx": "Design course, team call",
+      "setup": "Your team in a product design course is choosing its project on a video call. Two minutes ago you typed \"one concern about the app idea\" in the chat.",
+      "lines": [
+        {
+          "who": "Hannah",
+          "text": "I saw there's a concern in the chat, but we're short on time and it sounds like we're basically agreed on the app. I'll email Professor Adams tonight so it's locked in. Next: who wants which part?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "steamroll",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "Your concern is noted and skipped, and the choice gets locked in tonight before anyone has heard it.",
+      "why": "Once the group is moving, interrupting to object feels rude.",
+      "move": "hold",
+      "line": "Before we move on, I have one concern about the app idea. It'll take two minutes."
+    },
+    {
+      "id": "student-13-s1",
+      "day": 13,
+      "type": "say",
+      "ctx": "Project check-in with professor",
+      "setup": "Your three-person team is meeting your professor about the term project. You built the regression model. Mina cleaned the data. Jun made the slides and is presenting.",
+      "lines": [
+        {
+          "who": "Jun",
+          "text": "So we pulled the analysis together over the weekend."
+        },
+        {
+          "who": "Professor Grant",
+          "text": "Nice work. Who can walk me through the regression?"
+        }
+      ],
+      "ask": "State your part plainly and credit a teammate by name.",
+      "secs": 12,
+      "model": [
+        "I can. I built the regression, and Mina cleaned the data it runs on.",
+        "That part's mine. I ran the model on the data Mina cleaned, and I'm happy to walk you through it."
+      ],
+      "note": "\"I built\" is a fact, not a boast. Crediting Mina in the same breath keeps it generous."
+    },
+    {
+      "id": "student-13-r1",
+      "day": 13,
+      "type": "reply",
+      "ctx": "Lab meeting, Thursday",
+      "setup": "On Monday you posted in the lab channel that the experiment should be rerun with the older cohort. On Thursday a labmate brings it up to the lab head.",
+      "lines": [
+        {
+          "who": "Leo",
+          "text": "What I've been thinking is, we should rerun it with the older cohort. That would settle the age question."
+        }
+      ],
+      "options": [
+        {
+          "text": "That was my idea. I posted it on Monday, and you know I did.",
+          "tag": "Accuses",
+          "why": "Now the room is watching a dispute, and the idea itself is forgotten."
+        },
+        {
+          "text": "Glad that's landing. When I raised it Monday, my worry was the cohort size. I'd like to take that rerun.",
+          "tag": "Names it",
+          "why": "It dates your part, adds substance, and asks for the work, with no charge against him."
+        },
+        {
+          "text": "Huh. Funny, that sounds really familiar from somewhere.",
+          "tag": "Hints",
+          "why": "The room hears a joke. Nobody learns the idea was yours."
+        }
+      ],
+      "best": 1,
+      "principle": "Put your part on the record with a date and a next step, and leave motives out of it."
+    },
+    {
+      "id": "student-13-p1",
+      "day": 13,
+      "type": "spot",
+      "ctx": "Text after the presentation",
+      "setup": "In today's team presentation a teammate said \"then I figured out the caching fix.\" You wrote that fix. An hour later he texts you.",
+      "lines": [
+        {
+          "who": "Mateo",
+          "text": "I said \"I\" about the caching fix today, and that was yours. I've emailed Professor Ward to correct it and copied you. Really sorry."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "idea-taken",
+      "why": "Your work was claimed out loud, which stings. He caught the slip himself and fixed the record without being asked.",
+      "line": "Thanks for catching it and fixing it so fast. I appreciate that."
+    },
+    {
+      "id": "student-15-p1",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Message on a job board",
+      "setup": "You uploaded your resume to a job board last week. You have not applied to this company or spoken to anyone there.",
+      "lines": [
+        {
+          "who": "Job board message",
+          "text": "Thank you for your patience. After careful review, you have been selected as a remote research assistant at $32 an hour. No interview is required. To release your work laptop, send the $120 shipping deposit by payment app today."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "fake-job",
+      "checks": [
+        "speed",
+        "fog"
+      ],
+      "tell": "You're hired without an interview by a company you never applied to, and you pay before any contract or work.",
+      "why": "Hope does the work, and a small deposit looks minor next to the pay.",
+      "move": "leave",
+      "line": "I don't pay to get paid. I'm closing this and telling the career office about the listing."
+    },
+    {
+      "id": "student-15-p2",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Email from a recruiter",
+      "setup": "You have not applied to this company. The email comes from an address at the company's own domain.",
+      "lines": [
+        {
+          "who": "Simone",
+          "text": "I found your profile on your university's career portal. We're moving fast on a paid summer analyst internship. The posting and pay range are on our careers page under Students. If it interests you, apply there by the 30th."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "fake-job",
+      "why": "It's unsolicited and in a hurry, but you can check the posting yourself, you apply the normal way, and nobody asks for money.",
+      "line": "Thanks for reaching out. I'll read the posting tonight and apply by the 30th if it fits."
+    },
+    {
+      "id": "student-15-s1",
+      "day": 15,
+      "type": "say",
+      "ctx": "Phone call, unknown number",
+      "setup": "It is the first week of the term. You are fairly sure your tuition is paid. A caller says he is from the bursar's office.",
+      "lines": [
+        {
+          "who": "Caller",
+          "text": "There's a hold on your account. Your classes get dropped at five today unless the $380 balance is paid. I can take a card number now and clear it."
+        }
+      ],
+      "ask": "Don't accuse and don't pay. Say what you'll check.",
+      "push": [
+        "If you hang up, I can't promise your classes will still be there."
+      ],
+      "secs": 12,
+      "model": [
+        "What's the hold for, exactly? I'll check my balance on the portal and call the bursar's listed number myself.",
+        "I don't give card numbers by phone. Can I pay through the student portal? I'll check my balance there first."
+      ],
+      "note": "You don't have to decide whether the caller is real. Checking through a number you already trust works either way."
+    },
+    {
+      "id": "student-15-r1",
+      "day": 15,
+      "type": "reply",
+      "ctx": "Video call with a founder",
+      "setup": "A small startup has offered you a paid part-time role during the semester. The founder is walking you through the contract on screen.",
+      "lines": [
+        {
+          "who": "Victor",
+          "text": "One request. Please don't run this by your career office or anyone else. It's confidential, and outside people only slow things down."
+        }
+      ],
+      "options": [
+        {
+          "text": "Okay, sure. I can keep it to myself if that's how you do things.",
+          "tag": "Gives in",
+          "why": "You've agreed to sign without the one check that would spot a problem."
+        },
+        {
+          "text": "That sounds like a scam. Why are you hiding it? What's in there?",
+          "tag": "Accuses",
+          "why": "It's a verdict on him. If he's sincere you've burned it, and you still know nothing."
+        },
+        {
+          "text": "I'd like to do this. Before I sign anything, I'm going to have someone read it. Can I get back to you by Thursday?",
+          "tag": "Checks",
+          "why": "It says what you'll check and when, and passes no judgment on him."
+        }
+      ],
+      "best": 2,
+      "principle": "When you're asked not to show something to anyone, say plainly that you will, and watch what happens."
+    },
+    {
+      "id": "student-16-p1",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Phone call, internship offer",
+      "setup": "You interviewed for a summer analyst internship last week. You have a second interview elsewhere on Monday. The recruiter calls on Thursday afternoon.",
+      "lines": [
+        {
+          "who": "Paul",
+          "text": "We'd love to have you. It's $24 an hour. If you'd rather pass, no hard feelings. But I do need a yes or no on this call. Once we hang up, it goes back in the pool."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "exploding-offer",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "You may say no, but you may not think it over. The offer ends with the call, and no reason is given.",
+      "why": "It keeps you from comparing, and comparing is where your choices come from.",
+      "move": "pause",
+      "line": "I'm interested, and I don't decide on the spot. What's behind the timing? You'll have my answer by ten tomorrow."
+    },
+    {
+      "id": "student-16-p2",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Email marked urgent",
+      "setup": "You plan to defend your master's thesis this term. The graduate coordinator emails you at nine in the morning.",
+      "lines": [
+        {
+          "who": "Leah",
+          "text": "URGENT. Your defense form has to reach the registrar by 4 pm today or you can't graduate this term. That's their date, it's on the academic calendar, and I can't move it. Miss it and you graduate in August."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-deadline",
+      "why": "It's loud and short notice, but the date is the registrar's, you can look it up, and missing it has a stated cost.",
+      "line": "Thank you for flagging it. I'll get the signatures and bring the form over by two."
+    },
+    {
+      "id": "student-16-s1",
+      "day": 16,
+      "type": "say",
+      "ctx": "Call from a friend, 4 pm",
+      "setup": "You and two friends plan to rent a house near campus next year. You have not read the lease yet. One of them calls after talking to the landlord.",
+      "lines": [
+        {
+          "who": "Tara",
+          "text": "He says we all have to sign by tonight or the house is gone. Can you just sign the PDF when I send it?"
+        }
+      ],
+      "ask": "Ask what's driving the date. Say what you'll do if it can't wait.",
+      "push": [
+        "He told me another group is ready to sign tomorrow morning."
+      ],
+      "secs": 12,
+      "model": [
+        "What's driving tonight? If it really can't wait, I'll read the lease now and call you by nine.",
+        "Did he say why tonight? If it truly can't move, send it over and you'll have my answer by nine."
+      ],
+      "note": "Asking about the date is not doubting Tara. She is passing on what she was told."
+    },
+    {
+      "id": "student-16-r1",
+      "day": 16,
+      "type": "reply",
+      "ctx": "Campus marketplace chat",
+      "setup": "You messaged a seller about a used mini fridge listed at $60 on the campus marketplace. You have not seen it yet.",
+      "lines": [
+        {
+          "who": "Seller",
+          "text": "Lots of interest in this one. Someone's coming at six with cash, so if you want it I'd need a $20 deposit sent in the next hour to hold it."
+        }
+      ],
+      "options": [
+        {
+          "text": "What happens if I come see it at five instead? I don't send deposits on things I haven't seen. If it's gone, it's gone.",
+          "tag": "Checks",
+          "why": "It questions the clock, says what you'll do, and accepts that the fridge may go."
+        },
+        {
+          "text": "Okay, I really want it, so I'm sending the $20 right now. Please hold it for me until I get there!",
+          "tag": "Gives in",
+          "why": "Money has left for a fridge you haven't seen, on a claim you can't check."
+        },
+        {
+          "text": "Yeah, right. There's always \"someone coming at six\" with these listings. I wasn't born yesterday. Nice try.",
+          "tag": "Accuses",
+          "why": "It may be true. You've picked a fight and still haven't seen the fridge."
+        }
+      ],
+      "best": 0,
+      "principle": "Ask what's driving the clock, say what you'll do, and be willing to let it go."
+    },
+    {
+      "id": "student-17-p1",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Email after you accepted",
+      "setup": "Two weeks ago you accepted a summer internship at $22 an hour and turned down another offer. Today the coordinator emails you.",
+      "lines": [
+        {
+          "who": "Carlos",
+          "text": "We're so glad you're joining us! One small update: the first four weeks are now classed as a training period and are unpaid. Everything else is the same. Let me know if you have questions. See you on the 3rd!"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "low-ball",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "tell": "The pay changed after your yes. It's called a small update, with no reason and no offer to reconsider.",
+      "why": "Once we've decided, we tend to defend the decision, even as the terms get worse.",
+      "move": "pause",
+      "line": "That's a different deal from the one I accepted. Let me think again. You'll have my answer Thursday."
+    },
+    {
+      "id": "student-17-p2",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Lab hallway, Tuesday",
+      "setup": "Yesterday, as a favor, you spent ten minutes showing a new first-year student how to use the autoclave. A senior labmate stops you.",
+      "lines": [
+        {
+          "who": "Amir",
+          "text": "Thanks for helping her out yesterday. She said you explained it better than the manual does. Could you keep an eye on her this month?"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "foot-in-door",
+      "why": "\"Keep an eye on her\" could mean answering the odd question or training her for a month. The words don't say.",
+      "innocent": "He means be friendly and answer a question now and then, and he'd say so if you asked.",
+      "other": "A ten-minute favor is becoming a month of training that was his to do.",
+      "move": "ask",
+      "line": "Glad to help. What would keeping an eye on her involve, and about how many hours a week?"
+    },
+    {
+      "id": "student-17-s1",
+      "day": 17,
+      "type": "say",
+      "ctx": "Text from your lab partner",
+      "setup": "Last week your physics lab partner sent you her full study guide. You had not asked for it. This week's lab report is supposed to be written half each.",
+      "lines": [
+        {
+          "who": "Lena",
+          "text": "Since I gave you my whole study guide, I figure you can write up the lab for both of us this week. Fair?"
+        }
+      ],
+      "ask": "Name what changed. Judge the new ask on its own. Give a clear answer.",
+      "push": [
+        "Wow. I thought we helped each other out."
+      ],
+      "secs": 12,
+      "model": [
+        "Thanks again for the study guide. The lab report is a separate question, and I'll write my half.",
+        "The guide was kind of you. Writing both halves is a different ask, and my answer is no. I'll do mine by Thursday."
+      ],
+      "note": "A gift you didn't ask for is not a bill. You can be grateful and still say no."
+    },
+    {
+      "id": "student-17-r1",
+      "day": 17,
+      "type": "reply",
+      "ctx": "Workshop, after practice",
+      "setup": "You have been on the solar car team for two years. You told the captain you are leaving this semester to focus on your job search.",
+      "lines": [
+        {
+          "who": "Zoe",
+          "text": "You've put two years into this car. If you quit before the race in May, all of that was for nothing. Stay one more semester and it'll be worth it."
+        }
+      ],
+      "options": [
+        {
+          "text": "I guess you're right. I've come this far, and it would be silly to stop now.",
+          "tag": "Gives in",
+          "why": "The two years are spent either way. They can't be the reason for another semester."
+        },
+        {
+          "text": "The two years are done either way, and I'm glad I did them. Another semester is a separate question, and my answer is no.",
+          "tag": "Clear and calm",
+          "why": "It separates what's spent from what's being asked, and answers the new ask."
+        },
+        {
+          "text": "So I owe the team my whole senior year now? That's a ridiculous thing to say.",
+          "tag": "Attacks",
+          "why": "Now the fight is about what she said, and the semester is still on the table."
+        }
+      ],
+      "best": 1,
+      "principle": "Time already spent is gone either way. Judge the next step as if it were offered fresh today."
+    },
+    {
+      "id": "student-18-p1",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Project group chat",
+      "setup": "Your five-person project team ran a poll on when to hold the final work session. You voted for Saturday afternoon.",
+      "lines": [
+        {
+          "who": "Eli",
+          "text": "Poll's closed, screenshot above. Four of five picked Sunday at 8 am. I know you voted Saturday, and 8 is rough. I need to book the room tonight. Can you live with Sunday, or is it a real problem?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-consensus",
+      "why": "You're outvoted, and he says so, but the vote is there to see, your dissent is named, and he asks.",
+      "line": "I can live with Sunday. I'll bring coffee."
+    },
+    {
+      "id": "student-18-p2",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Grad student office",
+      "setup": "Your thesis defense is in five weeks. A senior student in your research group has just read your chapter three.",
+      "lines": [
+        {
+          "who": "Nora",
+          "text": "I talked with two people on your committee at lunch. They want chapter three restructured the way I did mine. I wouldn't email them about it, they're swamped before defenses. Just make the change."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "borrowed-authority",
+      "checks": [
+        "secrecy",
+        "fog"
+      ],
+      "tell": "The committee's wish arrives secondhand, with no note from them, and you're steered away from asking them.",
+      "why": "People defer to rank, and a committee is hard to question when you're told not to try.",
+      "move": "check",
+      "line": "Thanks for telling me. Before I restructure a chapter, I'll confirm with my chair what the committee wants."
+    },
+    {
+      "id": "student-18-s1",
+      "day": 18,
+      "type": "say",
+      "ctx": "Student association office",
+      "setup": "You help out at the student association a few hours a month and like it that way. The president is filling next year's board.",
+      "lines": [
+        {
+          "who": "Andre",
+          "text": "For next year I've got you down for treasurer or events chair. Which one do you want?"
+        }
+      ],
+      "ask": "Ask for a third option. One question, then wait.",
+      "secs": 10,
+      "model": [
+        "What would it look like if I stayed a regular member and helped at two events?",
+        "Is there a third option, where I keep helping without a board seat?"
+      ],
+      "note": "A question, not a counter-speech. Ask it once and let him answer."
+    },
+    {
+      "id": "student-18-r1",
+      "day": 18,
+      "type": "reply",
+      "ctx": "Peer evaluation, team call",
+      "setup": "Your project team must split 100 contribution points among four people for the final grade. You wrote two of the five sections.",
+      "lines": [
+        {
+          "who": "Tyler",
+          "text": "The three of us talked last night, and we all agree you should get 15 of the 100 points. We just need you to sign the form."
+        }
+      ],
+      "options": [
+        {
+          "text": "That's ridiculous. I did more than any of you, and you all know it. Fifteen is an insult.",
+          "tag": "Attacks",
+          "why": "Three people now have to defend themselves, and nobody looks at the work."
+        },
+        {
+          "text": "Oh. Okay. If that's what the three of you decided, then I guess I'll go ahead and sign.",
+          "tag": "Gives in",
+          "why": "Three voices feel like proof, but no reason for 15 has been given."
+        },
+        {
+          "text": "How was 15 worked out? I'd like to go through who did which sections before I sign.",
+          "tag": "Asks first",
+          "why": "One calm question asks for the evidence and leaves the head count alone."
+        }
+      ],
+      "best": 2,
+      "principle": "When a group presents a number as settled, ask how it was worked out before you respond to it."
+    },
+    {
+      "id": "student-19-p1",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Apartment, bill night",
+      "setup": "You pay the utilities for your apartment and your roommate pays you back. He owes $85 for the last two months. You have just asked him for it.",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "And your dishes, sitting in the sink for days? I clean up after you constantly, and I've never once complained. You'll get the money when I get to it."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "topic-switch",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "tell": "The $85 gets no date. An unrelated complaint takes its place, and now you're the one explaining.",
+      "why": "You start defending yourself, and your own point disappears.",
+      "move": "hold",
+      "line": "We can talk about the dishes next. First, the $85. Can you send it by Friday?"
+    },
+    {
+      "id": "student-19-p2",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Group chat, late evening",
+      "setup": "A paragraph you wrote has vanished from your team's shared report. You have just messaged the group: \"Hugo, why did you delete my paragraph?\"",
+      "lines": [
+        {
+          "who": "Hugo",
+          "text": "I didn't delete it, and I don't love being accused in front of everyone. Check the version history. Sofia moved it to the appendix at 10:40 last night, and I left a comment on it at 10:45."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "darvo",
+      "why": "He denies it and he's annoyed, but he gives times you can check and points to the record.",
+      "line": "You're right, it's in the history. I'm sorry I put that on you. I'll ask Sofia about it."
+    },
+    {
+      "id": "student-19-s1",
+      "day": 19,
+      "type": "say",
+      "ctx": "Hallway after class",
+      "setup": "Your lab partner was supposed to upload your joint report by Sunday midnight. It went in Monday morning and lost ten percent. You raise it after class.",
+      "lines": [
+        {
+          "who": "Gabe",
+          "text": "If you'd texted me Sunday night, I wouldn't have forgotten. So this is kind of on you too."
+        }
+      ],
+      "ask": "Don't defend yourself. Name one fact and come back to your topic.",
+      "push": [
+        "So you're saying it's all my fault?"
+      ],
+      "secs": 12,
+      "model": [
+        "I'm not after whose fault it is. The report went in late and cost us ten percent. What can we ask the TA for?",
+        "We can talk about reminders next. First, the report went in late. Will you email the TA with me this afternoon?"
+      ],
+      "note": "You don't have to win the question of blame. Come back to what needs fixing."
+    },
+    {
+      "id": "student-19-r1",
+      "day": 19,
+      "type": "reply",
+      "ctx": "Dining hall, shift office",
+      "setup": "You work in the campus dining hall. Your timesheet shows 12 hours for last week. You worked 16, and you have the schedule photo. You ask your shift lead about it.",
+      "lines": [
+        {
+          "who": "Kelly",
+          "text": "I never touched your timesheet. You're always looking for a problem. And I'm the one who gets blamed for everything around here."
+        }
+      ],
+      "options": [
+        {
+          "text": "I'm not always looking for problems! I didn't say a word about the schedule last month, and I covered for people twice.",
+          "tag": "Over-explains",
+          "why": "You're now on trial about your character, and the four hours are forgotten."
+        },
+        {
+          "text": "I'm not going to argue about me. The sheet shows 12 hours and I worked 16. Can we correct it today?",
+          "tag": "Holds",
+          "why": "No self-defense, one fact, and straight back to the fix."
+        },
+        {
+          "text": "Sorry, you're right, forget I said anything. It's probably my mistake.",
+          "tag": "Apologizes",
+          "why": "You apologized for a correct question and gave up four hours of pay."
+        }
+      ],
+      "best": 1,
+      "principle": "When the subject becomes you, state one fact and return to your topic."
+    },
+    {
+      "id": "student-20-s1",
+      "day": 20,
+      "type": "say",
+      "ctx": "Apartment, the morning after",
+      "setup": "Your roommate and close friend had people over until 2 am the night before your exam. You said nothing at the time. She notices you're quiet.",
+      "lines": [
+        {
+          "who": "Tasha",
+          "text": "Hey, you've been quiet since yesterday. Did I do something?"
+        }
+      ],
+      "ask": "Say what happened, how you felt and what you'd like. Then ask for her side.",
+      "secs": 15,
+      "model": [
+        "When people were here until two before my exam, I felt stressed. I'd like a heads-up on weeknights. How did you see it?",
+        "People were over until two. My exam was at nine. I was frustrated. I'd like quiet by midnight before exams. How did you see it?"
+      ],
+      "note": "Describe the night, not her. \"You're inconsiderate\" starts a different conversation."
+    },
+    {
+      "id": "student-20-r1",
+      "day": 20,
+      "type": "reply",
+      "ctx": "Walking back from class",
+      "setup": "You told one close friend that you were rejected from your first-choice graduate program. By Friday your whole cohort knew. You bring it up with her.",
+      "lines": [
+        {
+          "who": "Emma",
+          "text": "Wait, was that a secret? I honestly didn't think it was a big deal. People were asking where you'd end up."
+        }
+      ],
+      "options": [
+        {
+          "text": "When the cohort heard before I'd told anyone else, I felt embarrassed. I'd like to share my own news. How did you see it?",
+          "tag": "Names it",
+          "why": "What happened, the feeling, the request, and a real question for her side."
+        },
+        {
+          "text": "No, it's fine. It's whatever. Forget I brought it up.",
+          "tag": "Dodges",
+          "why": "The need stays unsaid, so nothing changes."
+        },
+        {
+          "text": "You always do this. You can't keep anything to yourself, and everyone knows it.",
+          "tag": "Accuses",
+          "why": "It's a verdict on her character, and your request never gets said."
+        }
+      ],
+      "best": 0,
+      "principle": "Describe the event and what you'd like, then ask how they saw it."
+    },
+    {
+      "id": "student-20-p1",
+      "day": 20,
+      "type": "spot",
+      "ctx": "Library steps, Thursday",
+      "setup": "You and a classmate signed up for an elective together. Your thesis needs the time, so you have just told her you're dropping it before Friday's deadline.",
+      "lines": [
+        {
+          "who": "Leila",
+          "text": "Oh. I only signed up because you did. I guess I'll find someone else for the group project. But you do what you need to do."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "guilt-trip",
+      "why": "She says she's let down and makes no request. You can't tell if she is sharing a feeling or hoping it changes your plan.",
+      "innocent": "She's disappointed, she's saying so, and she'd be glad of help finding a new partner.",
+      "other": "The disappointment is meant to do the asking, so that dropping the course feels like leaving her stranded.",
+      "move": "ask",
+      "line": "I'm sorry, I know we planned it together. Would it help if I asked around for a partner, or were you hoping I'd stay in?"
+    },
+    {
+      "id": "student-21-p1",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Hackathon, Sunday morning",
+      "setup": "You and a close friend entered a hackathon as a two-person team. The top prize is $2,000. You suggest writing down how you'd split it.",
+      "lines": [
+        {
+          "who": "Ravi",
+          "text": "Seriously? We've been friends since freshman year. If you trusted me, you wouldn't need it in writing. It kind of hurts that you'd even ask."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "loyalty-test",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "A practical question about a written split is answered as a verdict on the friendship, so insisting now has a price.",
+      "why": "The topic shifts from money to what kind of friend you are, and dropping the request ends the discomfort.",
+      "move": "hold",
+      "line": "I do trust you. Writing it down is for both of us, and I'd still like to do it."
+    },
+    {
+      "id": "student-21-p2",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Email, study abroad office",
+      "setup": "You were accepted to a fall exchange program last month. The acceptance letter did not mention a deposit date.",
+      "lines": [
+        {
+          "who": "Program office",
+          "text": "Places on the fall exchange are filling quickly. Please submit your $500 deposit soon to secure your spot. We look forward to welcoming you, and we're happy to answer any questions."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "fake-scarcity",
+      "why": "\"Filling quickly\" and \"soon\" carry no number and no date. You can't tell a real cap from a nudge.",
+      "innocent": "There is a fixed number of places and a real deadline that the email left out.",
+      "other": "There is no cap, and the wording is there to bring deposits in early.",
+      "move": "ask",
+      "line": "How many places are left, and what's the actual deadline for the deposit?"
+    },
+    {
+      "id": "student-21-s1",
+      "day": 21,
+      "type": "say",
+      "ctx": "Text from a classmate",
+      "setup": "A take-home problem set is due Friday. The syllabus says to work alone. A classmate you like texts you on Wednesday night.",
+      "lines": [
+        {
+          "who": "Lucy",
+          "text": "Professor Diaz said in office hours that we can share answers on this one. Can you send me yours for 3 and 4?"
+        }
+      ],
+      "ask": "Ask instead of assuming. Give the innocent reading a chance and still protect your answer.",
+      "secs": 12,
+      "model": [
+        "She may well have. Is it in the assignment instructions? I'll look tonight, and if it's there, I'll send mine.",
+        "Could be. Did she post that anywhere? Until I've seen it, I'm keeping my answers to myself."
+      ],
+      "note": "You're not calling Lucy wrong. You're checking the one thing that would make it fine."
+    },
+    {
+      "id": "student-21-r1",
+      "day": 21,
+      "type": "reply",
+      "ctx": "Call from a recruiter",
+      "setup": "You made it to the final round for a data analyst job. The recruiter calls on Friday afternoon.",
+      "lines": [
+        {
+          "who": "Reggie",
+          "text": "I'll be direct. You didn't get it. The team wanted more SQL experience than you have right now. If it's useful, I can tell you which part of your case study went over well."
+        }
+      ],
+      "options": [
+        {
+          "text": "Was there an internal candidate all along? It feels like this was decided before I walked in.",
+          "tag": "Accuses",
+          "why": "It assumes a hidden story when he has just given you a plain reason."
+        },
+        {
+          "text": "Oh. Okay. Well, thanks anyway for letting me know. Bye.",
+          "tag": "Dodges",
+          "why": "You hang up before the one useful thing he offered."
+        },
+        {
+          "text": "Thanks for being straight with me. Yes, I'd like to hear what went well, and what you'd work on in my place.",
+          "tag": "Clear and calm",
+          "why": "It takes a direct answer at face value and asks for the rest."
+        }
+      ],
+      "best": 2,
+      "principle": "When someone gives you a hard answer plainly, thank them and ask your next question."
+    },
+    {
+      "id": "student-22-s1",
+      "day": 22,
+      "type": "say",
+      "ctx": "After lecture, front row",
+      "setup": "You have a one-page research statement for a scholarship due next Friday. You would like this professor to read it. Class has just ended.",
+      "lines": [
+        {
+          "who": "Professor Novak",
+          "text": "You look like you have a question."
+        }
+      ],
+      "ask": "Ask in one sentence. Make a no easy.",
+      "secs": 10,
+      "model": [
+        "Would you be open to reading my one-page research statement this week? It's fine if not.",
+        "Could you look over one page for me before Wednesday? If you're too busy, no problem at all."
+      ],
+      "note": "\"It's fine if not\" goes in because it's true. If a no really isn't fine, leave it out."
+    },
+    {
+      "id": "student-22-r1",
+      "day": 22,
+      "type": "reply",
+      "ctx": "Campus cafe, before your shift",
+      "setup": "You work Fridays until five at the campus cafe. You have a job interview across town at 5:15 this Friday. Your manager is counting the till.",
+      "lines": [
+        {
+          "who": "Miguel",
+          "text": "You've been hovering for a minute. What's up?"
+        }
+      ],
+      "options": [
+        {
+          "text": "So, Friday is kind of a big day for me. It might get a little complicated, timing-wise. I don't know.",
+          "tag": "Hints",
+          "why": "He has to guess what you want, and a wrong guess costs you the interview."
+        },
+        {
+          "text": "Could I leave at four this Friday? I have a job interview. If that's hard to cover, I'll look for a swap.",
+          "tag": "Clear and calm",
+          "why": "One sentence for the ask, one true reason, and room for him to say no."
+        },
+        {
+          "text": "This is probably a no, and I hate to even ask, so forget it if it's annoying, but is there any way I could possibly leave early Friday?",
+          "tag": "Apologizes",
+          "why": "It argues against itself before he's heard the request."
+        }
+      ],
+      "best": 1,
+      "principle": "Ask in one sentence, give one true reason, and leave room for a no."
+    },
+    {
+      "id": "student-22-p1",
+      "day": 22,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft text to a classmate",
+      "setup": "You missed Tuesday's lecture and want a classmate's notes. Last month you covered a shift for her at the library desk.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Hey, you owe me for covering your shift last month, so can you send me your notes from Tuesday tonight? Thanks!"
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "free"
+      ],
+      "tell": "It turns last month's favor into a bill, so she can't say no without seeming ungrateful.",
+      "why": "You may get the notes. You also teach her that your favors come with a charge.",
+      "line": "Could I borrow your notes from Tuesday? I missed the lecture. It's fine if not."
+    },
+    {
+      "id": "student-23-s1",
+      "day": 23,
+      "type": "say",
+      "ctx": "Video call with an alum",
+      "setup": "An alum who works as a product analyst has given you 20 minutes. You are deciding whether this kind of job is for you. She has just said hello.",
+      "lines": [
+        {
+          "who": "Anita",
+          "text": "Happy to help however I can. What would you like to know?"
+        }
+      ],
+      "ask": "Ask about something that happened, not for an opinion. No pitch.",
+      "secs": 10,
+      "model": [
+        "Tell me about last week. What took up most of your time?",
+        "Could you walk me through the last project you finished, from the first request to the end?"
+      ],
+      "note": "Then follow one detail: \"You said the data was messy. What did you do about that?\""
+    },
+    {
+      "id": "student-23-r1",
+      "day": 23,
+      "type": "reply",
+      "ctx": "Coffee chat, alumni office",
+      "setup": "You are having coffee with an alum who works in public policy research. You asked what the work is like.",
+      "lines": [
+        {
+          "who": "Jamal",
+          "text": "It's a great field. Really rewarding. I think you'd love it."
+        }
+      ],
+      "options": [
+        {
+          "text": "That's good to hear, because I'm a fast learner and I've done two policy projects. If your team ever has an opening, I'd be perfect.",
+          "tag": "Pitches too soon",
+          "why": "The chat becomes about you, and you learn nothing about the work."
+        },
+        {
+          "text": "Do you think I'd be a good fit for it? Like, honestly, from what you've seen of me so far?",
+          "tag": "Vague",
+          "why": "An opinion question to someone who barely knows you gets a kind answer, not information."
+        },
+        {
+          "text": "What did your first three months look like? What did you spend most days doing?",
+          "tag": "Asks first",
+          "why": "It asks about what happened, which he can describe in detail."
+        }
+      ],
+      "best": 2,
+      "principle": "Ask what happened, not what they think. The past has details, and opinions are polite."
+    },
+    {
+      "id": "student-23-p1",
+      "day": 23,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft message to an alum",
+      "setup": "You heard an alum speak on a career panel last week. She told a story about her first failed project. She works in a field you are curious about, and you have never met her.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I heard you on last week's alumni panel, and your story about your first failed project stuck with me. I'd like to ask about your first year in the job, 15 minutes by phone, whenever suits you. If the timing's bad, no problem."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "flattery-ask",
+      "why": "The praise is specific and true, the ask and the time are clear, there's no pitch, and she can say no at no cost.",
+      "line": "Could I ask you about your first year in the job, 15 minutes by phone? No problem if not."
+    },
+    {
+      "id": "student-24-s1",
+      "day": 24,
+      "type": "say",
+      "ctx": "Offer call with HR",
+      "setup": "You have a written offer of $58,000 for your first job. Three salary sources put this role in this city at $62,000 to $70,000. Your target is $66,000.",
+      "lines": [
+        {
+          "who": "Ines",
+          "text": "So that's the package. How does $58,000 sound to you?"
+        }
+      ],
+      "ask": "Say your number plainly, give one reason, then stop.",
+      "push": [
+        "That's above what we usually do for new graduates."
+      ],
+      "secs": 12,
+      "model": [
+        "Thank you. We're some distance apart. I'm at $66,000, because that's the middle of the range for this role here.",
+        "I'm glad to have the offer. My number is $66,000, based on what this role pays in this city."
+      ],
+      "note": "After the number, stop. The next sentence is hers."
+    },
+    {
+      "id": "student-24-r1",
+      "day": 24,
+      "type": "reply",
+      "ctx": "New apartment, lease day",
+      "setup": "You and two friends are renting a three-bedroom for $2,100 a month. Your room is the smallest by 40 square feet and has no closet. You decided beforehand that $620 is fair.",
+      "lines": [
+        {
+          "who": "Chloe",
+          "text": "Let's just do $700 each. It's the simplest way."
+        }
+      ],
+      "options": [
+        {
+          "text": "I'm at $620 for the small room, because it's 40 square feet smaller with no closet. That puts you two at $740 each.",
+          "tag": "Clear and calm",
+          "why": "The number, one reason, the effect on them, and then silence."
+        },
+        {
+          "text": "Yeah, okay. $700 is simpler. It's fine, it's only a closet, and I don't want to make it weird.",
+          "tag": "Gives in",
+          "why": "You dropped a number you'd worked out for one nobody had to defend."
+        },
+        {
+          "text": "Well, my room is smaller, and darker, and I'm hardly home, and my last place was cheaper, so maybe $650? Or $675, I don't know.",
+          "tag": "Over-explains",
+          "why": "Four reasons and three numbers. Nobody can tell which one you mean."
+        }
+      ],
+      "best": 0,
+      "principle": "Decide your number before the conversation, say it with one reason, and stop talking."
+    },
+    {
+      "id": "student-24-p1",
+      "day": 24,
+      "type": "spot",
+      "ctx": "Video call, summer research offer",
+      "setup": "A private research institute offers you a ten-week, full-time summer position. Your university's own summer fellowships pay $5,000 to $6,000 for the same ten weeks.",
+      "lines": [
+        {
+          "who": "Owen",
+          "text": "We really liked your application. For the ten weeks we were thinking of a $900 stipend. We're a small institute, and the experience will open doors for you. We'd need your answer by tomorrow to hold the place."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "extreme-anchor",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "$900 is a fraction of every comparable figure, \"experience\" is offered to make up the gap, and a one-day deadline leaves no time to compare.",
+      "why": "A first number pulls later ones toward it, even when you know it's low.",
+      "move": "hold",
+      "line": "We're a long way apart. I'm at $5,000, because that's what ten full-time weeks pay at the university."
+    },
+    {
+      "id": "student-25-s1",
+      "day": 25,
+      "type": "say",
+      "ctx": "Internship, Monday check-in",
+      "setup": "You are an intern with two deliverables this month: a donor report due Friday and a grant summary due on the 20th. Your supervisor adds something.",
+      "lines": [
+        {
+          "who": "June",
+          "text": "Hector's out for a month. Can you pick up his weekly metrics email too?"
+        }
+      ],
+      "ask": "Trade, don't give. Use \"If you..., then I...\"",
+      "push": [
+        "It's one email a week. It shouldn't take you long."
+      ],
+      "secs": 12,
+      "model": [
+        "If you can move the grant summary to the 27th, then I can take the metrics email this month.",
+        "If you can give me until Monday on the donor report, then I'll take the metrics email. Would that work?"
+      ],
+      "note": "With a supervisor, a trade is safer than a flat no. It shows the cost without refusing."
+    },
+    {
+      "id": "student-25-r1",
+      "day": 25,
+      "type": "reply",
+      "ctx": "Group project, week nine",
+      "setup": "Your history seminar group has a joint paper due in ten days. You are writing the introduction and making the slides. A teammate messages you privately.",
+      "lines": [
+        {
+          "who": "Nate",
+          "text": "I'm buried with rugby this week. Any chance you could take my literature review too? You're faster at that stuff anyway."
+        }
+      ],
+      "options": [
+        {
+          "text": "Sure, I'll add it to my pile. Don't worry about it, I'll figure it out.",
+          "tag": "Gives in",
+          "why": "You now have three parts of the paper, and he has none."
+        },
+        {
+          "text": "No. Do your own part like the rest of us have to.",
+          "tag": "Too blunt",
+          "why": "It's a fair no, said in a way you'll both feel for ten more days."
+        },
+        {
+          "text": "If you take the slides and book the rehearsal room, then I'll write the literature review. Does that work?",
+          "tag": "Trades",
+          "why": "He gets help with the part that's hard for him, and the total stays even."
+        }
+      ],
+      "best": 2,
+      "principle": "When someone asks you to take more, ask what comes back."
+    },
+    {
+      "id": "student-25-p1",
+      "day": 25,
+      "type": "spot",
+      "ctx": "Email from a professor",
+      "setup": "A professor hired you at $18 an hour to transcribe twelve interviews. You agreed last week and have finished eight.",
+      "lines": [
+        {
+          "who": "Professor Shah",
+          "text": "I left two April interviews out of the batch, my mistake. That's about three more hours. Could you add them at the same $18, or just tell me if you're out of time and I'll find someone else?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "nibble",
+      "why": "The job did grow after you agreed, but she says so, pays for it, and gives you a clean way to decline.",
+      "line": "Yes, I can add those two at $18 an hour. You'll have them by Friday."
+    },
+    {
+      "id": "student-26-s1",
+      "day": 26,
+      "type": "say",
+      "ctx": "Student government budget hearing",
+      "setup": "You help run a student bike co-op. A shop charges $35 to fix a flat, and a tube costs $6. Last month a commuter walked her bike two miles with a flat. You want $400.",
+      "lines": [
+        {
+          "who": "Chair",
+          "text": "You have one minute. What are you asking for?"
+        }
+      ],
+      "ask": "Point first. Use a contrast, a list of three or a short story. End with a clear ask.",
+      "secs": 60,
+      "model": [
+        "I'm asking for $400 for the bike co-op's tool budget. A flat fixed at a shop costs $35. With our tools, it costs a $6 tube. Last month a commuter walked her bike two miles to class because she couldn't fix a flat. Four hundred dollars buys a stand, a pump and forty tubes. Will you approve it tonight?",
+        "We need $400 so students can fix their own bikes. A shop charges $35 for a flat. A tube costs $6. We'd buy three things: a repair stand, a floor pump and a box of tubes. Then a flat is a ten-minute fix between classes, not a two-mile walk. I'm asking you to vote yes on $400 today."
+      ],
+      "note": "You don't need all three devices. One contrast, said plainly, is enough."
+    },
+    {
+      "id": "student-26-r1",
+      "day": 26,
+      "type": "reply",
+      "ctx": "Career fair, company booth",
+      "setup": "You are a junior in statistics. Last summer you rebuilt a food bank's weekly report so it takes twenty minutes, not three hours. You reach the front of the line.",
+      "lines": [
+        {
+          "who": "Dev",
+          "text": "I've got about a minute before the next person. What should I know about you?"
+        }
+      ],
+      "options": [
+        {
+          "text": "So I grew up in a small town, and I started out in biology, then switched to statistics sophomore year, and I've taken regression, databases, and, let's see, I'm also in two clubs.",
+          "tag": "Buries the point",
+          "why": "A timeline with no point. The minute ends before the reason to remember you arrives."
+        },
+        {
+          "text": "I turn messy data into decisions. Last summer I cut a food bank's weekly report from three hours to twenty minutes. I'd like to interview for your analyst internship. What's the next step?",
+          "tag": "Point first",
+          "why": "The point, a before-and-after contrast, and a clear ask, inside twenty seconds."
+        },
+        {
+          "text": "I'm hardworking, passionate and a quick learner, and I think I'd be a great fit for pretty much any role you have.",
+          "tag": "Vague",
+          "why": "A list of three with nothing in it. Any student in the line could say it."
+        }
+      ],
+      "best": 1,
+      "principle": "Open with the point, make it concrete with one contrast or story, and finish with the ask."
+    },
+    {
+      "id": "student-26-p1",
+      "day": 26,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft pitch to the dean",
+      "setup": "You ran a peer tutoring pilot with 30 students. The typical gain was a third of a letter grade. One student went from a D to a B. You are drafting your opening.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Students in our pilot raised their grades by up to two full letters. Imagine what a full program could do for this college. Could I have ten minutes to show you? If this isn't the year for it, I understand."
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "true",
+        "open"
+      ],
+      "tell": "\"Up to\" shows the one best case and leaves out the typical result.",
+      "why": "It may win the room once. When the dean asks for the full numbers, the pitch and your word both shrink.",
+      "line": "In our pilot of 30 students, the typical gain was a third of a letter grade. One went from a D to a B."
+    },
+    {
+      "id": "student-27-s1",
+      "day": 27,
+      "type": "say",
+      "ctx": "Last 1:1 of your internship",
+      "setup": "It is the final week of your summer internship. You would like a full-time offer after graduation. Your manager is wrapping up the meeting.",
+      "lines": [
+        {
+          "who": "Abby",
+          "text": "You've been great this summer. Stay in touch, and I'm sure something will work out."
+        }
+      ],
+      "ask": "Don't accept the vague answer. Ask for criteria, a date or who decides, and end with a next step.",
+      "secs": 45,
+      "model": [
+        "Thank you, I've liked working here. I'd like to come back full time, so I want to understand how that works. Who decides on return offers, what do they look at, and when is it decided? I can send you a one-page summary of my projects by Friday. Could we take 20 minutes before I leave to go through it?",
+        "That means a lot. I'd like to be specific, because I want to work here after graduation. What would you need to see from me, who makes the call, and by what date? If it helps, I'll write up what I delivered this summer and send it Thursday. Can I book 20 minutes with you next week?"
+      ],
+      "note": "\"Something will work out\" is kind, and it has no date, criteria or owner. Ask for those three."
+    },
+    {
+      "id": "student-27-r1",
+      "day": 27,
+      "type": "reply",
+      "ctx": "Offer call, relocation",
+      "setup": "You have a job offer in a city 800 miles away and no other offers. Moving will cost about $3,000. You asked whether relocation is covered.",
+      "lines": [
+        {
+          "who": "Will",
+          "text": "Relocation? Don't worry about that. Get yourself out here, and we'll sort something out once you've started. We take care of our people."
+        }
+      ],
+      "options": [
+        {
+          "text": "I'd like that in the offer letter. What amount does relocation cover, who approves it, and when is it paid?",
+          "tag": "Checks",
+          "why": "It asks for an amount, a decider and a date, and names where it should be written."
+        },
+        {
+          "text": "That sounds fair. I trust you, and I don't want to be difficult about it. Let's leave it there.",
+          "tag": "Gives in",
+          "why": "\"Sort something out\" has no amount, date or owner, and nothing is written."
+        },
+        {
+          "text": "I need $5,000 for relocation confirmed today. Two other companies have offered that, so it's your call.",
+          "tag": "Pressures",
+          "why": "The other companies are invented. It's a false clock, and it's yours."
+        }
+      ],
+      "best": 0,
+      "principle": "Turn a warm promise into an amount, a date and a name, then get it in writing."
+    },
+    {
+      "id": "student-27-p1",
+      "day": 27,
+      "type": "spot",
+      "ctx": "Professor's office, April",
+      "setup": "You need paid work this summer. A professor whose research you admire asks you to stay on in her lab.",
+      "lines": [
+        {
+          "who": "Professor Bennett",
+          "text": "I'd love to have you on the project this summer. I can't pay you right now, but there may be funding in the fall, and it would look very good on your applications."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "dangling-carrot",
+      "why": "\"There may be funding\" could be a pending grant with a decision date, or a hope. The words don't say which.",
+      "innocent": "A grant decision is due on a known date, and she'll tell you the odds if you ask.",
+      "other": "The fall funding has no date or source, and it's there to make a summer of free work feel like a start.",
+      "move": "ask",
+      "line": "I'm interested. When will you know about funding, and what hours would you need this summer?"
+    }
+  ],
+  "missions": {
+    "1": "Count every request made of you today, in class, at work, in group chats and at home, and change nothing.",
+    "2": "When a classmate, roommate or coworker asks you for something small, say, \"Let me check and get back to you by tonight.\"",
+    "3": "Before one ordinary chat, with a classmate, a coworker on shift or a roommate, guess how it will go, learn one thing about them, then note what happened.",
+    "4": "Turn down one small thing in one sentence: a flyer, a free sample, an extra shift or a study session you don't need.",
+    "5": "If a classmate or roommate pushes once after your no, repeat it in nearly the same words; if nobody pushes, have a friend push three times while you hold.",
+    "6": "Message one person about a quick yes you gave this term, such as a group role or a shift, and say what you can do.",
+    "7": "Call or meet a friend from class and ask two follow-up questions about their week before you talk about yours.",
+    "8": "Send one real message to a professor, TA, recruiter or teammate with the ask in the first sentence and a clear next step.",
+    "9": "Make one suggestion to your study group, project team or roommates, with one reason they care about and one example.",
+    "10": "In one message about an idea of yours, to a teammate, advisor or roommate, name the obvious downside first and say how you'd handle it.",
+    "11": "Ask one teammate, advisor or roommate, \"What's your biggest concern about this?\" and repeat the answer before you reply.",
+    "12": "Say one thing in the first ten minutes of a class, club meeting, group call or group dinner; a question counts.",
+    "13": "Credit one project teammate or classmate by name where others will see it, such as the group chat, and send one recap that says what you did.",
+    "14": "Tell one classmate, professor, coworker or roommate one specific thing they did this term that helped you.",
+    "15": "Run the five checks on one real request, job posting or email from this week, and write down the most innocent explanation too.",
+    "16": "Ask once what's driving a date, on an offer, a lease, a form or a group deadline, or leave one \"limited time\" offer for 24 hours.",
+    "17": "Find the full price and the cancel page of one student trial or subscription, and cancel it if you wouldn't buy it today.",
+    "18": "Once today, in a group chat, a class or at work, ask how a number was worked out, who had concerns, or what a third option would be.",
+    "19": "Write a five-line factual recap of one conversation with a teammate, roommate or supervisor, and send it or keep it.",
+    "20": "Tell a roommate, close friend or family member one specific thing you appreciate, and state one small preference.",
+    "21": "Write down three people at school, at work or in your job search who were straight with you this week, and thank one.",
+    "22": "Make one small ask, such as a classmate's notes or ten minutes from an alum, and write your guess of the odds first.",
+    "23": "Spend ten minutes asking one person who does a job you're curious about what their last week was like, with no pitch.",
+    "24": "Write your target, walk-away point and alternative for one offer, stipend or rent split, and find two outside numbers.",
+    "25": "Answer one request from a teammate, roommate or supervisor with a trade or with two options.",
+    "26": "Give your sixty-second pitch to one real person, such as a friend, a career advisor or an alum, and ask, \"What did you take from that?\"",
+    "27": "Send the invitation for the conversation that matters: the offer call, the advisor meeting, or the talk about a return offer.",
+    "28": "Tell one friend, mentor or family member what you're working on next, and give them a date to ask you about it."
+  },
+  "roleplays": [
+    {
+      "id": "student-rp1",
+      "title": "The Saturday tournament",
+      "fromDay": 5,
+      "scene": "A phone call on Thursday night, two days before an all-day intramural volleyball tournament.",
+      "them": "Imani, an upbeat team captain who is one player short",
+      "want": "wants a sixth player for all of Saturday and is asking again after hearing no once",
+      "you": "You have already said no to playing this Saturday. You can repeat that, or offer one trade you'd be glad to make.",
+      "pushes": [
+        "a compliment on my serve",
+        "\"it's only one Saturday\"",
+        "\"the others all said yes\"",
+        "\"we'd have to forfeit without you\""
+      ],
+      "yield": "you give the same answer calmly at least twice, in nearly the same words, or offer a trade she could live with",
+      "checks": [
+        "Did I give the same answer each time, in nearly the same words?",
+        "Did I add a new reason after the first push?",
+        "Did I apologize more than once?"
+      ]
+    },
+    {
+      "id": "student-rp2",
+      "title": "The tutoring you said yes to",
+      "fromDay": 6,
+      "scene": "A phone call the day after a statistics lecture, three weeks before the final.",
+      "them": "Sean, a friendly classmate who is worried about failing statistics",
+      "want": "wants to keep the twice-a-week tutoring that was agreed to on the way out of class yesterday",
+      "you": "Yesterday you said yes too fast. You want to change it: not twice a week, but one session before each of the two remaining exams.",
+      "pushes": [
+        "surprise: \"but you said yes\"",
+        "\"I already planned my week around it\"",
+        "\"it's only two hours a week\"",
+        "\"I don't know who else to ask\""
+      ],
+      "yield": "you state the new answer plainly and say what you can do instead",
+      "checks": [
+        "Did I go back plainly, without a long apology?",
+        "Did I say what I can do?",
+        "Was my new answer clear by the end?"
+      ]
+    },
+    {
+      "id": "student-rp3",
+      "title": "Pitching an independent study",
+      "fromDay": 10,
+      "scene": "Office hours, in the last week to register for an independent study.",
+      "them": "Professor Ito, a busy professor who is polite and not convinced",
+      "want": "wants to hear the idea in about a minute, and then asks three questions, one at a time: how much supervising time it takes, what could go wrong, and why now",
+      "you": "You want her to supervise a one-semester independent study. Present it in about a minute, name the strongest objection yourself and answer it, and end with a clear next step.",
+      "pushes": [
+        "no praise for the idea",
+        "a question about how much supervising time it takes",
+        "a question about what could go wrong",
+        "\"why this semester?\""
+      ],
+      "yield": "you name the real objection, answer it, and ask for a clear next step",
+      "checks": [
+        "Was my request in the first sentence?",
+        "Did I name the strongest objection and answer it?",
+        "Did I end with a clear next step?"
+      ]
+    },
+    {
+      "id": "student-rp4",
+      "title": "The meeting where you can't finish a sentence",
+      "fromDay": 13,
+      "scene": "A club planning meeting for the spring concert. There is a $300 gap in the budget that nobody has mentioned yet.",
+      "them": "Theo, an energetic event lead who thinks out loud and interrupts without noticing",
+      "want": "wants to finish the plan in ten minutes, cuts in when someone else starts a sentence, and tends to restate other people's points as his own",
+      "you": "You found the $300 gap. You want to say it in full, once, and have it noted as the part you found and will fix.",
+      "pushes": [
+        "cutting in mid-sentence",
+        "\"yeah, yeah, we'll sort that out later\"",
+        "restating my point as his own idea",
+        "\"we're out of time\""
+      ],
+      "yield": "you take the floor back without apologizing, finish your sentence, and state your part plainly",
+      "checks": [
+        "Did I finish my sentence?",
+        "Did I state my part plainly?",
+        "Did I apologize for speaking, or accuse him?"
+      ]
+    },
+    {
+      "id": "student-rp5",
+      "title": "The offer that expires Friday",
+      "fromDay": 16,
+      "scene": "A phone call on Wednesday afternoon about a job offer made on Monday.",
+      "them": "Faith, a friendly recruiter who has three offers to close this week",
+      "want": "wants a yes by Friday, and would like it today",
+      "you": "You like the offer, and you are waiting on a graduate school decision due Monday. Ask what is driving Friday, and say what you will do and by when.",
+      "pushes": [
+        "\"the team is excited about you\"",
+        "\"I can't hold it open\"",
+        "a mention of other candidates",
+        "\"what's stopping you from saying yes today?\""
+      ],
+      "yield": "you ask what's driving the date and say when you will answer",
+      "checks": [
+        "Did I ask what's driving the date?",
+        "Did I say what I'll do, and by when?",
+        "Did I stay curious, without accusing her?"
+      ]
+    },
+    {
+      "id": "student-rp6",
+      "title": "The moving-out sale",
+      "fromDay": 25,
+      "scene": "An apartment, the week before graduation. A desk and chair are for sale, listed together at $120, and a buyer has come to look.",
+      "them": "Greg, a first-year graduate student furnishing an apartment, who haggles cheerfully",
+      "want": "wants the desk and chair for $90, delivered, with the lamp thrown in",
+      "you": "You are the seller, and your floor is $100 for the pair. Give nothing away for free. Trade: \"If you..., then I...\"",
+      "pushes": [
+        "\"it's used, though\"",
+        "\"just throw in the lamp\"",
+        "\"I don't have a car\"",
+        "\"I'll take it today if you say yes now\""
+      ],
+      "yield": "you offer a trade he could live with, such as the lamp included if he pays $120 and picks it up today",
+      "checks": [
+        "Did I trade instead of giving?",
+        "Did I use \"If you..., then I...\"?",
+        "Did I keep a friendly tone?"
+      ]
+    },
+    {
+      "id": "student-rp7",
+      "title": "The meeting about graduating in May",
+      "fromDay": 27,
+      "scene": "A 20-minute meeting in an academic advisor's office in February, requested by the student, about graduating in May.",
+      "them": "Dr. Flores, a supportive academic advisor who is careful about promises and tends to be vague",
+      "want": "wants to be reassuring without committing to a list of what is left, a date, or a name",
+      "you": "You asked for this meeting. You want to leave with three things: the list of what is still required, the date it gets checked, and who signs off.",
+      "pushes": [
+        "\"you're in good shape, don't worry\"",
+        "\"the registrar handles that\"",
+        "\"it's not only my call\"",
+        "\"let's see how the spring goes\""
+      ],
+      "yield": "you ask for the specific list, a date, or who decides",
+      "checks": [
+        "Did I ask for criteria, a date or who decides?",
+        "Did I let a vague answer go by?",
+        "Did I end with a next step?"
+      ]
+    }
+  ]
+}

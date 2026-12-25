@@ -1,0 +1,1218 @@
+{
+  "id": "everyday",
+  "name": "Everyday",
+  "items": [
+    {
+      "id": "every-02-p1",
+      "day": 2,
+      "type": "spot",
+      "ctx": "Airplane aisle, during boarding",
+      "setup": "You are settling into 22C, an aisle seat, on a full flight. A man with a boarding pass in his hand stops beside your row.",
+      "lines": [
+        {
+          "who": "Passenger",
+          "text": "My son is seven and he's in 22B. I'm in 14C, also an aisle. Would you swap? They're closing the doors, so I need a yes or no now. No is fine, I'll ask the crew."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "ambush-ask",
+      "why": "The rush is real and you can see why. He names the trade, an aisle for an aisle, and makes a no easy.",
+      "line": "Sure. Aisle for aisle works for me. Give me a second to grab my bag."
+    },
+    {
+      "id": "every-02-s1",
+      "day": 2,
+      "type": "say",
+      "ctx": "Phone call · Tuesday evening",
+      "setup": "You play in a weeknight adult softball league. The season starts in two weeks. The league organizer calls you.",
+      "lines": [
+        {
+          "who": "Leah",
+          "text": "Hi! Favor to ask. Your team still has no manager, and I'm finalizing the schedule tonight. It's lineups, the group chat and collecting fees. Can I put your name down?"
+        }
+      ],
+      "ask": "Buy time. Give a time, then stop.",
+      "secs": 10,
+      "model": [
+        "Let me look at my weeknights. I'll call you back by eight tonight.",
+        "I don't want to answer on the spot. You'll have a yes or no by nine."
+      ],
+      "note": "A time you name is a promise. Call her back by then, even if the answer is no."
+    },
+    {
+      "id": "every-03-p1",
+      "day": 3,
+      "type": "spot",
+      "ctx": "Sidewalk outside the grocery store",
+      "setup": "You come out of the grocery store with two bags. A fundraiser in an animal shelter vest, holding a tablet, steps toward you.",
+      "lines": [
+        {
+          "who": "Tess",
+          "text": "You stopped! I can always tell the kind ones. You look like someone who'd never walk past an animal in trouble. So could you do $19 a month? It takes one minute, right here on the tablet."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "flattery-ask",
+      "checks": [
+        "debt",
+        "speed"
+      ],
+      "tell": "The praise describes a person who would say yes, from someone who met you ten seconds ago, and the sign-up is wanted on the spot.",
+      "why": "Once you've been called kind, a no feels like proving her wrong. The cause may be good. The compliment isn't a reason.",
+      "move": "hold",
+      "line": "Thank you, that's kind of you. I'm not signing up today."
+    },
+    {
+      "id": "every-03-s1",
+      "day": 3,
+      "type": "say",
+      "ctx": "Your driveway · Wednesday evening",
+      "setup": "It's Wednesday evening and you are rolling the trash cans to the curb. Your neighbor from across the street walks over.",
+      "lines": [
+        {
+          "who": "Ruth",
+          "text": "Do you still have that tall ladder?"
+        },
+        {
+          "who": "You",
+          "text": "I do. It's in the garage."
+        },
+        {
+          "who": "Ruth",
+          "text": "Could I borrow it tomorrow morning? The gutter over my porch came loose in the wind, and they're calling for heavy rain Friday. My nephew can't get here until the weekend."
+        }
+      ],
+      "ask": "Say in one sentence what Ruth is trying to get done. Then ask one real question.",
+      "secs": 15,
+      "model": [
+        "Sounds like you need that gutter back up before Friday's rain. Will someone be there to hold the ladder for you?",
+        "You're trying to get the gutter fixed before it rains. What time tomorrow should I bring the ladder over?"
+      ],
+      "note": "The nephew is the detail to notice. She may be planning to go up the ladder alone."
+    },
+    {
+      "id": "every-04-p1",
+      "day": 4,
+      "type": "spot",
+      "ctx": "Salon chair, end of cut",
+      "setup": "Your haircut is finished. The stylist holds up a hand mirror so you can see the back, then picks a bottle up from her station.",
+      "lines": [
+        {
+          "who": "Jasmine",
+          "text": "Your hair's in great shape, the ends especially. You clearly look after it. This is the leave-in I used today, $28 at the front. Honestly, I'd get it. But any light conditioner does most of the job."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "flattery-ask",
+      "why": "The praise is specific, and you can check it in the mirror. She names the price and tells you what else would work.",
+      "line": "Thanks, that's good to hear. I'll pass on the bottle today."
+    },
+    {
+      "id": "every-04-s1",
+      "day": 4,
+      "type": "say",
+      "ctx": "Diner booth · Saturday lunch",
+      "setup": "You ordered the turkey club and a water. The server reads your order back, pen still on the pad.",
+      "lines": [
+        {
+          "who": "Theo",
+          "text": "One turkey club. Want me to add avocado for $2? Most people do, and it really makes the sandwich."
+        }
+      ],
+      "ask": "Say no in one sentence.",
+      "secs": 8,
+      "model": [
+        "No, thanks, just the sandwich as it comes.",
+        "Thanks, but I'll stick with the plain club."
+      ],
+      "note": "You don't owe a reason for skipping avocado. Practice leaving the reason out."
+    },
+    {
+      "id": "every-05-p1",
+      "day": 5,
+      "type": "spot",
+      "ctx": "Text thread · Thursday night",
+      "setup": "Your next-door neighbor is hosting a party on Saturday. On Monday he asked to use your parking spot for the day, and you said no. This is the thread since.",
+      "lines": [
+        {
+          "who": "Glenn",
+          "text": "Any chance on the parking spot for Saturday after all?"
+        },
+        {
+          "who": "You",
+          "text": "No, I need it on Saturday."
+        },
+        {
+          "who": "Glenn",
+          "text": "Me again, ha. I know you've said no. Thought I'd try one more time, since we're really stuck without it and it's only one day. Any chance you've changed your mind?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "wear-down",
+      "checks": [
+        "exit",
+        "debt"
+      ],
+      "tell": "Third ask in four days, and nothing in it is new: no changed plan, no offer. \"It's only one day\" makes your no sound petty.",
+      "why": "Each no costs you a little more with someone you see every day, and one yes would make it stop.",
+      "move": "hold",
+      "line": "I hear you, and it's still no for Saturday. I hope the party goes well."
+    },
+    {
+      "id": "every-05-s1",
+      "day": 5,
+      "type": "say",
+      "ctx": "Phone store counter",
+      "setup": "You came to the phone store for a $20 charging cable. At the register the salesperson offers a monthly protection plan for your phone.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "No thanks, just the cable."
+        },
+        {
+          "who": "Lena",
+          "text": "Are you sure? It's $15 a month, and it covers cracked screens. I'd hate to see you back here next month with a broken phone."
+        }
+      ],
+      "ask": "Hold your answer. Same words, no new reasons.",
+      "push": [
+        "It only takes a second to add, and you can cancel anytime.",
+        "Most people who skip it wish they hadn't."
+      ],
+      "secs": 10,
+      "model": [
+        "I hear you, and it's still no thanks, just the cable.",
+        "I get that it covers a lot. It's still no on the plan."
+      ],
+      "note": "After a third ask you can say \"I've answered that\" and pay for the cable."
+    },
+    {
+      "id": "every-06-p1",
+      "day": 6,
+      "type": "spot",
+      "ctx": "Group text · Sunday evening",
+      "setup": "A parent on your block runs the volunteer schedule for the school crossing. At the block party two weeks ago you told her you could help on some mornings. You don't remember whether you named days.",
+      "lines": [
+        {
+          "who": "Megan",
+          "text": "Schedule is done! I have you at the crossing Tuesdays and Thursdays at 8, starting this week, like we said at the block party. The vest and stop sign are in my garage. Thank you!!"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "assumed-yes",
+      "why": "You can't tell whether you named those days at the party and forgot, or whether she filled her open slots with your name.",
+      "innocent": "You did say Tuesdays and Thursdays over the noise, and she wrote it down that night.",
+      "other": "You offered some mornings, and she filled her open slots with your name without checking.",
+      "move": "ask",
+      "line": "Thanks for setting this up. I remember offering some mornings. Did we settle on days, or are these the open slots?"
+    },
+    {
+      "id": "every-06-s1",
+      "day": 6,
+      "type": "say",
+      "ctx": "Gym front desk · next morning",
+      "setup": "Yesterday at the gym's front desk you agreed to twelve personal training sessions for $480. At home you checked your budget, and it doesn't fit. Today you walk up to the desk.",
+      "lines": [
+        {
+          "who": "Jamal",
+          "text": "Hey! Good timing. I was about to book your first session with the trainer. Does Thursday at six work?"
+        }
+      ],
+      "ask": "Reopen it. Say what you can do.",
+      "secs": 15,
+      "model": [
+        "I've thought about it since, and I need to change my answer. Please cancel the twelve sessions. I'll keep my regular membership.",
+        "I said yes too fast yesterday. I can't take the package of twelve. I can pay for one session and see how it goes."
+      ],
+      "note": "Go back before the first session is booked. A changed answer is easiest to act on early."
+    },
+    {
+      "id": "every-07-p1",
+      "day": 7,
+      "type": "spot",
+      "ctx": "Car wash pay window",
+      "setup": "You pull up to the pay window at the car wash. The sign lists the basic wash at $12.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Just the basic wash, please."
+        },
+        {
+          "who": "Felipe",
+          "text": "Sure. With the road salt this week I've put you in the premium, it has the underbody rinse. That's $34. There's a line behind you, so go ahead and tap."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "assumed-yes",
+      "checks": [
+        "exit",
+        "speed"
+      ],
+      "tell": "You asked for the $12 wash. The $34 one was chosen for you, with a reason but without a question, and the line behind you becomes the hurry.",
+      "why": "The card reader is already out and the reason sounds sensible, so going back to what you asked for feels like making a fuss.",
+      "move": "hold",
+      "line": "I asked for the basic wash. Please ring up the $12 one."
+    },
+    {
+      "id": "every-07-s1",
+      "day": 7,
+      "type": "say",
+      "ctx": "Furniture store, financing desk",
+      "setup": "You've picked a $900 sofa and walked to the desk to pay with your own card. The clerk turns his screen toward you.",
+      "lines": [
+        {
+          "who": "Hector",
+          "text": "Before I ring this up: if you open our store card today, you get 10 percent off, which is $90. No interest for twelve months. It's a five-minute form. Want me to start it?"
+        }
+      ],
+      "ask": "Choose one move and use it: ask, or buy time.",
+      "secs": 10,
+      "model": [
+        "Tell me more about that. What's the interest rate after the twelve months?",
+        "Let me read the terms before I decide. I'll tell you in ten minutes."
+      ],
+      "note": "Either move works. If you already know you don't want a new card, a clean no is the third option."
+    },
+    {
+      "id": "every-08-p1",
+      "day": 8,
+      "type": "spot",
+      "ctx": "Airline baggage desk, 11:40 pm",
+      "setup": "Your suitcase did not come off the belt. At the airline's baggage desk you ask how to report it. Six people are in line behind you.",
+      "lines": [
+        {
+          "who": "Sara",
+          "text": "Don't worry, these almost always turn up. Someone will reach out once we know more. The paperwork would only hold up the line tonight. Go get some sleep."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "strategic-vagueness",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "\"Someone\" and \"once we know more\" give no name and no date. The paperwork she hurries you past is your only record.",
+      "why": "Kind reassurance feels like help, so you leave with no reference number and nothing to hold anyone to.",
+      "move": "check",
+      "line": "Thanks. I'd still like to file the report tonight. What's the reference number, and who do I call tomorrow?"
+    },
+    {
+      "id": "every-08-s1",
+      "day": 8,
+      "type": "say",
+      "ctx": "City permit counter",
+      "setup": "Your new residential parking permit came in the mail with two digits of your plate number swapped. Enforcement on your street starts Monday. Your number is called at the city permit counter.",
+      "lines": [
+        {
+          "who": "Dana",
+          "text": "Number forty-one? Hi. What do you need today?"
+        }
+      ],
+      "ask": "Put the ask in your first sentence.",
+      "secs": 20,
+      "model": [
+        "I'm asking for a corrected parking permit today. Two digits of my plate are swapped on this one. Can you reprint it while I wait?",
+        "I need this permit reissued before Monday. The plate number on it is wrong. Here's my registration. What else do you need from me?"
+      ],
+      "note": "Skip how the mistake happened. Ask, one reason, next step. The clerk will ask for whatever else is needed."
+    },
+    {
+      "id": "every-09-p1",
+      "day": 9,
+      "type": "spot",
+      "ctx": "Email to the parents' list",
+      "setup": "The parents' association votes on its spring fundraiser on Thursday. Last year's bake sale made $1,100. A parent you know a little emails the whole list.",
+      "lines": [
+        {
+          "who": "Ingrid",
+          "text": "I'll say it plainly: I think we should drop the bake sale and do a fun run, and I'm hoping for a yes on Thursday. The school across the river made $9,000 on theirs last year."
+        },
+        {
+          "who": "Ingrid",
+          "text": "That's the best result I found. The other two schools I called made about $3,000, and one of them lost money its first year. My notes from all three calls are attached."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "cherry-picked",
+      "why": "She leads with her best number, then gives the rest: the usual result, the one that lost money, and her notes to check.",
+      "line": "Thanks for giving us the low end too. What did the school that lost money spend it on?"
+    },
+    {
+      "id": "every-09-s1",
+      "day": 9,
+      "type": "say",
+      "ctx": "Walkthrough with your contractor",
+      "setup": "A contractor starts on your two bathrooms next Monday. You'd like the upstairs one done first. You are away for the first week of the job.",
+      "lines": [
+        {
+          "who": "Luis",
+          "text": "I was planning to start downstairs. You'd rather I did upstairs first? How come?"
+        }
+      ],
+      "ask": "One suggestion, one reason he cares about, one fact.",
+      "secs": 12,
+      "model": [
+        "I'd suggest starting upstairs, because your crew gets an empty house. I'm away June 3 to 10, so nobody needs that shower.",
+        "Start upstairs, I'd say. You can shut the water off all day without working around me. I'm gone the whole first week."
+      ],
+      "note": "\"I'd prefer it\" is your reason. An empty house is his. Lead with the one he cares about."
+    },
+    {
+      "id": "every-10-p1",
+      "day": 10,
+      "type": "spot",
+      "ctx": "Returns desk, home goods store",
+      "setup": "You are returning an unopened $89 blender with the receipt. The sign behind the desk says refunds within 30 days. You ask for the money back on your card.",
+      "lines": [
+        {
+          "who": "Elena",
+          "text": "I can do store credit right now. Card refunds get sent up for review, and I've seen that go badly for people. I wouldn't risk it over a blender, if I were you."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "vague-fear",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "tell": "\"Go badly\" is never spelled out: what happens, how often, to whom. The safe option keeps your money in the store.",
+      "why": "A risk with no details is hard to weigh, so you take the option that makes the worry stop.",
+      "move": "ask",
+      "line": "What happens in the review, and how long does it take? If it's a few days, I'd still like the refund."
+    },
+    {
+      "id": "every-10-s1",
+      "day": 10,
+      "type": "say",
+      "ctx": "Community garden, monthly meeting",
+      "setup": "July's water bill at the community garden ran $90 over June's after a hose was left on overnight twice. You want two $30 wind-up timers that shut the water off by themselves.",
+      "lines": [
+        {
+          "who": "Rosa",
+          "text": "Okay, new ideas. Keep in mind we have about $200 left until dues come in."
+        }
+      ],
+      "ask": "Name the worry first, then answer it.",
+      "push": [
+        "And who sets them? I'm not adding a job to the Saturday crew."
+      ],
+      "secs": 15,
+      "model": [
+        "The obvious worry is cost. Two hose timers are $60 total, and July's overrun alone was $90. I'd like us to buy them.",
+        "The worry with anything new is the $200 we have left. Two hose timers cost $60, and they'd have saved us $90 in July."
+      ],
+      "note": "When a second worry comes, do the same again. Say it in her words, then answer it in one sentence."
+    },
+    {
+      "id": "every-11-p1",
+      "day": 11,
+      "type": "spot",
+      "ctx": "Phone call, dentist's office",
+      "setup": "Your dentist's bill shows a $50 missed-appointment fee. You had called the day before to cancel and left a voicemail. You phone the office and ask to have the fee removed.",
+      "lines": [
+        {
+          "who": "Priya",
+          "text": "I do see a note that you called. I can't take fees off myself, though. I'd have to check with the office manager."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "absent-decider",
+      "why": "You can't tell whether \"check with the office manager\" is a real step with an answer coming, or a way to end the conversation.",
+      "innocent": "Front desk staff really can't remove fees. Priya will ask the office manager and get back to you.",
+      "other": "The office manager is a way to close the topic. Nobody asks, and the fee stays on your bill.",
+      "move": "check",
+      "line": "Thanks, I'd appreciate that. When do you expect to have an answer for me?"
+    },
+    {
+      "id": "every-11-s1",
+      "day": 11,
+      "type": "say",
+      "ctx": "Phone call with your mechanic",
+      "setup": "Your car is scheduled for a new alternator tomorrow. You have already bought the part yourself, and you want the shop to install yours. You call the mechanic.",
+      "lines": [
+        {
+          "who": "Kofi",
+          "text": "Hey. I've got your car down for eight tomorrow. What's up?"
+        }
+      ],
+      "ask": "Ask before you pitch. Then play his answer back.",
+      "push": [
+        "Mostly the warranty. If a part I didn't order fails in a month, the labor's on me and you're unhappy with my shop."
+      ],
+      "secs": 10,
+      "model": [
+        "Before I ask you for something, what's your rule on installing a part the customer brings in?",
+        "It's about tomorrow's alternator job. What would make installing a part I supply a no for you?"
+      ],
+      "note": "After he answers, play it back: \"So the worry is the labor warranty if my part fails. Is that right?\""
+    },
+    {
+      "id": "every-12-p1",
+      "day": 12,
+      "type": "spot",
+      "ctx": "Swim club committee meeting",
+      "setup": "The swim club committee meets in a room at the public pool. You are partway through explaining why the lane booking sheet should change. The chair cuts in.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "The problem with the paper sheet is that the early lanes are gone by Monday, so..."
+        },
+        {
+          "who": "Grace",
+          "text": "I have to stop you there. The building locks at nine and the attendant is at the door. Nothing gets decided tonight. You're first on next month's agenda, and please email me your notes."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "steamroll",
+      "why": "The reason is real and you can see it. Nothing is decided without you, and she gives you a set place to finish.",
+      "line": "Understood. I'll email you the notes tomorrow, and I'll take the first slot next month."
+    },
+    {
+      "id": "every-12-s1",
+      "day": 12,
+      "type": "say",
+      "ctx": "Residents' meeting, item three",
+      "setup": "The lights in your building's stairwell went out a month ago. At the residents' meeting you start to say what the electrician quoted. A neighbor cuts in.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "The electrician quoted $420 for all three stairwell lights, and I think we should..."
+        },
+        {
+          "who": "Wei",
+          "text": "We've been over the lights a hundred times. Can we get to parking? That's what people came for."
+        }
+      ],
+      "ask": "Take the floor back and finish your sentence.",
+      "secs": 12,
+      "model": [
+        "I'd like to finish that thought. The quote is $420 for all three lights, and I'm asking for a vote on it tonight.",
+        "Wei, I'm nearly done. I think we should vote on the $420 quote tonight. Then parking gets the rest of the hour."
+      ],
+      "note": "Being cut off here is about parking, not about you. Keep the same tone and finish the sentence you started."
+    },
+    {
+      "id": "every-13-p1",
+      "day": 13,
+      "type": "spot",
+      "ctx": "Private message · community garden",
+      "setup": "Last week you emailed your community garden's coordinator a suggestion: a lockable box for shared tools, with a $70 one you found. Today he messages you privately.",
+      "lines": [
+        {
+          "who": "Diego",
+          "text": "Loved the tool box idea. I'll bring it to Thursday's meeting as my proposal, since it'll carry more weight coming from the coordinator. No need to mention your email to the others."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "idea-taken",
+      "checks": [
+        "secrecy",
+        "exit"
+      ],
+      "tell": "Your idea is announced as his proposal, not asked for, and you're told to keep your own email quiet.",
+      "why": "It sounds like help getting the idea through, so going along feels reasonable. By Thursday it's his proposal.",
+      "move": "hold",
+      "line": "Glad you like it. I'd like to present it Thursday, since it's my idea, and I'm happy for the others to know that."
+    },
+    {
+      "id": "every-13-s1",
+      "day": 13,
+      "type": "say",
+      "ctx": "Food pantry, Saturday debrief",
+      "setup": "The Saturday line at the food pantry used to back up into the street. You set up numbered tickets, and Mei printed and laminated all sixty. At the debrief, the coordinator brings it up.",
+      "lines": [
+        {
+          "who": "Omar",
+          "text": "The wait was down to ten minutes today. That ticket system is working. Wes, nice job getting it going."
+        },
+        {
+          "who": "Wes",
+          "text": "Oh, thanks. It was a group effort, really."
+        }
+      ],
+      "ask": "State your part plainly. Credit Mei by name. No accusation.",
+      "secs": 12,
+      "model": [
+        "Glad it's working. I set up the ticket system, and Mei printed and laminated every one. I'd like to keep running it.",
+        "Good to hear. The numbered tickets were my idea, and Mei made all sixty of them. I'm happy to run it again next Saturday."
+      ],
+      "note": "You don't need to correct Wes. Say what you did and what Mei did, and leave it there."
+    },
+    {
+      "id": "every-15-p1",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Text message · Tuesday 9:12 am",
+      "setup": "You ordered a phone case last week, and it has not arrived yet. A text comes in from a number you don't know.",
+      "lines": [
+        {
+          "who": "Text message",
+          "text": "Parcel notice: your package is being held at our depot. A redelivery fee of $1.99 is unpaid. Pay within 12 hours using the link below, or it goes back to the sender."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "impersonation",
+      "checks": [
+        "speed",
+        "fog"
+      ],
+      "tell": "A fee nobody mentioned before, a 12-hour clock, and its own link as the only way to fix it. No tracking number, no sender.",
+      "why": "The amount is small on purpose. The page behind the link asks for your card, and the clock keeps you from checking first.",
+      "move": "leave",
+      "line": "I won't tap that. I'll look up my order in the store's own app."
+    },
+    {
+      "id": "every-15-p2",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Email · Monday morning",
+      "setup": "You filed your state tax return three weeks ago and are expecting a refund. An email arrives with the state tax office's name and seal.",
+      "lines": [
+        {
+          "who": "Email",
+          "text": "A new notice about your return has been posted to your online tax account. For your privacy, this email contains no details. Please sign in to view it using the button below."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "impersonation",
+      "why": "Tax offices do send emails like this, and so do people copying them. The words would be the same either way.",
+      "innocent": "Your return was processed, and a real notice is waiting in your account.",
+      "other": "The button opens a copy of the sign-in page that collects your password.",
+      "move": "check",
+      "line": "I'll skip the button, sign in the way I always do, and see if a notice is there."
+    },
+    {
+      "id": "every-15-s1",
+      "day": 15,
+      "type": "say",
+      "ctx": "Phone call · Saturday morning",
+      "setup": "Your home internet has been slow all week. Your phone rings, and the caller says he is with your internet provider's technical team.",
+      "lines": [
+        {
+          "who": "Caller",
+          "text": "We're seeing errors coming from your router. I can fix it right now. I need you at your computer so I can walk you through installing our support tool."
+        }
+      ],
+      "ask": "Ask one question, and say what you'll check.",
+      "secs": 12,
+      "model": [
+        "Can I reach your team through the number on my bill? I'll hang up and call that now.",
+        "Do you have a ticket number I can quote? I'll call the support line on my bill and take it from there."
+      ],
+      "note": "A real technician loses nothing if you call back on the number on your bill. That's the whole test."
+    },
+    {
+      "id": "every-16-p1",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Ticket checkout page",
+      "setup": "You have picked two seats for a concert in March, at $62 each. The payment page opens with a timer at the top.",
+      "lines": [
+        {
+          "who": "Checkout page",
+          "text": "We're holding seats 14 and 15 in row F for you. Time left: 8:00. Others are waiting, so we can't hold them longer. At zero, the seats go back on sale at the same price, and you can search again."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-deadline",
+      "why": "The clock has a reason, and it says what happens at zero. The seats are released at the same price, and you can start over.",
+      "line": "Fair enough. I'll pay now, or let them go and search again later."
+    },
+    {
+      "id": "every-16-p2",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Pop-up on a booking site",
+      "setup": "You are comparing three hotels for a weekend in May. You open the page for the second one, a room at $189 a night.",
+      "lines": [
+        {
+          "who": "Pop-up",
+          "text": "Only 1 room left at this price! 14 people are looking at this hotel right now. Your price is held for 09:58."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "fake-scarcity",
+      "checks": [
+        "speed",
+        "fog"
+      ],
+      "tell": "A room count and a viewer count you can't check, plus a timer with no word on what happens at zero.",
+      "why": "Scarce things look more valuable, so a shortage makes comparing the other two hotels feel like a risk.",
+      "move": "check",
+      "line": "I'll finish comparing and look again tonight. If it's gone, I'll book one of the others."
+    },
+    {
+      "id": "every-16-s1",
+      "day": 16,
+      "type": "say",
+      "ctx": "Phone call to cancel a subscription",
+      "setup": "You pay $28 a month for a newspaper's digital edition and read it about once a week. Canceling has to be done by phone, so you call.",
+      "lines": [
+        {
+          "who": "Marcus",
+          "text": "Before I process that, I can drop you to $14 a month for a full year. It's a one-time offer, though. I can only apply it while you're on the line with me today."
+        }
+      ],
+      "ask": "Ask what's driving the cutoff. Say what you'll do if it can't wait.",
+      "push": [
+        "That's how the system works. The offer only comes up during a cancellation call."
+      ],
+      "secs": 12,
+      "model": [
+        "What's driving the cutoff at the end of this call? If it can't wait until tomorrow, I'll pass and cancel today.",
+        "Why does it end when we hang up? I'd want a day to think. If that's not possible, please go ahead and cancel."
+      ],
+      "note": "After his answer you don't need a new argument. \"Then I'll pass. Please cancel it today.\""
+    },
+    {
+      "id": "every-17-p1",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Dealership finance office",
+      "setup": "On the lot you shook hands on $21,400 out the door for a used sedan. Three hours later, the contract in front of you reads $22,595.",
+      "lines": [
+        {
+          "who": "Paula",
+          "text": "That's the paint and fabric protection, $1,195. It's already been applied, so it has to stay on the paperwork. You've been so patient all afternoon. Let's get you signed and on the road."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "low-ball",
+      "checks": [
+        "fog",
+        "debt"
+      ],
+      "tell": "The price grew after you agreed, the extra is presented as fixed, and your afternoon is the reason offered for signing.",
+      "why": "After a yes on the lot and three hours in a chair, paying more can feel easier than starting over.",
+      "move": "pause",
+      "line": "We agreed on $21,400 out the door. This is a different deal. I'll think it over and call you tomorrow."
+    },
+    {
+      "id": "every-17-p2",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Phone call from a dealership",
+      "setup": "Yesterday you put a $500 deposit on a used pickup after a salesman quoted you $18,900 by phone. You plan to sign on Saturday. He calls you back.",
+      "lines": [
+        {
+          "who": "Jorge",
+          "text": "I got it wrong yesterday. $18,900 is the base model. The one you drove is $20,150. I also can't say what your trade-in is worth until our shop sees it. If this changes things, your deposit goes back today."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "low-ball",
+      "why": "He names the change and his own mistake before you sign, says what he doesn't know yet, and offers your deposit back.",
+      "line": "Thanks for telling me before Saturday. At $20,150 I need to look at it again. I'll call you tomorrow."
+    },
+    {
+      "id": "every-17-s1",
+      "day": 17,
+      "type": "say",
+      "ctx": "Resort preview, hotel ballroom",
+      "setup": "You signed up for a 90-minute vacation club preview in exchange for a $75 dining card. The 90 minutes ended ten minutes ago, and you ask the host for the card.",
+      "lines": [
+        {
+          "who": "Clara",
+          "text": "Of course! The cards are handed out after your one-on-one with a membership advisor. It's about 45 minutes. You've already given us your whole evening, so it would be a shame to leave without it."
+        }
+      ],
+      "ask": "Name what changed. Then give a clear answer.",
+      "secs": 12,
+      "model": [
+        "The deal was 90 minutes for the card, and that's done. Another 45 is a different deal, and I'm not staying for it.",
+        "I agreed to 90 minutes, and I've done them. The one-on-one is a new ask, and my answer is no. Is the card available now?"
+      ],
+      "note": "The evening is spent either way. The only question is whether 45 more minutes are worth $75 to you."
+    },
+    {
+      "id": "every-18-p1",
+      "day": 18,
+      "type": "spot",
+      "ctx": "App screen, first launch",
+      "setup": "You download a sleep sounds app that the app store listed as free. After two setup questions, this screen appears.",
+      "lines": [
+        {
+          "who": "App screen",
+          "text": "Choose a plan to continue. Yearly: 7 days free, then $59.99. Monthly: $9.99, billed today. Tap a plan to start listening."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "false-choice",
+      "checks": [
+        "exit",
+        "fog"
+      ],
+      "tell": "The only ways forward are two paid plans. Using the free app you downloaded, or leaving, isn't on the screen.",
+      "why": "Comparing the two prices feels like deciding, so the real decision, paying or not, gets skipped.",
+      "move": "leave",
+      "line": "Neither. I'll close this and see whether the free version still opens."
+    },
+    {
+      "id": "every-18-p2",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Insurance renewal call",
+      "setup": "Your car insurance renews next month at $1,240 a year, with a $500 deductible. The car is financed. You call your agent to ask about raising the deductible to $1,000 to bring the price down.",
+      "lines": [
+        {
+          "who": "Imani",
+          "text": "I can't take it to $1,000. Lenders don't allow a deductible that high on a financed car. So the renewal stays at $1,240."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "borrowed-authority",
+      "why": "Some lenders do cap deductibles. You can't tell from her words whether yours does, or where that rule is written.",
+      "innocent": "Your loan agreement really does set a $500 cap, and she knows it from other customers with the same lender.",
+      "other": "The lender's rules are a guess or a quick way to close the question, and nothing in your loan stops the change.",
+      "move": "check",
+      "line": "Good to know. Which part of my loan agreement says that? I'll read it and call you back."
+    },
+    {
+      "id": "every-18-s1",
+      "day": 18,
+      "type": "say",
+      "ctx": "Doorstep, early evening",
+      "setup": "It is 6:40 pm. A man in a supplier's jacket is on your doorstep with a tablet. He says he is signing up households for a different electricity company.",
+      "lines": [
+        {
+          "who": "Ben",
+          "text": "Nearly your whole street has switched to us this month, and they're saving about $340 a year. It's a 24-month plan. If you grab a recent bill, I can sign you up in five minutes."
+        }
+      ],
+      "ask": "Ask for the source of one claim. One question, then wait.",
+      "secs": 10,
+      "model": [
+        "I'll check that against my own bill later. How was the $340 worked out?",
+        "That's a lot of houses. Where could I see the rate they're paying, in writing?"
+      ],
+      "note": "Ask it the way you'd ask for directions. If the answer is a price sheet he can leave with you, that's a good sign."
+    },
+    {
+      "id": "every-19-p1",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Email from a parcel company",
+      "setup": "A parcel worth $85 was marked delivered on Monday, and you never got it. You live in a building with twelve units. You complained through the carrier's website, and a reply arrives.",
+      "lines": [
+        {
+          "who": "Ravi",
+          "text": "That's on us. The driver should have gotten a signature, and I've opened a claim for you. One thing made it harder: the label had no unit number. What's yours, so the next delivery doesn't go the same way?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "blame-shift",
+      "why": "He owns the carrier's part first and acts on it. His point about the label is linked, and it serves your parcel.",
+      "line": "It's unit 7. Thanks for opening the claim. When will I hear back about it?"
+    },
+    {
+      "id": "every-19-p2",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Call to an appliance repair firm",
+      "setup": "Last Tuesday you paid $180 to have your washing machine's drain pump replaced. Six days later it stops draining again, with the same error code. You call the firm.",
+      "lines": [
+        {
+          "who": "Tom",
+          "text": "These pumps go when people overload the drum, so I'd look at how you're using it. And my technician said you were pretty short with him last week. We've been more than fair with you."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "blame-shift",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "tell": "You asked about a repair that failed in six days. You got two complaints about you, no sign that anyone has looked at the machine, and nothing about fixing it.",
+      "why": "The overload point could even be true, which is why it works. You start defending yourself, and the repair drops out of the call.",
+      "move": "hold",
+      "line": "We can talk about loads next. The same fault is back after six days. When can someone look at it?"
+    },
+    {
+      "id": "every-19-s1",
+      "day": 19,
+      "type": "say",
+      "ctx": "Marketplace chat with a seller",
+      "setup": "You paid $260 for a used laptop from a seller on a marketplace app. It arrived today with a cracked hinge that the photos did not show. You sent pictures and asked for a refund.",
+      "lines": [
+        {
+          "who": "Jo",
+          "text": "I've sold forty of these and never had one complaint. It was fine when I packed it. Now I'm being accused of cheating someone? You're the one trying to get a free laptop here."
+        }
+      ],
+      "ask": "Don't defend yourself. Name one fact, and come back to the refund.",
+      "push": [
+        "I'm not paying for something you probably did yourself."
+      ],
+      "secs": 12,
+      "model": [
+        "I hear that this is frustrating. The hinge was cracked when I opened the box, and I'd like the $260 back.",
+        "We can talk about that next. First, the hinge. It arrived cracked, and the photos are in this chat. Will you refund it?"
+      ],
+      "note": "Jo may well have packed it whole. You don't have to settle that. If it's still no, use the app's dispute process."
+    },
+    {
+      "id": "every-20-p1",
+      "day": 20,
+      "type": "spot",
+      "ctx": "Text from a close friend",
+      "setup": "Renee, a friend of ten years, asked you to watch her dog over the long weekend. You told her you can't, because you'll be out of town. She texts back.",
+      "lines": [
+        {
+          "who": "Renee",
+          "text": "Okay. I'll cancel the cabin, I guess. It's only the first weekend off I've had since March. Don't worry about me. I always end up sorting these things out on my own."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "guilt-trip",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "She makes your no the cause of a canceled trip, and \"always\" turns one no into a record. She doesn't look for another sitter.",
+      "why": "Guilt is uncomfortable, and giving in ends it fast. Your reason for saying no hasn't changed.",
+      "move": "hold",
+      "line": "I know you need that weekend. I still can't do it. Want help finding a sitter tonight?"
+    },
+    {
+      "id": "every-20-s1",
+      "day": 20,
+      "type": "say",
+      "ctx": "Shared kitchen · evening",
+      "setup": "You and Mina have shared a house for six years. Last week her friend Ruby stayed four nights. You found out on Tuesday, when you came home and met Ruby on the couch.",
+      "lines": [
+        {
+          "who": "Mina",
+          "text": "Ruby says thanks for having her. Were you okay with her staying?"
+        }
+      ],
+      "ask": "Say what happened, how you felt and what you'd like. Then ask for her side.",
+      "secs": 15,
+      "model": [
+        "When I came home Tuesday to a guest, I felt caught off guard. I'd like a heads-up before overnight guests. How did you see it?",
+        "I learned about Ruby's stay when I walked in, and it stung. Next time, could you tell me beforehand? How was it from your side?"
+      ],
+      "note": "\"You never think of me\" is about her character. \"I found out at the door\" is about Tuesday. Stay with Tuesday."
+    },
+    {
+      "id": "every-21-p1",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Text message · 7:48 pm",
+      "setup": "You are cooking dinner when a text arrives. It says it is from your bank. You have not used your card today.",
+      "lines": [
+        {
+          "who": "Text message",
+          "text": "Fraud alert: we declined a $289.40 charge at an online electronics store. Your card is on hold. We will never ask for your PIN or a code. To review it, call the number on the back of your card."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "impersonation",
+      "why": "It asks for nothing and has nothing to tap. Following it takes you to the number on your own card.",
+      "line": "I'll call the number on my card after dinner and go through it with them."
+    },
+    {
+      "id": "every-21-p2",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Direct message, hobby forum",
+      "setup": "You post in an online forum about home coffee roasting. A member you have chatted with twice about beans sends you a direct message.",
+      "lines": [
+        {
+          "who": "Nia",
+          "text": "You've been so kind to me on here, so I wanted to pass this on. I put $500 into a trading group last month, and it's at $2,100 now. I can get you a spot."
+        },
+        {
+          "who": "Nia",
+          "text": "One tip. If your bank asks, say the transfer is for a friend. They block these out of habit, and it only slows things down."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "secrecy-demand",
+      "checks": [
+        "secrecy",
+        "fog"
+      ],
+      "tell": "You are told what to say to your bank so it won't look closely. The gain is big and fast, with no detail.",
+      "why": "Your bank is the one party placed to spot a bad transfer. The friendly tip removes that second opinion.",
+      "move": "leave",
+      "line": "Thanks for thinking of me. I don't move money without telling my bank what it's for, so I'll pass."
+    },
+    {
+      "id": "every-21-s1",
+      "day": 21,
+      "type": "say",
+      "ctx": "Marketplace chat with a buyer",
+      "setup": "You listed your old road bike for $240, pickup only. A buyer agreed to the price this morning and now sends a new message.",
+      "lines": [
+        {
+          "who": "Owen",
+          "text": "I'm stuck at work, so my brother will pick it up tonight. I'll send the $240 by bank transfer now. It can take a day or two to show on your side, but I'll send you a screenshot."
+        }
+      ],
+      "ask": "Give the innocent reading a chance, and still protect your answer.",
+      "secs": 12,
+      "model": [
+        "That can work. Could your brother bring cash tonight? If not, I'll hold the bike for you until the transfer shows.",
+        "No problem. Is there a way to pay that shows up right away? Otherwise he can pick it up once it's in my account."
+      ],
+      "note": "He may be exactly who he says. A screenshot isn't money, though. The bike leaves when the payment has landed."
+    },
+    {
+      "id": "every-22-p1",
+      "day": 22,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft note to a neighbor",
+      "setup": "Your upstairs neighbor runs on a treadmill most weeknights around 10:30. It sits over your bedroom, and you get up at 5:30. You've written a note to leave at the door.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Hi, it's your downstairs neighbor in 2A. The treadmill after 10 comes straight through my bedroom ceiling, and I'm up at 5:30. Could you finish by 10 on weeknights? If that doesn't work for you, tell me what would."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "guilt-trip",
+      "why": "It says what happens, once, without blame. It asks for one specific thing, and the last sentence invites a different answer.",
+      "line": "Could you finish on the treadmill by 10 on weeknights? It comes through my bedroom ceiling. If that doesn't work, tell me what would."
+    },
+    {
+      "id": "every-22-s1",
+      "day": 22,
+      "type": "say",
+      "ctx": "Stairwell · landlord's visit",
+      "setup": "You've rented your apartment for two years. You'd like to paint one bedroom wall green, and you've put off asking since spring. Your landlord is in the building, testing smoke alarms.",
+      "lines": [
+        {
+          "who": "Victor",
+          "text": "Alarms are all good. Anything else while I'm here?"
+        }
+      ],
+      "ask": "Ask in one sentence. Make a no easy.",
+      "secs": 10,
+      "model": [
+        "Yes, one thing. Would you be open to me painting one bedroom wall green, and painting it back when I leave? It's fine if not.",
+        "Could I paint one wall in the bedroom green, and return it to white when I move out? No problem if you'd rather I didn't."
+      ],
+      "note": "Stop after \"It's fine if not.\" If you keep explaining, the ask starts to sound like an apology."
+    },
+    {
+      "id": "every-23-p1",
+      "day": 23,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft message to an old friend",
+      "setup": "You have started selling a meal-kit subscription and earn a commission on each sign-up. You want an old friend to join. You are not doing any research. You plan to make your pitch once she is on the phone.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Hi Tess. I'm doing some research on how people plan weeknight dinners. Could I have 15 minutes this week to ask about your last few? No worries if you're busy."
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "true",
+        "open"
+      ],
+      "tell": "There is no research. The call is a pitch, and the message hides that because she might say no if she knew.",
+      "why": "She'll see what the call is for within two minutes. You might get one sale, and your next message goes unanswered.",
+      "line": "I've started selling a meal-kit subscription. Could I tell you about it for ten minutes? A no is completely fine."
+    },
+    {
+      "id": "every-23-s1",
+      "day": 23,
+      "type": "say",
+      "ctx": "Apartment viewing",
+      "setup": "You're viewing an apartment and deciding whether to apply. The leasing agent has stepped out to take a call. The current tenant, who moves out next month, is packing boxes.",
+      "lines": [
+        {
+          "who": "Maya",
+          "text": "Ask me anything you like. I've lived here three years."
+        }
+      ],
+      "ask": "Ask about one real time in the past. Don't ask what she thinks of the place.",
+      "push": [
+        "The heat went out in January. It took nine days to fix, and I called four times."
+      ],
+      "secs": 10,
+      "model": [
+        "Thanks. Tell me about the last time something broke here. What happened?",
+        "That helps. When did you last need a repair, and how did it go after you reported it?"
+      ],
+      "note": "Follow her detail: \"What happened between the first call and the fourth?\" It tells you more than \"Is the landlord good?\""
+    },
+    {
+      "id": "every-24-p1",
+      "day": 24,
+      "type": "spot",
+      "ctx": "Plumber's visit · your basement",
+      "setup": "Your water heater is leaking. A neighbor told you she paid about $1,500 for a new one two years ago. A plumber has looked at yours and gives you her price.",
+      "lines": [
+        {
+          "who": "Carmen",
+          "text": "It's $2,400, and I don't come down on that. The tank is $1,100, the permit $150, a new gas shutoff $250, and a day's labor for two of us is $900."
+        },
+        {
+          "who": "Carmen",
+          "text": "The quote's good for 30 days, no obligation. Get a second one if you want. It's the same price next week as it is today."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "extreme-anchor",
+      "why": "The number is firm, but each part is named and you can check it. You get 30 days and an invitation to compare.",
+      "line": "Thanks for breaking it down. I'll get one more quote and call you by Friday."
+    },
+    {
+      "id": "every-24-s1",
+      "day": 24,
+      "type": "say",
+      "ctx": "Seller's driveway · Saturday",
+      "setup": "You're looking at a ten-year-old hatchback listed at $7,400. Before you came, you found three like it nearby, listed from $6,200 to $6,500, and set your limit at $6,600.",
+      "lines": [
+        {
+          "who": "Gary",
+          "text": "It's $7,400. I've had a lot of calls on it, so I'm not in a rush."
+        }
+      ],
+      "ask": "Say your number, one reason, then stop.",
+      "push": [
+        "I can't do that. I've put $7,000 into this car."
+      ],
+      "secs": 10,
+      "model": [
+        "We're a long way apart. I'm at $6,300, because three like it are listed nearby from $6,200 to $6,500.",
+        "Thanks for showing it to me. My number is $6,300. That's where three similar ones nearby are listed."
+      ],
+      "note": "After the push, say the same number once. What he paid is his reason, not yours. Silence after a number is fine."
+    },
+    {
+      "id": "every-25-p1",
+      "day": 25,
+      "type": "spot",
+      "ctx": "Your doorway · marketplace sale",
+      "setup": "You listed a dining table on a local marketplace, table only. You and the buyer agreed on $220 by message. He arrives with a van, looks it over and takes out the cash.",
+      "lines": [
+        {
+          "who": "Darnell",
+          "text": "Looks great. Here's the $220. You'll throw in the two chairs, right? They go with it anyway. And it's only ten minutes to my place if you could help me carry it up."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "nibble",
+      "checks": [
+        "exit",
+        "fog"
+      ],
+      "tell": "The chairs and the carrying come up after the price is settled, and \"right?\" stands where an offer to pay would be.",
+      "why": "Next to a finished deal each extra looks small, so refusing feels petty. Together they change the deal.",
+      "move": "trade",
+      "line": "The $220 is for the table. If you add $60, then I'll include both chairs. I can help you load it here."
+    },
+    {
+      "id": "every-25-s1",
+      "day": 25,
+      "type": "say",
+      "ctx": "Call from the moving company",
+      "setup": "You booked movers for Saturday the 30th at $1,400 and paid a deposit. You could move on Thursday, but you'd have to take a day off work. The dispatcher calls.",
+      "lines": [
+        {
+          "who": "Andre",
+          "text": "We're overbooked on the 30th. Any chance you could move Thursday the 28th? It would really help us out."
+        }
+      ],
+      "ask": "Trade instead of giving. Use \"If you..., then I...\"",
+      "push": [
+        "I can't touch the price. That's set by the office."
+      ],
+      "secs": 12,
+      "model": [
+        "Glad to look at Thursday. If you take $150 off, then I can move on the 28th.",
+        "Thursday could work. If you include the wardrobe boxes at no charge, then I'll switch to the 28th."
+      ],
+      "note": "If the price is fixed, trade another term, or keep your date: \"If nothing can move, then I'll stay with Saturday.\""
+    },
+    {
+      "id": "every-26-p1",
+      "day": 26,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft message to residents' board",
+      "setup": "Two of the three dryers in your building have been out for three weeks. Seven households signed your note. A $480 repair quote is good until the 30th. The board meets on the 12th.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I'm asking the board to approve the dryer repair. Two of three dryers have been out for three weeks. Seven households signed the attached note. The $480 quote is good until the 30th. Could you vote on the 12th?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-consensus",
+      "why": "The crowd is seven signed names, and the date is the quote's real end. Both can be checked. The board can still vote no.",
+      "line": "I'm asking the board to approve the dryer repair. Two of three have been out for three weeks. Could you vote on the 12th?"
+    },
+    {
+      "id": "every-26-s1",
+      "day": 26,
+      "type": "say",
+      "ctx": "Over the back fence",
+      "setup": "The fence between your yard and Irene's leans. A panel fell in last month's storm and her dog got out. You have an $1,800 quote to replace it and want to split the cost.",
+      "lines": [
+        {
+          "who": "Irene",
+          "text": "Hi there. You said you wanted to talk about the fence?"
+        }
+      ],
+      "ask": "Point first. Use a contrast, a list of three or a short story. End with a clear ask.",
+      "secs": 45,
+      "model": [
+        "I'd like us to replace the fence together and split the cost. Right now it leans, and last month a panel came down and your dog got out. A new one would stand straight and keep him in. I have a quote for $1,800, so $900 each, and I'd handle the scheduling. Would you be willing to split it, and could you let me know by the 30th?",
+        "I'm asking if you'd split a new fence with me. Three reasons. It leans. A panel fell last month and your dog got out. And I'd set it all up, so it costs you no time. The quote is $1,800, so $900 each. If that's too much right now, tell me what would work. Can you give me an answer by the 30th?"
+      ],
+      "note": "Say the first sentence the way you wrote it. The story about the dog is there to support the ask, not replace it."
+    },
+    {
+      "id": "every-27-p1",
+      "day": 27,
+      "type": "spot",
+      "ctx": "Call to your phone provider",
+      "setup": "Your phone plan costs $65 a month, and the contract ends this month. You call to ask for a lower price before you renew.",
+      "lines": [
+        {
+          "who": "Darius",
+          "text": "You've been with us six years, and we value that. Renew for 24 months at $65, and down the line I'm sure there'll be loyalty credits for you. If the contract lapses, I can't promise you this price."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "strategic-vagueness",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "tell": "The 24 months and the $65 are exact. The credits have no amount, no date and no owner, and waiting is made to sound risky.",
+      "why": "What you give is written down and what you get is a hope. It's easy to sign on the strength of \"I'm sure.\"",
+      "move": "check",
+      "line": "Thanks. What amount, starting which month, and who approves it? I'd need that in the renewal before I sign."
+    },
+    {
+      "id": "every-27-s1",
+      "day": 27,
+      "type": "say",
+      "ctx": "Call about your lease renewal",
+      "setup": "Your lease ends in six weeks. The renewal raises the rent by $90 a month. The bedroom window hasn't closed fully since November, and you reported it twice. You call the leasing agent.",
+      "lines": [
+        {
+          "who": "Greta",
+          "text": "Go ahead and sign the renewal, and we'll take a look at the window after that. I'm sure we can sort something out."
+        }
+      ],
+      "ask": "Ask for a date, who decides and a next step. Don't settle for \"after that.\"",
+      "push": [
+        "I can't promise a date. Repairs go through the owner."
+      ],
+      "secs": 45,
+      "model": [
+        "I'd like to renew, and I'd like the window settled first. It hasn't closed fully since November, and I've reported it twice. Three questions: what date will it be fixed, who approves the repair, and can that date go in the renewal? If you send me the date in writing by Friday, I'll sign that day.",
+        "I want to stay, so let's make \"after that\" specific. Who decides on the window repair, and what date can they commit to? I'd like that date written into the renewal. Could you check with them and call me back by Thursday? I'll hold the paperwork until then."
+      ],
+      "note": "After the push: \"Who at the owner's office approves repairs, and when will you ask them?\" A name and a date beat \"I'm sure.\""
+    }
+  ]
+}

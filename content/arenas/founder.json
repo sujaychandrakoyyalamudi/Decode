@@ -1,0 +1,2204 @@
+{
+  "id": "founder",
+  "name": "Founder & Business",
+  "items": [
+    {
+      "id": "founder-02-s1",
+      "day": 2,
+      "type": "say",
+      "ctx": "At her studio, wrapping up",
+      "setup": "You build websites for local businesses in the evenings. A yoga studio owner has just described what she wants: a new site, class booking and online payments.",
+      "lines": [
+        {
+          "who": "Rosa",
+          "text": "So what would all of that cost? Give me a number now and I'll run it by my partner tonight."
+        }
+      ],
+      "ask": "Buy time. Tell her when she'll have your number.",
+      "push": [
+        "Ballpark is fine. I won't hold you to it."
+      ],
+      "secs": 10,
+      "model": [
+        "I'll price it properly and send you a number by noon tomorrow.",
+        "I don't quote on the spot. You'll have a written price by ten on Thursday."
+      ],
+      "note": "A ballpark said aloud tends to stick. A number in writing tomorrow is one you worked out."
+    },
+    {
+      "id": "founder-02-r1",
+      "day": 2,
+      "type": "reply",
+      "ctx": "Phone call · Wednesday 10:40 am",
+      "setup": "You rent out tents, tables and chairs for events. You already have a graduation party booked for Saturday. A regular corporate customer calls.",
+      "lines": [
+        {
+          "who": "Marcus",
+          "text": "Can you set up for 120 people this Saturday? My boss wants a yes before noon so we can stop calling around."
+        }
+      ],
+      "options": [
+        {
+          "text": "Let me check my trucks and crew for Saturday. I'll call you back by 11:30 with a yes or a no.",
+          "tag": "Buys time",
+          "why": "It names a time inside his deadline and promises a real answer."
+        },
+        {
+          "text": "Yes, absolutely, we can do that! I'll work out the details on my end.",
+          "tag": "Gives in",
+          "why": "A yes before checking the schedule is how double bookings happen."
+        },
+        {
+          "text": "Oh, sorry, Saturday's tricky, there's a graduation party, and I'm short a driver, sorry. Can I maybe let you know later?",
+          "tag": "Apologizes",
+          "why": "Two sorrys and no time. He still has to keep calling around."
+        }
+      ],
+      "best": 0,
+      "principle": "A pause line with a time fits inside a real deadline: he gets his answer, and you get to check first."
+    },
+    {
+      "id": "founder-02-p1",
+      "day": 2,
+      "type": "spot",
+      "ctx": "Craft fair, packing up",
+      "setup": "You sell handmade mugs. It is 6 pm at the end of a two-day craft fair, and you are boxing up your table. A boutique owner who bought two mugs earlier comes back.",
+      "lines": [
+        {
+          "who": "Nia",
+          "text": "Before you go, one thing. I'll take forty mugs on consignment, fifty-fifty, delivered Monday. My ride is waiting, so can I get a quick yes? We're good, right?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "ambush-ask",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "A forty-mug deal arrives as you pack up, with a ride waiting and the yes filled in for you.",
+      "why": "Surprise, tiredness and someone waiting make checking the terms feel like holding her up.",
+      "move": "pause",
+      "line": "I'm interested, and I don't decide on the spot. I'll look at the numbers and call you by ten tomorrow."
+    },
+    {
+      "id": "founder-03-s1",
+      "day": 3,
+      "type": "say",
+      "ctx": "Hardware store counter",
+      "setup": "You make wooden cutting boards and want a hardware store to carry them. You have just shown the owner three samples.",
+      "lines": [
+        {
+          "who": "Tom",
+          "text": "They're nice boards. The last maker I carried dropped off a dozen, sold out in a week, and then I couldn't reach him for two months."
+        },
+        {
+          "who": "You",
+          "text": "Mine are maple, finished with food-safe oil."
+        },
+        {
+          "who": "Tom",
+          "text": "Sure. So what happens when I sell out on a Saturday?"
+        }
+      ],
+      "ask": "Say in one sentence what Tom is trying to get done. Then ask him one real question.",
+      "secs": 15,
+      "model": [
+        "He wants a shelf that stays stocked. Tom, how fast would you need more boards after you sell out?",
+        "He's trying to avoid another supplier he can't reach. Tom, what would you need from me to feel sure about restocks?"
+      ],
+      "note": "He told you his worry in his first sentence. The oil finish answered a question he didn't ask."
+    },
+    {
+      "id": "founder-03-r1",
+      "day": 3,
+      "type": "reply",
+      "ctx": "First call with a parent",
+      "setup": "You tutor middle school math on weekday evenings. A parent found your flyer at the library and calls.",
+      "lines": [
+        {
+          "who": "Aisha",
+          "text": "We've tried two tutors already. My son does fine for ten minutes, and then he just shuts down."
+        }
+      ],
+      "options": [
+        {
+          "text": "I'm different from most tutors. I use games and short breaks, and kids really enjoy my sessions.",
+          "tag": "Pitches too soon",
+          "why": "It answers a question she hasn't asked and skips what she just told you."
+        },
+        {
+          "text": "Sorry, I can't promise I'd do any better than they did. But I'd really try if you gave me a chance.",
+          "tag": "Apologizes",
+          "why": "Your attention has moved to how you come across, away from her son."
+        },
+        {
+          "text": "That sounds frustrating for both of you. What's usually happening right before he shuts down?",
+          "tag": "Asks first",
+          "why": "One real question about her son. Her answer tells you what to try."
+        }
+      ],
+      "best": 2,
+      "principle": "When someone describes a problem, a question about it does more than a description of yourself."
+    },
+    {
+      "id": "founder-03-p1",
+      "day": 3,
+      "type": "spot",
+      "ctx": "Text from a friend",
+      "setup": "You bake cookies to order on weekends, alongside your job. Two orders a weekend is your limit, and the 14th is full. A friend whose baby shower you supplied texts you.",
+      "lines": [
+        {
+          "who": "Grace",
+          "text": "Your lemon cookies were the first thing gone at the shower! Could I order four dozen for my mom's 70th on the 14th, at your regular price? If you're booked, no pressure at all."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "flattery-ask",
+      "why": "The praise is specific, the ask has a date and a price, and she says a no is fine.",
+      "line": "Thank you! I'm at my limit for the 14th, so I can't take it. I'd love to do the next one."
+    },
+    {
+      "id": "founder-04-s1",
+      "day": 4,
+      "type": "say",
+      "ctx": "Neighbor's barbecue",
+      "setup": "You manage social media for three local gyms. You have decided to stop giving free advice sessions. An acquaintance who is opening a smoothie bar finds you by the grill.",
+      "lines": [
+        {
+          "who": "Ben",
+          "text": "Hey, could I buy you a coffee next week and pick your brain about getting the word out for my opening? An hour, tops."
+        }
+      ],
+      "ask": "Say no in one sentence. A true reason or none.",
+      "secs": 10,
+      "model": [
+        "Thanks for asking, but I don't do free advice sessions anymore.",
+        "That doesn't work for me, because I keep marketing advice for paying clients now."
+      ],
+      "note": "If you want the work, add a second sentence after the no: \"My one-hour session is $150 if that's useful.\""
+    },
+    {
+      "id": "founder-04-r1",
+      "day": 4,
+      "type": "reply",
+      "ctx": "Chat with a sales rep",
+      "setup": "You run a small online shop for knitting kits. You use the free plan of an email tool, and it does what you need. Their rep opens a chat.",
+      "lines": [
+        {
+          "who": "Tyler",
+          "text": "I see you've been on the free plan for a year. Can I grab 30 minutes Thursday to walk you through Pro? It costs nothing to look."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thursday I'm traveling, and next week is packed too. Maybe try me again next month?",
+          "tag": "Invents an excuse",
+          "why": "The excuse isn't true, and it books the same conversation for next month."
+        },
+        {
+          "text": "Thanks, but no, the free plan covers what I need right now.",
+          "tag": "Clear and calm",
+          "why": "One sentence, one true reason, and nothing left open."
+        },
+        {
+          "text": "Thanks. Maybe. Send me some info and I'll see how things look in a few weeks.",
+          "tag": "Vague",
+          "why": "A maybe isn't an answer. The question stays open."
+        }
+      ],
+      "best": 1,
+      "principle": "A true no in one sentence closes the question, and an invented excuse only moves it to another day."
+    },
+    {
+      "id": "founder-04-p1",
+      "day": 4,
+      "type": "spot",
+      "ctx": "Group chat, shared booth",
+      "setup": "You and four other makers are splitting a booth at a holiday market. Nobody has taken the booth schedule, the vendor badges or the shipping of the displays yet.",
+      "lines": [
+        {
+          "who": "Diego",
+          "text": "You're by far the most organized of us. You should take the schedule, the badges and the shipping. The rest of us would only mess it up."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "praise-and-dump",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "The compliment is the only reason given, and all three chores come attached to it. \"The rest of us would only mess it up\" rules out anyone else.",
+      "why": "Turning down the work can feel like turning down the praise.",
+      "move": "trade",
+      "line": "Thanks. I'll take the schedule. Who's taking badges, and who's taking shipping?"
+    },
+    {
+      "id": "founder-05-s1",
+      "day": 5,
+      "type": "say",
+      "ctx": "Phone call at the shop",
+      "setup": "You own a small plant shop. You have decided print ads are not where your customers come from. A rep for a coupon mailer calls for the third time this month.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Thanks, but the mailer is a no for us this year."
+        },
+        {
+          "who": "Hector",
+          "text": "I hear that a lot, and then people see the results. What if I took the $600 package down to $450?"
+        }
+      ],
+      "ask": "Hold your answer. Same words, no new reasons.",
+      "push": [
+        "The spring issue closes Friday. You'd really skip your busiest season?",
+        "Let me pencil you in. You can cancel later if you change your mind."
+      ],
+      "secs": 10,
+      "model": [
+        "I hear you, and it's still no for this year.",
+        "I understand. The mailer is still a no for us this year."
+      ],
+      "note": "After the third round you can end it: \"I've answered, so I'm going to hang up now. Take care.\""
+    },
+    {
+      "id": "founder-05-r1",
+      "day": 5,
+      "type": "reply",
+      "ctx": "Text thread with your cousin",
+      "setup": "You arrange flowers for events. Your cousin asked for 20 percent off for her parents' anniversary party. Yesterday you told her your prices are the same for everyone.",
+      "lines": [
+        {
+          "who": "Jasmine",
+          "text": "Come on, it's family. Nobody would even know. Twenty percent is nothing to you, and it would mean a lot to my mom."
+        }
+      ],
+      "options": [
+        {
+          "text": "Okay, fine. Twenty percent. But please don't mention it to anyone.",
+          "tag": "Caves on the push",
+          "why": "The push worked, and now the price depends on who asks twice."
+        },
+        {
+          "text": "I hear you, and I'd love her party to be beautiful. The price is the same for everyone.",
+          "tag": "Holds",
+          "why": "Warm, the same answer, and no new reason to argue with."
+        },
+        {
+          "text": "It's just that roses went up, and I had to replace the cooler, and honestly my margins are tiny right now.",
+          "tag": "Over-explains",
+          "why": "Three new reasons give her three things to answer."
+        }
+      ],
+      "best": 1,
+      "principle": "Acknowledge the feeling, then repeat the answer in nearly the same words."
+    },
+    {
+      "id": "founder-05-p1",
+      "day": 5,
+      "type": "spot",
+      "ctx": "Email, Wednesday morning",
+      "setup": "You print custom T-shirts. On Monday a youth soccer coach asked for 60 shirts by Friday, and you told her you couldn't do it that fast.",
+      "lines": [
+        {
+          "who": "Carmen",
+          "text": "I know you already said no, and I'm asking again anyway. Good news: the league moved opening day to the 28th, so Friday no longer matters. Would you look at the order again? If it's still no, I'll understand."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "wear-down",
+      "why": "She asks once more because the date changed, she says so, and a second no is allowed.",
+      "line": "Thanks for telling me. The 28th I can do. I'll send the quote this afternoon."
+    },
+    {
+      "id": "founder-06-s1",
+      "day": 6,
+      "type": "say",
+      "ctx": "Phone call, the next morning",
+      "setup": "You are building a booking app for a hair salon, your first paying customer. Yesterday you said gift cards could make the launch on the 1st. They can't be ready before the 15th.",
+      "lines": [
+        {
+          "who": "Imani",
+          "text": "Hi! I was just telling the stylists about the gift cards. We can't wait for the 1st."
+        }
+      ],
+      "ask": "Reopen yesterday's yes. Say what you can do.",
+      "secs": 15,
+      "model": [
+        "I've thought about it since yesterday, and I need to change my answer. Gift cards can't make the 1st. I can do the 15th.",
+        "I said yes too fast yesterday. Booking goes live on the 1st, and gift cards follow on the 15th."
+      ],
+      "note": "Go back as soon as you know. The sooner she hears it, the less she has planned around it."
+    },
+    {
+      "id": "founder-06-r1",
+      "day": 6,
+      "type": "reply",
+      "ctx": "Email from a supplier",
+      "setup": "You sell handmade soap online. On a call last week you agreed to order 5,000 printed boxes to get a lower unit price. At your current sales, that is three years of boxes.",
+      "lines": [
+        {
+          "who": "Victor",
+          "text": "Good talking last week. The order form for the 5,000 boxes is attached. Sign it and we'll schedule the print run."
+        }
+      ],
+      "options": [
+        {
+          "text": "I ran the numbers, and I need to change my answer. I can commit to 1,000 boxes. What's the price for that?",
+          "tag": "Reopens",
+          "why": "Plain, early, and it comes with what you can do."
+        },
+        {
+          "text": "I'm so sorry, I feel terrible, I never should have said yes. I've wasted your time. Is there any way I could possibly order fewer?",
+          "tag": "Apologizes",
+          "why": "The apology is longer than the message, and the new answer is hard to find."
+        },
+        {
+          "text": "Well, I did say yes on the call. I'll sign it and find somewhere to store them.",
+          "tag": "Gives in",
+          "why": "Nothing is signed yet. Keeping quiet turns a quick yes into three years of boxes."
+        }
+      ],
+      "best": 0,
+      "principle": "A late answer is still an answer, so go back early, say it plainly and bring what you can do."
+    },
+    {
+      "id": "founder-06-p1",
+      "day": 6,
+      "type": "spot",
+      "ctx": "Voicemail from a client",
+      "setup": "You run a two-person office cleaning service. Your first client, a chiropractor, still pays the low rate you set two years ago. New clients pay about double.",
+      "lines": [
+        {
+          "who": "Priya",
+          "text": "Good news! I told my brother you'd clean his insurance office at the same rate you give me. He's thrilled. He'll call you tomorrow to set it up."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "assumed-yes",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "A price was promised to someone else on your behalf. You hear about it after the fact, when a no means letting two people down.",
+      "why": "Correcting it now feels like breaking a promise, though you never made one.",
+      "move": "hold",
+      "line": "Thank you for recommending me. I hadn't agreed to that rate for him. I'll quote him myself when he calls."
+    },
+    {
+      "id": "founder-07-s1",
+      "day": 7,
+      "type": "say",
+      "ctx": "Coffee with your mentor",
+      "setup": "You are building a reminder app for people who take daily medication. Your mentor, who sold a software company, has listened to your update.",
+      "lines": [
+        {
+          "who": "Elena",
+          "text": "Can I be honest? I'd drop the consumer version completely. Sell it to pharmacies. That's where the money is."
+        }
+      ],
+      "ask": "Pick one move: pause, ask, no, repeat or reopen. Then say it.",
+      "secs": 10,
+      "model": [
+        "Tell me more about that. What makes pharmacies the better bet?",
+        "That's a big change. What have you seen that points to pharmacies?"
+      ],
+      "note": "Strong advice is still a request to do something. Asking first costs nothing, and you can pause after."
+    },
+    {
+      "id": "founder-07-s2",
+      "day": 7,
+      "type": "say",
+      "ctx": "Phone call · 11:15 am",
+      "setup": "You make small-batch hot sauce. In January you decided not to pay for placements this year. The ad manager of a local food magazine calls.",
+      "lines": [
+        {
+          "who": "Paul",
+          "text": "We love your sauces. You're exactly who our readers want in the holiday gift guide. Inclusion is $350, and I'm finalizing the list this afternoon."
+        }
+      ],
+      "ask": "Pick one move: pause, ask, no, repeat or reopen. Then say it.",
+      "secs": 10,
+      "model": [
+        "Thanks for thinking of us, but paid placements aren't in my plan this year.",
+        "Thanks, but that doesn't work for me this year."
+      ],
+      "note": "You had already decided, so this is a no. If you hadn't, the pause line would fit: \"I'll tell you by two.\""
+    },
+    {
+      "id": "founder-07-r1",
+      "day": 7,
+      "type": "reply",
+      "ctx": "Message from another shop owner",
+      "setup": "At a networking night last week, another shop owner asked you to co-host a workshop series, and you said, \"Sure, sounds fun.\" You run your framing shop alone.",
+      "lines": [
+        {
+          "who": "Omar",
+          "text": "Great news, I booked the community room for six Thursday nights! I put both our names on the flyer. Can you bring the sign-up sheets?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Six Thursdays. Wow. Okay, I guess I did say yes. I'll bring the sheets.",
+          "tag": "Gives in",
+          "why": "A quick \"sounds fun\" has become six evenings, and you went along."
+        },
+        {
+          "text": "Oh no, I just found out I have a family thing every Thursday this season. So sorry!",
+          "tag": "Invents an excuse",
+          "why": "It isn't true, and it has to be kept up for six weeks."
+        },
+        {
+          "text": "I said yes too fast last week. I can't do six Thursdays. I can co-host the first one. Would that help?",
+          "tag": "Reopens",
+          "why": "Plain, no long apology, and it says what you can do."
+        }
+      ],
+      "best": 2,
+      "principle": "When a quick yes has grown, go back, say what you can do, and give one clear answer."
+    },
+    {
+      "id": "founder-07-p1",
+      "day": 7,
+      "type": "spot",
+      "ctx": "Client chat · Monday",
+      "setup": "You are writing an employee handbook for a real estate office for a fixed fee of $3,600. The contract covers a draft and two rounds of changes.",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "I'd like you in our Tuesday team meetings while you write the handbook. They're at 8 and run about an hour. I've sent you the invite."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "assumed-yes",
+      "why": "You can't tell whether he sees the weekly hour as paid time or as part of the fixed fee.",
+      "innocent": "He wants you in the loop and expects to pay for your time.",
+      "other": "A weekly hour is being added to the fixed fee without any mention of pay.",
+      "move": "ask",
+      "line": "Happy to join tomorrow. Are the weekly meetings inside the fixed fee, or billed at my hourly rate?"
+    },
+    {
+      "id": "founder-08-s1",
+      "day": 8,
+      "type": "say",
+      "ctx": "Phone call with a customer",
+      "setup": "You design and print wedding invitations. A couple has had their proof for two weeks. Your printer's slot is Monday, and the next one is three weeks later.",
+      "lines": [
+        {
+          "who": "Leah",
+          "text": "Hi! Sorry, we've been so slow on our end. What's up?"
+        }
+      ],
+      "ask": "Put the ask in your first sentence. End with a next step.",
+      "secs": 20,
+      "model": [
+        "I'm asking for your proof changes by Friday. After Monday, the next print slot is three weeks out. If Friday works, I'll hold Monday.",
+        "Could you send your final changes by Friday? That's what gets you Monday's print slot. I'll call Thursday to see where you are."
+      ],
+      "note": "A deadline with its reason attached is a fair one. Say the date, say why, and stop."
+    },
+    {
+      "id": "founder-08-r1",
+      "day": 8,
+      "type": "reply",
+      "ctx": "Client meeting, wrapping up",
+      "setup": "You build custom shelving. A law office has approved your drawings. Your terms are half up front, and you order the wood once the deposit arrives.",
+      "lines": [
+        {
+          "who": "Anita",
+          "text": "The partners love the drawings. Is there anything you need from us before you start?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Well, a few things. The wall measurements again, a parking pass for the van, and at some point the deposit, whenever that's convenient.",
+          "tag": "Buries the point",
+          "why": "The one thing that holds up the job comes last and sounds optional."
+        },
+        {
+          "text": "Yes. I need the 50 percent deposit by Friday to order the wood. I'll send the invoice this afternoon.",
+          "tag": "Point first",
+          "why": "The ask, the date and the next step, in that order."
+        },
+        {
+          "text": "Not really. Some clients like to get the paperwork and the payment side settled early, but that's up to you.",
+          "tag": "Hints",
+          "why": "She would have to guess that you're asking for a deposit."
+        }
+      ],
+      "best": 1,
+      "principle": "Say the ask, the date and the next step first, and let the details follow."
+    },
+    {
+      "id": "founder-08-p1",
+      "day": 8,
+      "type": "spot",
+      "ctx": "Email from a lender",
+      "setup": "You run a furniture delivery business and applied to a community lender for a $15,000 loan to buy a used box truck. Two weeks have passed.",
+      "lines": [
+        {
+          "who": "Kofi",
+          "text": "I can't say yet whether it's approved. The committee meets on the 12th, and I'll call you on the 13th either way. The one thing still missing is your second-year tax return."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "strategic-vagueness",
+      "why": "He doesn't know yet, and he says who decides, when you'll hear and what is still missing.",
+      "line": "Thanks, that's clear. I'll send the second-year return today."
+    },
+    {
+      "id": "founder-09-s1",
+      "day": 9,
+      "type": "say",
+      "ctx": "Monthly call with a client",
+      "setup": "You keep the books for a roofing company. The owner sends invoices once a month. On average he gets paid 41 days after a job ends.",
+      "lines": [
+        {
+          "who": "Frank",
+          "text": "You see all my numbers. If you could change one thing about how I run the office, what would it be?"
+        }
+      ],
+      "ask": "One suggestion, one reason he cares about, one fact.",
+      "secs": 15,
+      "model": [
+        "I'd suggest invoicing the day each job ends, because you'd get paid sooner. Right now it takes 41 days from job to payment.",
+        "Invoice the day each job ends, so the money comes in sooner. Today you wait 41 days on average after a job."
+      ],
+      "note": "He asked for one thing. A second and third suggestion would bury the first."
+    },
+    {
+      "id": "founder-09-r1",
+      "day": 9,
+      "type": "reply",
+      "ctx": "Grocery store, back office",
+      "setup": "You make granola. A food co-op across town has reordered two cases every week since June. You are asking the manager of a neighborhood grocery to stock it.",
+      "lines": [
+        {
+          "who": "Kevin",
+          "text": "I've already got forty granolas on that shelf. Why would I add yours?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Because it sells where it's stocked. The co-op on Elm Street has reordered two cases a week since June.",
+          "tag": "Point first",
+          "why": "One reason he cares about, and one fact he can check."
+        },
+        {
+          "text": "It's organic, it's local, the bags are compostable, I toast it in small batches, and people love the maple flavor.",
+          "tag": "Over-explains",
+          "why": "Five things you're proud of, and none answers his question about the shelf."
+        },
+        {
+          "text": "Honestly, it's just really good. Once people try it, they come back. Give it a chance and you'll see.",
+          "tag": "Vague",
+          "why": "No fact to check, and a promise about what customers will do."
+        }
+      ],
+      "best": 0,
+      "principle": "One reason the listener cares about, with one fact behind it, beats a list of what you're proud of."
+    },
+    {
+      "id": "founder-09-p1",
+      "day": 9,
+      "type": "spot",
+      "ctx": "Email from an ad agency",
+      "setup": "You own a toy store and asked a small ad agency what results you could expect from a $900 monthly plan.",
+      "lines": [
+        {
+          "who": "Brandon",
+          "text": "Our clients see up to four times their ad spend back. One bookstore went from 20 online orders a week to 200. No obligation, of course. I can hold this month's rate until Friday. Shall I send the agreement?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "cherry-picked",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "\"Up to\" and one best case, with nothing about the typical client. The Friday deadline comes before you could find out, whatever \"no obligation\" says.",
+      "why": "A number feels like proof, and the best result stands in for the usual one.",
+      "move": "ask",
+      "line": "Thanks. What's the typical result for a shop my size, and out of how many clients?"
+    },
+    {
+      "id": "founder-10-s1",
+      "day": 10,
+      "type": "say",
+      "ctx": "Proposal meeting",
+      "setup": "You do IT support for small offices, on your own. You have a written backup agreement with another technician. An architecture office is choosing between you and a larger firm.",
+      "lines": [
+        {
+          "who": "Wei",
+          "text": "I like the proposal. Walk me through why we should go with you."
+        }
+      ],
+      "ask": "Name the obvious worry before he does. Then answer it.",
+      "secs": 15,
+      "model": [
+        "The obvious worry is that I'm one person. If I'm out, a second technician covers you, and we have that agreement in writing.",
+        "You're probably wondering what happens if I'm sick. I have a backup technician under contract, and you'd get his number on day one."
+      ],
+      "note": "If you raise the worry, answer it in the next breath. A worry left hanging grows."
+    },
+    {
+      "id": "founder-10-r1",
+      "day": 10,
+      "type": "reply",
+      "ctx": "Customer's driveway",
+      "setup": "You run a lawn care service and are moving customers from pay-per-visit to a flat monthly plan. Over a year the plan costs the same, and May and June cost less than now.",
+      "lines": [
+        {
+          "who": "Rachel",
+          "text": "I got your note about the monthly plan. What's the thinking?"
+        }
+      ],
+      "options": [
+        {
+          "text": "It's simpler for everyone. One price, one payment, no surprises. Most of my customers are going to love it.",
+          "tag": "Dodges",
+          "why": "All upside. The worry she's about to raise is still sitting there."
+        },
+        {
+          "text": "I know, you'd be paying in months when there's hardly anything to mow, and that's not ideal. Sorry. It's just how the plan works.",
+          "tag": "Apologizes",
+          "why": "It raises the worry and leaves it hanging, which makes it bigger."
+        },
+        {
+          "text": "The obvious worry is paying in dry months when I barely mow. The plan averages the year, so May and June cost less than now.",
+          "tag": "Names it",
+          "why": "The objection is named and answered before she has to raise it."
+        }
+      ],
+      "best": 2,
+      "principle": "Name the strongest objection yourself and answer it in the same breath."
+    },
+    {
+      "id": "founder-10-p1",
+      "day": 10,
+      "type": "spot",
+      "ctx": "Email with a renewal quote",
+      "setup": "You sell handmade jewelry through your own website. The developer who maintains it sends her renewal quote, with one optional line for backups.",
+      "lines": [
+        {
+          "who": "Tasha",
+          "text": "I'll be blunt about the backup line. It's $8 a month. In four years, two of my client sites have crashed, and without backups each took me ten billable hours to rebuild. Honestly, it's your call."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "vague-fear",
+      "why": "She gives the price, how often it has gone wrong and what it cost, and leaves the choice to you.",
+      "line": "Thanks for the numbers. Add the backups."
+    },
+    {
+      "id": "founder-11-s1",
+      "day": 11,
+      "type": "say",
+      "ctx": "Video call with a prospect",
+      "setup": "You built a tool that helps house painters write quotes. A painter with a five-person crew agreed to a short call. You have not described the tool yet.",
+      "lines": [
+        {
+          "who": "Darius",
+          "text": "I'll be honest, we tried quoting software two years ago. We were back to pen and paper in a month."
+        }
+      ],
+      "ask": "Don't pitch yet. Play his answer back and ask one question.",
+      "secs": 10,
+      "model": [
+        "So you tried it and went back to paper within a month. What happened?",
+        "You gave software a try and it didn't stick. What would make a new tool a no for you?"
+      ],
+      "note": "Then wait. Count to three before you say anything else."
+    },
+    {
+      "id": "founder-11-r1",
+      "day": 11,
+      "type": "reply",
+      "ctx": "Restaurant kitchen, mid-afternoon",
+      "setup": "You roast coffee in small batches and want local restaurants to serve it. You drop in on a restaurant owner between lunch and dinner.",
+      "lines": [
+        {
+          "who": "Yara",
+          "text": "We've used the same roaster for six years. We're happy with them."
+        }
+      ],
+      "options": [
+        {
+          "text": "Six years is a long time, so they're doing something right. What do you value most about them?",
+          "tag": "Asks first",
+          "why": "It plays her answer back and asks about what matters to her."
+        },
+        {
+          "text": "Ours is fresher. We roast every Tuesday, we're ten minutes away, and I can beat their price by a dollar a pound.",
+          "tag": "Pitches too soon",
+          "why": "A pitch against a supplier she just said she's happy with."
+        },
+        {
+          "text": "Oh, of course. Sorry to take up your time. I'll leave a card in case anything changes.",
+          "tag": "Apologizes",
+          "why": "You leave without learning anything, and there was nothing to apologize for."
+        }
+      ],
+      "best": 0,
+      "principle": "When someone is happy with what they have, asking why teaches you more than pitching against it."
+    },
+    {
+      "id": "founder-11-p1",
+      "day": 11,
+      "type": "spot",
+      "ctx": "Callback about your quote",
+      "setup": "You make signs. You quoted a hotel $4,800 to replace the signs in its lobby and parking garage. Your contact, the facilities coordinator, calls back.",
+      "lines": [
+        {
+          "who": "Andre",
+          "text": "I love the proposal. My director will never sign off on $4,800, though. Say yes to $3,500 on this call and I can push it through this week. Either way, I need an answer before we hang up."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "absent-decider",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "The no is a guess about a director who isn't on the call, only your price is asked to move, and the answer is wanted before you hang up.",
+      "why": "You give ground, they give none, and there is nobody to ask why.",
+      "move": "check",
+      "line": "Thanks. Has the director seen the quote? I'd like ten minutes with both of you before I change anything."
+    },
+    {
+      "id": "founder-12-s1",
+      "day": 12,
+      "type": "say",
+      "ctx": "Call with a distributor",
+      "setup": "You and your business partner, Vince, sell seed-starting kits at $40 a case. Repeat customers have never objected to the price. On a call with a distributor, you start to explain.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I'd keep the price at $40, and the reason is..."
+        },
+        {
+          "who": "Vince",
+          "text": "Sure, sure, but honestly the label is the real problem. Let's talk about the label."
+        }
+      ],
+      "ask": "Take the floor back. Finish your point in one sentence.",
+      "push": [
+        "We'll get to price. The label is what people see first."
+      ],
+      "secs": 10,
+      "model": [
+        "I'd like to finish that thought. I'd keep $40, because our repeat customers have never pushed back on it.",
+        "Let me finish, then the label. I'd hold the price at $40. Repeat buyers pay it without asking for a discount."
+      ],
+      "note": "Same volume, same pace. You're finishing a sentence, which is an ordinary thing to do."
+    },
+    {
+      "id": "founder-12-r1",
+      "day": 12,
+      "type": "reply",
+      "ctx": "Online meetup, first minutes",
+      "setup": "You joined a monthly video meetup for local shop owners. You have a question about switching card readers. The host opens the floor before the main topic.",
+      "lines": [
+        {
+          "who": "Dana",
+          "text": "Before we start, does anyone have a quick question or a win from this month?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Sorry, this is probably a dumb question, and maybe it's not the right place, but I was sort of wondering about card readers?",
+          "tag": "Apologizes",
+          "why": "Three wind-ups before the question, and the question never quite arrives."
+        },
+        {
+          "text": "One question. Has anyone here switched card readers this year? I'd like to hear how it went.",
+          "tag": "Point first",
+          "why": "No wind-up. A question counts as speaking, and it's on the table early."
+        },
+        {
+          "text": "Nothing from me, thanks. I'm mostly here to listen today. Maybe I'll have something next month.",
+          "tag": "Dodges",
+          "why": "The easiest moment to speak has passed, and the question goes unasked."
+        }
+      ],
+      "best": 1,
+      "principle": "Speak in the first ten minutes, and start with the question itself."
+    },
+    {
+      "id": "founder-12-p1",
+      "day": 12,
+      "type": "spot",
+      "ctx": "Kickoff call with a client",
+      "setup": "You are designing new menus for a restaurant group. The menu text is not final. Layout and printing take two weeks. On the kickoff call, the group's marketing lead sets the schedule.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "About June 1, I should flag that the menu text..."
+        },
+        {
+          "who": "Helen",
+          "text": "June 1 is locked, everybody's aligned on that. Okay, moving on. Photos. Who's handling the shoot?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "steamroll",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "The date is declared agreed while you are mid-sentence, and the topic is closed before your concern is heard.",
+      "why": "Momentum makes going back feel rude, so the objection is never said.",
+      "move": "hold",
+      "line": "Before we move on, one concern about June 1. Layout and printing take two weeks, so I need final text by May 18."
+    },
+    {
+      "id": "founder-13-s1",
+      "day": 13,
+      "type": "say",
+      "ctx": "Client call, as the subcontractor",
+      "setup": "You freelance for a small consulting firm. Last week you built a client's sales dashboard, and the firm's analyst, Nina, cleaned the data. The firm's owner leads the client call.",
+      "lines": [
+        {
+          "who": "Greg",
+          "text": "We rebuilt the whole dashboard last week, and you can already see the slow stores at a glance."
+        },
+        {
+          "who": "Joyce",
+          "text": "It's a big improvement. Who do I ask about how the numbers are put together?"
+        }
+      ],
+      "ask": "State your part plainly. Credit Nina for hers.",
+      "secs": 15,
+      "model": [
+        "That's me. I built the dashboard, and Nina cleaned the data behind it. I'm glad to walk you through it.",
+        "I built it, so ask me. Nina did the data cleanup, which is why the store numbers finally match."
+      ],
+      "note": "\"We\" was true enough. You don't need to correct Greg. You only need to answer the question."
+    },
+    {
+      "id": "founder-13-r1",
+      "day": 13,
+      "type": "reply",
+      "ctx": "Shared chat with a customer",
+      "setup": "You and your co-founder, Eli, run a two-person software company. You built the new export feature. Eli found a date bug in it before launch. A customer posts in the shared channel.",
+      "lines": [
+        {
+          "who": "Olivia",
+          "text": "Eli, the new export is fantastic. It saved me an hour this morning. Thank you!"
+        },
+        {
+          "who": "Eli",
+          "text": "So glad it helps!"
+        }
+      ],
+      "options": [
+        {
+          "text": "Just to be clear, Eli didn't build that. I did, every line of it. It would be nice to get the credit for once.",
+          "tag": "Accuses",
+          "why": "The customer now has to watch an argument, and your work is lost in it."
+        },
+        {
+          "text": "Thanks! That export took a few late nights on this side of the office. Glad you like it.",
+          "tag": "Hints",
+          "why": "She would have to guess whose late nights you mean."
+        },
+        {
+          "text": "Glad it's saving you time. I built the export, and Eli caught a date bug before launch. Tell us if anything looks off.",
+          "tag": "Clear and calm",
+          "why": "Your part is stated plainly, Eli gets credit for his, and nobody is accused."
+        }
+      ],
+      "best": 2,
+      "principle": "State your part in plain words and credit the other person for theirs, with no accusation."
+    },
+    {
+      "id": "founder-13-p1",
+      "day": 13,
+      "type": "spot",
+      "ctx": "Meeting at a client's office",
+      "setup": "You design packaging for a spice company. Last week you suggested a sampler box to your contact there. Today he is presenting ideas to the owner, with you in the room.",
+      "lines": [
+        {
+          "who": "Theo",
+          "text": "One idea I keep coming back to is a sampler box. Actually, wait, that one came from you last week. You explain it better than I do."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "idea-taken",
+      "why": "He starts to present it as his, catches the slip himself and hands you the floor.",
+      "line": "Thanks. The sampler is four blends in small jars, so a new customer can try the range for under ten dollars."
+    },
+    {
+      "id": "founder-15-p1",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Email · Thursday afternoon",
+      "setup": "You run an online tea shop. An invoice from the company that supplies your tins is due tomorrow. An email arrives with the supplier's logo in the signature.",
+      "lines": [
+        {
+          "who": "Email",
+          "text": "Hi, it's Dan in accounts. We've changed banks. Please pay tomorrow's invoice to the new account below, today if you can. Our phones are down during the office move, so reply here with any questions."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "impersonation",
+      "checks": [
+        "speed",
+        "secrecy"
+      ],
+      "tell": "New bank details, a push to pay today, and the one way to check, a phone call, is ruled out.",
+      "why": "A familiar name lowers your guard, and the hurry keeps you from confirming who is asking.",
+      "move": "check",
+      "line": "Before I change payment details, I'll call the number on our contract. I'll pay once that's confirmed."
+    },
+    {
+      "id": "founder-15-p2",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Email from a grocery buyer",
+      "setup": "A regional grocery chain is considering your frozen dumplings for twenty stores. Before the buyer shares their sales figures, she sends you a document to sign.",
+      "lines": [
+        {
+          "who": "Sara",
+          "text": "We like the dumplings. Before I send our category numbers, I need a signed confidentiality agreement. It covers our data only, for two years. Please have a lawyer read it first. Our review meeting isn't until the 20th."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "secrecy-demand",
+      "why": "The secrecy covers their data only, you're told to show it to a lawyer, and there's no rush.",
+      "line": "Thanks. I'll have it reviewed and send it back before the 20th."
+    },
+    {
+      "id": "founder-15-s1",
+      "day": 15,
+      "type": "say",
+      "ctx": "Phone call · 8:30 pm",
+      "setup": "You and a partner own an escape room, fifty-fifty. A regular customer who has mentioned investing before calls your cell.",
+      "lines": [
+        {
+          "who": "Reggie",
+          "text": "I'd put in $20,000 for ten percent. I'd rather your partner didn't hear about it until we've shaken on it. And I fly out tomorrow, so tonight would be ideal."
+        }
+      ],
+      "ask": "No verdict on him. Ask one question and say what you'd check.",
+      "secs": 15,
+      "model": [
+        "Thanks, I'm interested. What's the reason to keep it from my partner? I'd need to talk with her before I agree to anything.",
+        "Let me get back to you. I don't make ownership decisions without my partner. What's driving tonight?"
+      ],
+      "note": "Two checks trip here: secrecy and speed. You don't have to decide why. Ask, and see what comes back."
+    },
+    {
+      "id": "founder-15-r1",
+      "day": 15,
+      "type": "reply",
+      "ctx": "Direct message to your shop",
+      "setup": "You sell leather bags through your own site and take card payments at checkout. A message arrives from an account you don't know.",
+      "lines": [
+        {
+          "who": "Message",
+          "text": "We love your bags! We're a boutique two states away and want 40 for the holidays. Our buyer pays by cashier's check. Our freight agent needs $400 sent ahead by payment app to book the pickup."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thanks. I take card payment through my site and book the shipping myself. Does that work?",
+          "tag": "Checks",
+          "why": "It names how you take payment and asks. A real buyer can say yes."
+        },
+        {
+          "text": "Nice try. I know a scam when I see one. Take your fake order somewhere else and don't message me again.",
+          "tag": "Accuses",
+          "why": "A verdict on the sender. If the order is real, you've lost it."
+        },
+        {
+          "text": "Wow, forty bags! Thank you! I'll send the $400 to your agent today so we can get moving.",
+          "tag": "Gives in",
+          "why": "Money leaves before any arrives, by a method that is hard to reverse."
+        }
+      ],
+      "best": 0,
+      "principle": "You don't have to decide what the sender is, only say how you take payment and see what comes back."
+    },
+    {
+      "id": "founder-16-p1",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Free webinar, last five minutes",
+      "setup": "You signed up for a free webinar on finding your first ten clients. With five minutes left, the host shows a slide for her eight-week course. The chat is open.",
+      "lines": [
+        {
+          "who": "Pam",
+          "text": "Because you showed up live, you get the founders' rate, $997 and not $2,400. I can only honor it until this call ends. No pressure at all. The link is in the chat."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "exploding-offer",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "The price is gone the moment you stop to think or compare, and no reason is given for the cutoff.",
+      "why": "It keeps you from looking at other options, and comparing is where your power is.",
+      "move": "ask",
+      "line": "What's driving the cutoff? I don't buy on a call. If the price is gone tomorrow, I'll pass."
+    },
+    {
+      "id": "founder-16-p2",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Call from a trade show rep",
+      "setup": "You make camping cookware and are thinking about a booth at a regional outdoor show in April. The show's sales rep calls on the last day of January.",
+      "lines": [
+        {
+          "who": "Luis",
+          "text": "Heads up, the early rate ends at midnight tonight! It's $500 today and $650 from tomorrow, same as on our site. Booths rarely sell out before March, so waiting won't cost you a spot."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-deadline",
+      "why": "The date and both prices are published, and he tells you what waiting costs and what it doesn't.",
+      "line": "Thanks for the reminder. I'll look at my numbers tonight and book online if it makes sense."
+    },
+    {
+      "id": "founder-16-s1",
+      "day": 16,
+      "type": "say",
+      "ctx": "Call about a storefront",
+      "setup": "You are about to open a tailoring shop and have found a storefront you like. Your lawyer can finish reading the lease by next Tuesday. The leasing agent calls.",
+      "lines": [
+        {
+          "who": "Hank",
+          "text": "The owner wants a signed lease by Friday. There's another party looking at the unit."
+        }
+      ],
+      "ask": "Ask what's driving the date. Say what you'll do if it can't wait.",
+      "push": [
+        "I can't say much about the other party. Friday is Friday."
+      ],
+      "secs": 15,
+      "model": [
+        "What's driving Friday? My lawyer needs until Tuesday to read the lease. If it can't wait, I'll have to pass.",
+        "Help me understand the Friday date. I can sign Tuesday, after the lease is reviewed. If that's too late, I understand."
+      ],
+      "note": "You may lose the unit. Decide before the call whether that's a price you'd pay for reading the lease."
+    },
+    {
+      "id": "founder-16-r1",
+      "day": 16,
+      "type": "reply",
+      "ctx": "Phone call · 3 pm",
+      "setup": "You sell and service floor-cleaning machines. A school district asked you to quote six machines with a service plan. You sent a rough range last week. The purchasing manager calls.",
+      "lines": [
+        {
+          "who": "Jerome",
+          "text": "I need your final price by end of day. We're deciding tonight."
+        }
+      ],
+      "options": [
+        {
+          "text": "Okay. Give me an hour and I'll send the lowest number I can possibly manage.",
+          "tag": "Gives in",
+          "why": "The hurry set the price. You never learned whether the hurry was real."
+        },
+        {
+          "text": "I can get you a price. What's driving tonight? If it can't wait, you'll get my best estimate by five.",
+          "tag": "Asks first",
+          "why": "One curious question, plus what you'll do if the date is firm."
+        },
+        {
+          "text": "Every buyer says that. I'm not going to fall for a made-up deadline.",
+          "tag": "Accuses",
+          "why": "School boards do vote on set nights. If this date is real, you've insulted him."
+        }
+      ],
+      "best": 1,
+      "principle": "Asking what drives a date costs one sentence, and the answer tells you whether to hurry."
+    },
+    {
+      "id": "founder-17-p1",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Email from a store owner",
+      "setup": "You write product descriptions for online shops at $30 each. A kitchenware store with twelve products asked for one free sample to judge your style. You sent it yesterday.",
+      "lines": [
+        {
+          "who": "Mateo",
+          "text": "This is wonderful, it's exactly our voice. Since you've got the feel for it now, could you do the other eleven as samples too? Then we can see the full set before we decide."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "foot-in-door",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "tell": "One free sample has become twelve, and the decision to pay now waits until all the free work is done.",
+      "why": "Having said yes to one, saying no to more of the same feels inconsistent.",
+      "move": "hold",
+      "line": "Glad it fits. The free sample was the one. The other eleven are $30 each. Shall I send the agreement?"
+    },
+    {
+      "id": "founder-17-p2",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Email from your bookkeeper",
+      "setup": "You run a small moving company. You hired a bookkeeper to clean up last year's records before tax season, for a quoted $600.",
+      "lines": [
+        {
+          "who": "Ruth",
+          "text": "Now that I'm into the file, I've found three months of bank statements that were never entered. Sorting those out is about six more hours, so $450 on top of the quote."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "low-ball",
+      "why": "You can't tell from this whether the extra work was impossible to foresee, or what your options are.",
+      "innocent": "The gap only showed once she opened the file, and six hours is an honest estimate.",
+      "other": "The quote was kept low to win the job, with extras to follow once you were committed.",
+      "move": "check",
+      "line": "Thanks for flagging it. Can you show me what you found, and what my options are before I approve the extra?"
+    },
+    {
+      "id": "founder-17-s1",
+      "day": 17,
+      "type": "say",
+      "ctx": "At your breakfast cart",
+      "setup": "You run a breakfast cart and buy pastries from two bakeries. One of them has twice delivered a rush order without charging the rush fee. You never asked for that. The owner stops by.",
+      "lines": [
+        {
+          "who": "Irene",
+          "text": "I rushed your last two orders and never billed you for it. So I figure it's only fair that you drop the other bakery. Just us from now on, okay?"
+        }
+      ],
+      "ask": "Name what changed. Judge the new ask on its own.",
+      "secs": 15,
+      "model": [
+        "Thank you for the rush deliveries. Buying only from you is a separate question, and my answer is no for now.",
+        "I appreciate those two rushes, and I'd pay the fee. Exclusive is a different deal. Let me think and tell you Friday."
+      ],
+      "note": "A favor you didn't ask for is a kindness. It isn't a contract. Thank her for one and answer the other."
+    },
+    {
+      "id": "founder-17-r1",
+      "day": 17,
+      "type": "reply",
+      "ctx": "Planning session with your partner",
+      "setup": "You and a partner sell a monthly snack box. After two years and about $20,000, it loses money every month. Your other product, gift baskets, is profitable. You suggest ending the snack box.",
+      "lines": [
+        {
+          "who": "Owen",
+          "text": "We've put two years and twenty thousand dollars into that box. If we stop now, all of it was for nothing. We have to keep going."
+        }
+      ],
+      "options": [
+        {
+          "text": "That's true, it would be a waste, and I'd hate that. Okay. Let's give it another six months and see how it goes.",
+          "tag": "Gives in",
+          "why": "Money already spent made the decision about money not yet spent."
+        },
+        {
+          "text": "We've wasted two years and twenty thousand dollars because you can't admit when something has failed.",
+          "tag": "Attacks",
+          "why": "Now the conversation is about him, and the box is forgotten."
+        },
+        {
+          "text": "The two years are spent either way. What would the next six months need to show to be worth it?",
+          "tag": "Names it",
+          "why": "It names what the argument rests on and judges the next step on its own."
+        }
+      ],
+      "best": 2,
+      "principle": "What you have already spent is gone either way, so judge the next step on what it costs and returns."
+    },
+    {
+      "id": "founder-18-p1",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Email to all vendors",
+      "setup": "You supply compostable cups to a university's dining halls, which pay you within 15 days. Your contact in the purchasing office emails every vendor.",
+      "lines": [
+        {
+          "who": "Kim",
+          "text": "Our CFO is moving every vendor to 60-day payment terms from January. Her memo is attached. If that doesn't work for you, exception requests go to her in writing by the 15th."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "borrowed-authority",
+      "why": "The CFO's own memo is attached, it applies to every vendor, and there is a stated way to object.",
+      "line": "Thanks for sending the memo. Sixty days is hard for a supplier my size. I'll send an exception request this week."
+    },
+    {
+      "id": "founder-18-p2",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Lunch with a former boss",
+      "setup": "You have been building a language-tutoring app at night for a year. Your former boss has offered to invest $50,000. You have not seen any terms, and you have not said yes.",
+      "lines": [
+        {
+          "who": "Alan",
+          "text": "I believe in you, and I'd like to get this done. It's completely your call: should I wire the fifty thousand this Friday, or would Monday be easier?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "false-choice",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "The choice is between two days. Whether to take the money, and on what terms, has been skipped.",
+      "why": "Picking one of two options feels like deciding, so the bigger question goes unasked.",
+      "move": "ask",
+      "line": "Thank you, that means a lot. Before a date, I'd like to see the terms in writing. What would those look like?"
+    },
+    {
+      "id": "founder-18-s1",
+      "day": 18,
+      "type": "say",
+      "ctx": "Call from a competitor",
+      "setup": "You have run a small driving school for six years. The owner of a larger school calls and brings up buying your business.",
+      "lines": [
+        {
+          "who": "Doug",
+          "text": "I'd offer $90,000. That's one times your yearly profit, which is the standard for a business like yours. Any broker will tell you the same."
+        }
+      ],
+      "ask": "Ask one question about the number. Then wait.",
+      "secs": 10,
+      "model": [
+        "Thanks for putting a number on it. How was the one-times figure worked out?",
+        "I'd like to understand the $90,000. Which sales is that standard based on?"
+      ],
+      "note": "One question, then silence. If the answer is \"everyone knows,\" you can check with a broker yourself."
+    },
+    {
+      "id": "founder-18-r1",
+      "day": 18,
+      "type": "reply",
+      "ctx": "Your shop, after the rush",
+      "setup": "You own a sandwich shop on a street with five other places to eat. A rep for a delivery app stops in with a tablet.",
+      "lines": [
+        {
+          "who": "Chloe",
+          "text": "Every place on this street has signed up with us this month. You'd be the only one customers can't find in the app."
+        }
+      ],
+      "options": [
+        {
+          "text": "Really, all of them? I don't want to be the one left out. Okay, where do I sign?",
+          "tag": "Gives in",
+          "why": "The claim did the deciding, and nobody checked it."
+        },
+        {
+          "text": "That would be worth knowing. Which ones signed up? I'd like to ask them how it's going.",
+          "tag": "Asks first",
+          "why": "One friendly question turns \"every place\" into names you can check."
+        },
+        {
+          "text": "Sure they have. You people say that to every shop on every street.",
+          "tag": "Accuses",
+          "why": "It might be true. Now you can't ask without backing down."
+        }
+      ],
+      "best": 1,
+      "principle": "\"Everyone has signed\" is a claim, and one friendly question about who turns it into something you can check."
+    },
+    {
+      "id": "founder-19-p1",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Call after the trial",
+      "setup": "A plumbing-supply distributor ran a three-month paid trial of your inventory software at one warehouse. In March you agreed in writing on three targets. All three were met. You call about the yearly contract.",
+      "lines": [
+        {
+          "who": "Raj",
+          "text": "We've gone through the numbers, and they're fine. We're not ready to talk about a yearly contract, though. We'd want one more quarter first, at our second warehouse this time. Then we'll see where we are."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "moving-goalposts",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "tell": "The agreed targets were met. A new, larger test appears with no reason and no targets, the contract talk waits on it, and \"we'll see\" promises nothing.",
+      "why": "Being nearly there keeps you going, so each new condition gets accepted.",
+      "move": "check",
+      "line": "In March we agreed on three targets, and they're met. What changed? Let's write down the new list."
+    },
+    {
+      "id": "founder-19-p2",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Phone call, after the launch",
+      "setup": "You photograph products for online shops. You agreed to deliver a sock company's photos by the 7th and sent them on the 14th. Its sale launched a week late.",
+      "lines": [
+        {
+          "who": "Jamal",
+          "text": "I'm going to be direct. The sale launched a week late because the photos were late. You promised the 7th and I got them on the 14th."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "blame-shift",
+      "why": "It's blunt, but it's specific, dated and accurate. The late photos were your part.",
+      "line": "You're right. The photos were mine, and they were a week late. I'm sorry. Here's what I can do to make up for it."
+    },
+    {
+      "id": "founder-19-s1",
+      "day": 19,
+      "type": "say",
+      "ctx": "Phone call about an invoice",
+      "setup": "You re-covered twelve booth seats for a diner in March. Your $1,200 invoice is 30 days past due. One seam split in April, and you repaired it that week.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I'm calling about the March invoice. It's 30 days past due."
+        },
+        {
+          "who": "Oscar",
+          "text": "You want to talk about money? A seam split right in front of customers, and I never even got an apology from you."
+        }
+      ],
+      "ask": "Don't defend yourself. Name one fact and come back to the invoice.",
+      "push": [
+        "So you're just going to skip over the seam?"
+      ],
+      "secs": 15,
+      "model": [
+        "We can talk about the seam next. First, the invoice: $1,200, 30 days past due. When will it be paid?",
+        "I do want to hear about the seam, right after this. The March invoice is 30 days late. What date can you pay?"
+      ],
+      "note": "Keep your promise. Once you have a date for the invoice, go back to the seam and listen."
+    },
+    {
+      "id": "founder-19-r1",
+      "day": 19,
+      "type": "reply",
+      "ctx": "In the truck, before service",
+      "setup": "You and a partner run a food truck. She handles permits. The health permit renewal was due on the 1st and it lapsed, so this weekend's festival is at risk. You bring it up.",
+      "lines": [
+        {
+          "who": "Megan",
+          "text": "If you'd reminded me, it wouldn't have lapsed. You know how slammed I've been with the catering side."
+        }
+      ],
+      "options": [
+        {
+          "text": "I can send reminders from now on. The renewal was still yours. What do we need to get it back by Friday?",
+          "tag": "Holds",
+          "why": "A fair offer, one fact kept where it belongs, then back to the fix."
+        },
+        {
+          "text": "You're right, I should have reminded you. Sorry. I'll just take over the permits myself from here.",
+          "tag": "Apologizes",
+          "why": "Her miss is now your fault, and her job is now yours too."
+        },
+        {
+          "text": "Unbelievable. You never own anything. You're a grown adult with a calendar on your phone.",
+          "tag": "Attacks",
+          "why": "It's about her character now, and the permit still isn't renewed."
+        }
+      ],
+      "best": 0,
+      "principle": "Offer what's fair, keep the fact where it belongs, and go back to what needs fixing."
+    },
+    {
+      "id": "founder-20-s1",
+      "day": 20,
+      "type": "say",
+      "ctx": "Your shared workspace, evening",
+      "setup": "You and a close friend run a small skincare brand together. Twice this month she placed supply orders over $500 without telling you. You saw them on the bank statement.",
+      "lines": [
+        {
+          "who": "Kate",
+          "text": "You've gone quiet. Is something up?"
+        }
+      ],
+      "ask": "Use the pattern: when X happened, I felt Y. I'd like Z. How did you see it?",
+      "secs": 20,
+      "model": [
+        "When two supply orders went in without me, I felt shut out. I'd like a say on orders over $500. How did you see it?",
+        "I saw two supply orders on the statement and felt worried. I'd like us to talk before big buys. How did it look to you?"
+      ],
+      "note": "She may have had a good reason. The question at the end is how you find out."
+    },
+    {
+      "id": "founder-20-r1",
+      "day": 20,
+      "type": "reply",
+      "ctx": "At home, after dinner",
+      "setup": "You have a full-time job and sell restored vintage furniture online. This week you answered buyer messages through dinner on three nights. Your partner clears the plates.",
+      "lines": [
+        {
+          "who": "Noah",
+          "text": "Three nights this week you were on your phone through dinner. Is this how it's going to be from now on?"
+        }
+      ],
+      "options": [
+        {
+          "text": "I'm doing this for us. You could try being a little more supportive for once.",
+          "tag": "Attacks",
+          "why": "His complaint has been answered with one about his character."
+        },
+        {
+          "text": "You're right. I'm sorry. I'm a terrible partner. Maybe I should just give the whole thing up.",
+          "tag": "Apologizes",
+          "why": "Now he has to comfort you, and nothing about dinner has changed."
+        },
+        {
+          "text": "You're right, three nights. I don't like it either. I'd like dinners phone-free. What would help most on your side?",
+          "tag": "Clear and calm",
+          "why": "What happened, what you'd like, and a real question about his side."
+        }
+      ],
+      "best": 2,
+      "principle": "Say what happened and what you'd like, then ask how the other person sees it."
+    },
+    {
+      "id": "founder-20-p1",
+      "day": 20,
+      "type": "spot",
+      "ctx": "In his garage, Saturday morning",
+      "setup": "You and a friend of fifteen years are starting a mobile car-detailing business. You have worked on a handshake so far. Today you hand him a draft partnership agreement.",
+      "lines": [
+        {
+          "who": "Malik",
+          "text": "A contract? Huh. I wasn't expecting that. We've never needed one before."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "loyalty-test",
+      "why": "You can't tell whether he is hurt and saying so, or making the paper a test of the friendship.",
+      "innocent": "He's surprised and a little hurt, and would sign once he hears why you want it.",
+      "other": "The friendship is being offered as the reason to put nothing in writing.",
+      "move": "ask",
+      "line": "I trust you, and I want it in writing so neither of us has to remember. Which part bothers you?"
+    },
+    {
+      "id": "founder-21-p1",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Chat with a freelancer",
+      "setup": "You are publishing a board game and hired a freelance illustrator for the box art. His email of the 3rd says, \"You'll have it Monday.\" It is now Wednesday.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "The box art was due Monday. When can I expect it?"
+        },
+        {
+          "who": "Ian",
+          "text": "I never agreed to Monday. You do this every time, rewriting things after the fact. I've bent over backwards for you, and now I'm the one being treated like a criminal."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "darvo",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "tell": "He denies the date, makes it about your habits, and ends as the injured one. The box art goes unanswered.",
+      "why": "You end up defending yourself, and your question disappears.",
+      "move": "hold",
+      "line": "I'm not going to argue about me. Your email of the 3rd says Monday. When will I have the art?"
+    },
+    {
+      "id": "founder-21-p2",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Email from a buyer",
+      "setup": "A private school asked you to quote a year of window cleaning for its nine buildings. You sent a draft quote and asked two questions about roof access. This is the reply.",
+      "lines": [
+        {
+          "who": "Vanessa",
+          "text": "We need your signed quote by the 30th, or it won't happen this year. I can't get you the roof access answers before then. Could we adjust afterward if we need to?"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "false-deadline",
+      "why": "You can't tell what happens on the 30th, or whether an adjustment afterward would be in writing.",
+      "innocent": "Her budget year ends on the 30th, and she would put the adjustment in the contract.",
+      "other": "The date locks in a price before the access costs are known, and afterward never comes.",
+      "move": "ask",
+      "line": "I can aim for the 30th. What's driving that date? If access isn't settled, I'd add a line that lets us adjust."
+    },
+    {
+      "id": "founder-21-s1",
+      "day": 21,
+      "type": "say",
+      "ctx": "Email after the final payment",
+      "setup": "You designed a logo for a barbershop. The contract covers the final logo files, vector included. Your layered working files are sold separately. The owner emails after paying the last invoice.",
+      "lines": [
+        {
+          "who": "Marta",
+          "text": "Could you send over the original editable files too? The sign maker is asking for them."
+        }
+      ],
+      "ask": "Ask before you assume. Keep your answer on the working files.",
+      "secs": 15,
+      "model": [
+        "Happy to help with the sign. Which file format do they need? The final files are yours. The layered working files are a separate purchase.",
+        "Glad the sign is moving. What exactly did they ask for? A vector file is included. The working files aren't."
+      ],
+      "note": "Most requests like this are what they look like. A sign maker usually needs one file, and you can ask which."
+    },
+    {
+      "id": "founder-21-r1",
+      "day": 21,
+      "type": "reply",
+      "ctx": "Call from your supplier",
+      "setup": "You run a small auto body shop. For four years your paint supplier has given you 30 days to pay. The owner calls you himself.",
+      "lines": [
+        {
+          "who": "Curtis",
+          "text": "I'll be straight with you. Our bank cut our credit line, so from the 1st everyone pays on delivery. I know that's rough on a shop your size."
+        }
+      ],
+      "options": [
+        {
+          "text": "Funny how the small accounts always take the hit. Is it really the bank, or do you just want me gone?",
+          "tag": "Accuses",
+          "why": "He gave a reason and a date. This answers a motive he never showed."
+        },
+        {
+          "text": "Thanks for being straight with me. Could we keep 15 days on orders over $500? That's where it pinches.",
+          "tag": "Clear and calm",
+          "why": "It takes him at his word and still asks for what you need."
+        },
+        {
+          "text": "Oh. Okay. I'll figure something out, I guess. Don't worry about me, I'm sure it'll be fine.",
+          "tag": "Gives in",
+          "why": "No question and no request. Your cash problem stays yours alone."
+        }
+      ],
+      "best": 1,
+      "principle": "When someone gives you bad news straight, thank them for it, then ask for what you need."
+    },
+    {
+      "id": "founder-22-s1",
+      "day": 22,
+      "type": "say",
+      "ctx": "At the gym, by the lockers",
+      "setup": "You are starting a payroll service for small dental offices. A former coworker now manages two dental offices and knows other owners. You run into her.",
+      "lines": [
+        {
+          "who": "Shanice",
+          "text": "Hey! I heard you started your own thing. How's it going?"
+        }
+      ],
+      "ask": "Make one small ask in one sentence. Make a no easy.",
+      "secs": 10,
+      "model": [
+        "It's going well. Would you be open to introducing me to one dentist who does their own payroll? It's fine if not.",
+        "Good, thanks. Could you connect me with one office owner who runs payroll alone? No problem at all if you'd rather not."
+      ],
+      "note": "The goal is to ask. Her answer is hers to give, and a no costs you nothing you had."
+    },
+    {
+      "id": "founder-22-r1",
+      "day": 22,
+      "type": "reply",
+      "ctx": "Farmers market, before opening",
+      "setup": "You sell honey at a weekly farmers market. Your stall is at the far end of the row, and you would like a spot nearer the entrance. The market manager walks past.",
+      "lines": [
+        {
+          "who": "Pete",
+          "text": "Morning! Everything all right down at this end?"
+        }
+      ],
+      "options": [
+        {
+          "text": "All good. Would you be open to moving me nearer the entrance when a spot opens up? It's fine if not.",
+          "tag": "Clear and calm",
+          "why": "One sentence, a clear ask, and an easy way for him to say no."
+        },
+        {
+          "text": "It's okay. Pretty quiet down here, though. The stalls up by the entrance sure seem to get all the foot traffic, don't they?",
+          "tag": "Hints",
+          "why": "He would have to guess that this is a request."
+        },
+        {
+          "text": "Fine! Well, actually, never mind. You probably have a waiting list, and I'm new, and it's not a big deal, so I shouldn't even ask.",
+          "tag": "Dodges",
+          "why": "You said no for him before he had a chance to answer."
+        }
+      ],
+      "best": 0,
+      "principle": "A plain one-sentence ask with an easy no is kinder to both of you than a hint."
+    },
+    {
+      "id": "founder-22-p1",
+      "day": 22,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft email to a past client",
+      "setup": "You want a testimonial for your new website. Last year you designed a brochure for an accounting firm and gave them 15 percent off. You draft a message to your contact there.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Hi Renee. I gave you a real break on the price last year, so I'm sure you won't mind returning the favor. I've attached a testimonial in your name. I just need your okay by tomorrow."
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "free",
+        "true"
+      ],
+      "tell": "The old discount is turned into a debt, the words are written for her, and the clock has no reason.",
+      "why": "She can't say no without seeming ungrateful, and a testimonial she didn't write isn't one.",
+      "line": "Would you be open to writing two sentences about working with me? It's fine if not."
+    },
+    {
+      "id": "founder-23-s1",
+      "day": 23,
+      "type": "say",
+      "ctx": "Ten-minute customer chat",
+      "setup": "You are thinking about a weekend emergency repair service for restaurant equipment. A pizzeria owner agreed to ten minutes. You have asked how he handles breakdowns.",
+      "lines": [
+        {
+          "who": "Carlos",
+          "text": "Breakdowns? They're a nightmare. Last month the walk-in cooler died on a Friday night."
+        }
+      ],
+      "ask": "Ask about that night. No pitch, no opinions.",
+      "push": [
+        "I called three repair places. Nobody could come until Monday, so I rented a refrigerated truck."
+      ],
+      "secs": 10,
+      "model": [
+        "Tell me about that Friday night. What did you do first?",
+        "Walk me through it. What happened after you noticed the cooler was down?"
+      ],
+      "note": "After his answer, follow one detail: \"A rented truck? What did the weekend end up costing you?\""
+    },
+    {
+      "id": "founder-23-r1",
+      "day": 23,
+      "type": "reply",
+      "ctx": "Short call with a daycare owner",
+      "setup": "You are exploring an app that helps home daycare owners collect payments. A daycare owner agreed to a short call. You have not described the app.",
+      "lines": [
+        {
+          "who": "Sunita",
+          "text": "Parents paying late? Oh, constantly. It drives me up the wall."
+        }
+      ],
+      "options": [
+        {
+          "text": "That's exactly what my app fixes. It sends reminders and adds late fees. Would you pay $15 a month for that?",
+          "tag": "Pitches too soon",
+          "why": "You stopped learning about her problem and started selling."
+        },
+        {
+          "text": "Do you think late payments are a big problem for daycares in general? Would a tool for that be useful?",
+          "tag": "Vague",
+          "why": "It asks for an opinion about the future, and opinions are cheap to give."
+        },
+        {
+          "text": "Tell me about the last time a parent paid late. What did you do about it?",
+          "tag": "Asks first",
+          "why": "It asks what she did, which is evidence. What she'd do is a guess."
+        }
+      ],
+      "best": 2,
+      "principle": "What someone did last time is evidence, and what they say they would do is a guess."
+    },
+    {
+      "id": "founder-23-p1",
+      "day": 23,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft message to a stranger",
+      "setup": "You have given yourself until the 10th to decide whether to start an after-hours answering service for vet clinics. A friend, Ravi, gave you a clinic manager's name.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Hi Naomi. Ravi gave me your name. I'm deciding by the 10th whether to start an after-hours answering service for vet clinics. I'd like ten minutes this week to hear about your last after-hours call. If you're too busy, just say so."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-deadline",
+      "why": "The clock is real and you give its reason, you say what you're building, and a no costs her nothing.",
+      "line": "Could I have ten minutes this week to hear about your last after-hours call? No is fine."
+    },
+    {
+      "id": "founder-24-s1",
+      "day": 24,
+      "type": "say",
+      "ctx": "Call with a music school",
+      "setup": "You tune and repair pianos. Your price for a full tuning is $180, the going rate in your area. A music school wants six pianos tuned twice a year.",
+      "lines": [
+        {
+          "who": "Joel",
+          "text": "We were thinking more like $90 a piano, since it's steady work."
+        }
+      ],
+      "ask": "Say your number plainly, with one reason. Then stop.",
+      "push": [
+        "The last tuner did it for $100."
+      ],
+      "secs": 10,
+      "model": [
+        "We're a long way apart. I'm at $180 a piano, because that's the going rate for a full tuning.",
+        "That's far from where I am. A full tuning is $180, which is what it takes to do it properly."
+      ],
+      "note": "After the number, count to five in your head. If steady work is worth something to you, that's a trade, and trades are day 25."
+    },
+    {
+      "id": "founder-24-r1",
+      "day": 24,
+      "type": "reply",
+      "ctx": "Tasting for a holiday party",
+      "setup": "You cater events. For 80 guests your price is $4,400, which is $55 a head with staff and rentals included. An office manager has just finished the tasting for her company's holiday party.",
+      "lines": [
+        {
+          "who": "Bianca",
+          "text": "That was delicious. So for 80 guests, what are we looking at?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Well, food costs are way up, and I pay two servers, and there's the van, so it comes to around $4,400, give or take.",
+          "tag": "Over-explains",
+          "why": "The price arrives last, wrapped in reasons that sound like an apology for it."
+        },
+        {
+          "text": "For 80 guests it's $4,400. That's $55 a head, with staff and rentals included.",
+          "tag": "Clear and calm",
+          "why": "The number, one reason, and then silence for her to think."
+        },
+        {
+          "text": "It depends on a lot of things. Somewhere in the four-to-five range, maybe? But we can totally work with your budget.",
+          "tag": "Vague",
+          "why": "No number to respond to, and an offer to drop it before anyone asked."
+        }
+      ],
+      "best": 1,
+      "principle": "Say the number, give one reason and stop, because the pause after a price belongs to the other person."
+    },
+    {
+      "id": "founder-24-p1",
+      "day": 24,
+      "type": "spot",
+      "ctx": "Meeting with a gift shop buyer",
+      "setup": "You make soy candles. Your wholesale price list, which the buyer has in front of her, says $11 a candle. She runs three gift shops.",
+      "lines": [
+        {
+          "who": "Gina",
+          "text": "They're lovely. We'd start you at $4 a candle, 300 candles across my three shops. Honestly, that's generous for a brand nobody's heard of, and you'd make it up on volume."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "extreme-anchor",
+      "checks": [
+        "fog",
+        "debt"
+      ],
+      "tell": "The opening number is far below your listed price, and it comes with a label, \"generous,\" in place of a reason.",
+      "why": "A first number pulls the later ones toward it, even when you know it's low.",
+      "move": "hold",
+      "line": "We're a long way apart. My wholesale price is $11, because that covers materials, labor and a small margin."
+    },
+    {
+      "id": "founder-25-s1",
+      "day": 25,
+      "type": "say",
+      "ctx": "Phone call · Thursday morning",
+      "setup": "You quoted a physical therapy clinic $2,400 to repaint its waiting room and hallway. Painting on a weekend, with the clinic empty, would save you a full day.",
+      "lines": [
+        {
+          "who": "Kendra",
+          "text": "We'd like to go ahead. Can you do it for $2,000?"
+        }
+      ],
+      "ask": "Trade, don't give. Use \"If you..., then I...\"",
+      "push": [
+        "Come on. $2,000 flat and we can sign today."
+      ],
+      "secs": 10,
+      "model": [
+        "If you can give me the building for a weekend, then I can do it for $2,200.",
+        "If you let me paint on a Saturday and Sunday with the clinic closed, then I can come down to $2,200."
+      ],
+      "note": "On the push, keep the trade: \"If the price changes, something else has to change too.\""
+    },
+    {
+      "id": "founder-25-r1",
+      "day": 25,
+      "type": "reply",
+      "ctx": "End of a client call",
+      "setup": "A climbing gym has just agreed to your quote of $900 for a two-minute brand video. As the call is ending, the owner adds one more thing.",
+      "lines": [
+        {
+          "who": "Travis",
+          "text": "Perfect. And you'll throw in ten short clips for social too, right? Since you'll have all the footage anyway."
+        }
+      ],
+      "options": [
+        {
+          "text": "I can add ten clips for $250. Or if you give me a testimonial on camera, then I'll include five.",
+          "tag": "Trades",
+          "why": "The extra gets a price or an exchange, and the tone stays friendly."
+        },
+        {
+          "text": "Uh, sure. I guess I'll have the footage anyway. I can cut a few clips together for you.",
+          "tag": "Gives in",
+          "why": "A day of editing was given away because refusing felt petty."
+        },
+        {
+          "text": "No. That's not what we agreed, and I don't do free extras for anyone.",
+          "tag": "Too blunt",
+          "why": "The answer is fair, but it shuts a door a trade would have kept open."
+        }
+      ],
+      "best": 0,
+      "principle": "An extra is worth something, so put a price on it or ask for something in return."
+    },
+    {
+      "id": "founder-25-p1",
+      "day": 25,
+      "type": "spot",
+      "ctx": "Call from a nonprofit",
+      "setup": "You own a small print shop. The director of a food pantry has asked you to print everything for its gala for free: programs, banners and signs.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I can't donate the whole job. It would take my press for most of a week."
+        },
+        {
+          "who": "Amara",
+          "text": "That makes sense, and thank you for saying it plainly. What about just the 200 programs, at your regular price?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "door-in-face",
+      "why": "She accepted your no and came back with a smaller order at full price. It's a new request, fairly made.",
+      "line": "Yes, 200 programs at the regular price works. I'll send the order form today."
+    },
+    {
+      "id": "founder-26-s1",
+      "day": 26,
+      "type": "say",
+      "ctx": "Neighborhood association meeting",
+      "setup": "You run a mobile bike repair van. You fix flats, brakes and gears in the customer's driveway, usually within an hour. The meeting's chair gives each local business one minute.",
+      "lines": [
+        {
+          "who": "Gloria",
+          "text": "You've got one minute. Tell us what you do and what you'd like from us."
+        }
+      ],
+      "ask": "Point first. Use a contrast, a list of three or a short story. End with an ask.",
+      "secs": 60,
+      "model": [
+        "I fix bikes in your driveway, so you don't have to haul them to a shop. A shop can take a week. I take an hour. Flats, brakes, gears: I do them while you watch. I'd like to set up at the community center one Saturday a month. Could I have five minutes on next month's agenda to work out the details?",
+        "I'm asking for one Saturday a month at the community center, to fix bikes. Here's why. Last month a dad on Oak Street told me three bikes had sat in his garage since fall. The shop was a week's wait and a car ride away. I fixed all three in his driveway in an hour. Could you put it on next month's agenda?"
+      ],
+      "note": "Both versions run under 70 words, which leaves room to slow down. Use a story that really happened."
+    },
+    {
+      "id": "founder-26-r1",
+      "day": 26,
+      "type": "reply",
+      "ctx": "Small-business mixer at a bank",
+      "setup": "You run a linen service for massage studios: pickup, washing and delivery every week. You want two studios to try it for a month. At a mixer, a studio owner turns to you.",
+      "lines": [
+        {
+          "who": "Simone",
+          "text": "So what does your company do?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Well, I used to work in hotels, and my sister is a massage therapist, and I noticed how much laundry she did, so, long story short, it's a laundry thing.",
+          "tag": "Buries the point",
+          "why": "Thirty words in, she still doesn't know what you do or want."
+        },
+        {
+          "text": "We're a wellness-focused textile logistics platform reimagining back-of-house operations. It's kind of hard to explain, but it's really taking off.",
+          "tag": "Vague",
+          "why": "Big words, no picture, and nothing she could repeat to someone else."
+        },
+        {
+          "text": "We wash and deliver sheets for massage studios, so therapists do massage, not laundry. I want two studios to try it for a month. Interested?",
+          "tag": "Point first",
+          "why": "What you do, a contrast she'll remember, and one specific ask."
+        }
+      ],
+      "best": 2,
+      "principle": "Say what you do and for whom in the first sentence, then ask for one specific thing."
+    },
+    {
+      "id": "founder-26-p1",
+      "day": 26,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft of your pitch",
+      "setup": "You are writing a one-minute pitch for your invoicing app for freelancers. One tester saved ten hours in a month. The rest report one or two. An accountant friend said it \"looks nice.\"",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Freelancers save up to ten hours a month with our app, and accountants recommend it. Want to try it free? There's no obligation."
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "true",
+        "open"
+      ],
+      "tell": "\"Up to ten hours\" is one tester's best month, and \"accountants recommend it\" is one friend's kind remark.",
+      "why": "It may win a signup. The first month of real use shows the gap, and the trust goes with it.",
+      "line": "Our testers save one to two hours a month on invoicing, and one saved ten. Would you try it free for a month?"
+    },
+    {
+      "id": "founder-27-s1",
+      "day": 27,
+      "type": "say",
+      "ctx": "Call with a property manager",
+      "setup": "You built a tool for tracking repair requests and have interviewed ten property managers. One of them, who manages 40 units, said she'd like to see it. You call to propose a pilot.",
+      "lines": [
+        {
+          "who": "Layla",
+          "text": "Good to hear from you. So what's the next step with that tool of yours?"
+        }
+      ],
+      "ask": "Ask for a paid pilot: price, scope, end date. Then ask who decides.",
+      "push": [
+        "Let's just try it informally and see how it goes. We can sort out money later."
+      ],
+      "secs": 60,
+      "model": [
+        "I'd like to run a paid pilot with you. Eight weeks, your 40 units, $400, starting on the 1st. At the end you decide whether to keep it, with no obligation. What would you need to see in those eight weeks to call it a success? And is the decision yours, or does the owner sign off? If it's a yes, I'll send a one-page agreement today.",
+        "The next step I'd suggest is a small paid pilot: $400 for eight weeks on your 40 units, ending on the 30th. Three things would be in it: setup, training for your staff, and a weekly check-in. Who besides you would need to agree, and what would they want to see? I can send the terms this afternoon."
+      ],
+      "note": "If she says \"let's see how it goes\": \"I'd rather keep it small and paid. What would make $400 a no for you?\""
+    },
+    {
+      "id": "founder-27-r1",
+      "day": 27,
+      "type": "reply",
+      "ctx": "Shop counter, Saturday morning",
+      "setup": "You make jarred pickles and sell them at markets. You want a specialty food shop to carry them. The owner has tasted three kinds and likes them. No other shop has asked yet.",
+      "lines": [
+        {
+          "who": "Steve",
+          "text": "These are great. Tell you what, leave a few jars with me and we'll see how it goes."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thanks! I'll leave a case. No rush on anything. Just let me know whenever you've had a chance to think.",
+          "tag": "Gives in",
+          "why": "No price, no date and no way to tell whether it worked."
+        },
+        {
+          "text": "Glad you like them. Let's make it a four-week trial: 24 jars at wholesale. How many would need to sell for you to reorder?",
+          "tag": "Asks first",
+          "why": "A price, an end date and a question about what success means to him."
+        },
+        {
+          "text": "I'd need a real order now. Two other shops want these, and I can't hold stock for you.",
+          "tag": "Pressures",
+          "why": "The other shops are made up, and a bluff puts his trust at risk."
+        }
+      ],
+      "best": 1,
+      "principle": "A warm \"we'll see\" becomes a plan when you add a price, an end date and what success looks like."
+    },
+    {
+      "id": "founder-27-p1",
+      "day": 27,
+      "type": "spot",
+      "ctx": "First call with a company",
+      "setup": "You teach one-hour first-aid workshops and charge $600 a session. The HR manager of a company with six offices calls after seeing your website.",
+      "lines": [
+        {
+          "who": "Keisha",
+          "text": "We'd love to run one session as a pilot. If people like it, we'd roll it out to all six offices."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "dangling-carrot",
+      "why": "You can't tell whether the pilot is paid, or whether the rollout has a budget, a decider and a date.",
+      "innocent": "She expects to pay for the pilot, and a rollout decision with a budget and a date is waiting behind it.",
+      "other": "The pilot is meant to be free, and the rollout has no owner, budget or date.",
+      "move": "ask",
+      "line": "I'm interested. A pilot session is $600. Who decides on the rollout, what would they need to see, and by when?"
+    }
+  ],
+  "missions": {
+    "1": "Count every request that reaches you today, and write one sentence about a problem you'd like to solve for people.",
+    "2": "The next time someone asks you for a quick price or quote, say, \"I'll send you a number tomorrow.\"",
+    "3": "Ask a shop owner or someone self-employed how business is this month, and learn one thing about them.",
+    "4": "Decline one free tool, sales call or webinar that isn't helping your business, in one sentence.",
+    "5": "When a cold caller or sales rep pushes after your no, repeat it once in the same words, then end the call.",
+    "6": "Follow up on one business conversation that went cold, with one line and one question.",
+    "7": "Ask someone self-employed how they got their first client, then ask two follow-up questions.",
+    "8": "Pick one person who might have the problem you want to solve, and ask them for ten minutes in the next few days, with the ask in your first sentence.",
+    "9": "Write \"I help [who] do [what], so that [result],\" say it to one person and have them say it back.",
+    "10": "Ask one possible customer, \"What would stop you from paying for this?\" and listen without arguing.",
+    "11": "Hold the ten-minute chat you asked for on day 8, and play their answers back before you say anything about your idea.",
+    "12": "Say one thing, even a question, at a local or online meetup for business owners.",
+    "13": "Ask a past client or colleague for a two-sentence testimonial about one piece of your work.",
+    "14": "Thank someone who helped with your business idea, and tell them what you did with their help.",
+    "15": "Run the five checks on your own offer: is there a false clock, a vague promise or a hidden cost?",
+    "16": "Write the true reason for any deadline in your own offer, or remove the deadline.",
+    "17": "Write a one-line scope for your next job: \"This includes A and B. C is extra.\"",
+    "18": "Ask a supplier, an agency or a tool seller for the typical result, not the best one.",
+    "19": "Send one client a recap of your last conversation: what was decided, who does what, and by when.",
+    "20": "Tell someone close to you what the business costs you in time, and ask what they need from you.",
+    "21": "Thank one supplier, client or mentor who has been straight with you, and say what they did.",
+    "22": "Ask one person for an introduction to someone who has the problem you want to solve, and make a no easy.",
+    "23": "Ask one possible customer about the last time they had the problem, without pitching, and check your employer's rules on outside work before you use work time, tools or contacts.",
+    "24": "Write down your price, your floor and one reason, then say the price aloud ten times and stop talking each time.",
+    "25": "Offer one prospect two packages at two prices in place of a discount.",
+    "26": "Give your sixty-second pitch to one possible customer and ask them to say it back.",
+    "27": "Ask one person from your customer conversations for a paid pilot, with a price, a scope and an end date.",
+    "28": "Tell one person what you're building next and when to ask you about it, and book a free session with a volunteer business mentor (see Resources in the Library)."
+  },
+  "roleplays": [
+    {
+      "id": "founder-rp1",
+      "title": "The free gig for a friend",
+      "fromDay": 5,
+      "scene": "A phone call on a weeknight. An old friend is opening a dog-grooming shop next month.",
+      "them": "Tara, a warm, excited friend who is short on cash",
+      "want": "wants you to DJ her shop's opening party for free, or close to it",
+      "you": "You DJ weddings and parties on weekends and have decided not to play unpaid gigs. You'd gladly send a quote at your normal rate.",
+      "pushes": [
+        "\"it's only three hours\"",
+        "a compliment about your work",
+        "a reminder of how long you've been friends",
+        "\"think of the exposure\""
+      ],
+      "yield": "you repeat your answer calmly in nearly the same words, or offer your normal quote or a shorter paid set",
+      "checks": [
+        "Did I say no in the first sentence?",
+        "Did I add new reasons when she pushed?",
+        "Did I apologize more than once?"
+      ]
+    },
+    {
+      "id": "founder-rp2",
+      "title": "The date you agreed to too fast",
+      "fromDay": 6,
+      "scene": "You call a customer the morning after a site visit. Yesterday you said yes on the spot.",
+      "them": "Derek, the friendly, busy owner of a new coworking space",
+      "want": "wants the lobby plant wall installed in one week, as you agreed yesterday",
+      "you": "You design and install indoor plant walls. The job needs three weeks. You are going back to change your answer and to say what you can do by his opening.",
+      "pushes": [
+        "surprise",
+        "\"but you said yes\"",
+        "his opening date and the open house he has announced",
+        "a hint that he could call someone else"
+      ],
+      "yield": "you state the new date plainly and offer one thing you can finish by the old one",
+      "checks": [
+        "Did I go back plainly, without a long apology?",
+        "Did I say what I can do?",
+        "Did I give one clear new answer?"
+      ]
+    },
+    {
+      "id": "founder-rp3",
+      "title": "The careful garden center owner",
+      "fromDay": 10,
+      "scene": "A fifteen-minute meeting in the back office of a garden center.",
+      "them": "Fatima, the polite owner of two garden centers, who is not convinced",
+      "want": "wants to know why she should try your tool-sharpening day, and asks about cost, what could go wrong, and why now",
+      "you": "You sharpen garden tools and want to run a monthly drop-off day at her stores. Give your idea in about a minute, and name the obvious worry before she does.",
+      "pushes": [
+        "a question about cost or effort",
+        "\"what could go wrong?\"",
+        "\"why now?\"",
+        "polite silence instead of praise"
+      ],
+      "yield": "you answer each question with one reason and one fact, and you have named the main objection yourself",
+      "checks": [
+        "Was my ask in the first sentence?",
+        "Did I name the strongest objection and answer it?",
+        "Did I end with a clear next step?"
+      ]
+    },
+    {
+      "id": "founder-rp4",
+      "title": "The co-founder who answers for you",
+      "fromDay": 13,
+      "scene": "A video call with a possible customer. You built the reporting feature they are asking about.",
+      "them": "Chris, your energetic co-founder, who handles sales",
+      "want": "wants to keep the call moving, and tends to answer questions about the part you built",
+      "you": "You want to finish your points and state plainly which part is yours, while crediting Chris for what he did.",
+      "pushes": [
+        "cutting in mid-sentence",
+        "\"what we mean is...\"",
+        "saying \"I\" or \"we\" about your work",
+        "moving on to the next topic"
+      ],
+      "yield": "you take the floor back once in an even tone and state your part plainly",
+      "checks": [
+        "Did I finish my sentence after being cut off?",
+        "Did I state my part plainly?",
+        "Did I credit Chris by name for something true?"
+      ]
+    },
+    {
+      "id": "founder-rp5",
+      "title": "The used machine with a clock on it",
+      "fromDay": 16,
+      "scene": "A phone call from a restaurant equipment dealer, the day after you looked at a used soft-serve machine.",
+      "them": "Riley, a friendly sales rep with a showroom to clear",
+      "want": "wants a $500 deposit on the machine before the end of the call",
+      "you": "You are starting an ice cream stand. You like the machine, but nobody has tested it for you. You want to know what's driving the date and to decide tomorrow.",
+      "pushes": [
+        "\"another buyer is coming at four\"",
+        "\"the price goes up Monday\"",
+        "\"I can't hold it without a deposit\"",
+        "\"you won't find another one like this\""
+      ],
+      "yield": "you ask what happens at the deadline and say calmly what you'll do if it can't wait",
+      "checks": [
+        "Did I ask what's driving the date?",
+        "Did I say what I'll do if it can't wait?",
+        "Did I stay curious instead of accusing?"
+      ]
+    },
+    {
+      "id": "founder-rp6",
+      "title": "The client who wants a lower rate",
+      "fromDay": 25,
+      "scene": "A call to renew a yearly contract. You have maintained their mowers and trucks for a year.",
+      "them": "Jordan, the practical owner of a landscaping company",
+      "want": "wants your monthly maintenance plan for $300, down from the $400 you quoted",
+      "you": "Your floor is $350. You can trade on payment timing, contract length or the number of visits, but you won't simply drop the price.",
+      "pushes": [
+        "\"another shop quoted less\"",
+        "\"we're a small business too\"",
+        "asking for an extra visit at no charge",
+        "\"let's split the difference\""
+      ],
+      "yield": "you offer a trade with \"If you..., then I...\" that they could live with, or two packages at two prices",
+      "checks": [
+        "Did I trade instead of giving?",
+        "Did I say my number plainly?",
+        "Did I keep a friendly tone?"
+      ]
+    },
+    {
+      "id": "founder-rp7",
+      "title": "Asking for the first paid pilot",
+      "fromDay": 27,
+      "scene": "A twenty-minute call you asked for, after two earlier conversations about their delivery routes.",
+      "them": "Alex, an operations manager at a company with 30 delivery vans, who likes your idea and tends to stay vague",
+      "want": "wants to \"stay in touch\" and maybe try your route-planning tool for free sometime",
+      "you": "You are asking for a paid pilot with a price, a scope and an end date, and for what they would need to see.",
+      "pushes": [
+        "\"let's see how it goes\"",
+        "\"budgets are tight this year\"",
+        "\"it's not really my call\"",
+        "an offer to try it for free first"
+      ],
+      "yield": "you ask for specific criteria, a date or who decides, and then they give a specific answer",
+      "checks": [
+        "Did I leave with criteria, a date or the name of who decides?",
+        "Did I let a vague answer go by?",
+        "Did I end with a next step?"
+      ]
+    }
+  ]
+}

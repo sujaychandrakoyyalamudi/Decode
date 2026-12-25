@@ -1,0 +1,2171 @@
+{
+  "id": "personal",
+  "name": "Home & Relationships",
+  "items": [
+    {
+      "id": "personal-02-s1",
+      "day": 2,
+      "type": "say",
+      "ctx": "Phone call · Tuesday night",
+      "setup": "A friend calls while you are making dinner. You enjoy going to games with her, and you haven't looked at next year's budget yet.",
+      "lines": [
+        {
+          "who": "Sara",
+          "text": "I'm renewing my season tickets, and the seat next to mine is open. Want to split the pair? It's about $650 each."
+        }
+      ],
+      "ask": "Buy time. Say when you will answer.",
+      "push": [
+        "Any chance you could tell me tonight? The renewal page is open right now."
+      ],
+      "secs": 10,
+      "model": [
+        "That sounds fun. Let me look at my budget and tell you by Thursday night.",
+        "I'd like to think about it. You'll have my answer Thursday by eight."
+      ],
+      "note": "If she pushes, say the time again: \"I get it. You'll have my answer Thursday.\""
+    },
+    {
+      "id": "personal-02-r1",
+      "day": 2,
+      "type": "reply",
+      "ctx": "Phone call with your mother",
+      "setup": "Your mother calls on Sunday afternoon. You aren't sure what you have on the weekend of the 14th.",
+      "lines": [
+        {
+          "who": "Mom",
+          "text": "Your aunt and uncle are driving up the weekend of the 14th. You'll come for both days, won't you? I'm writing the shopping list now."
+        }
+      ],
+      "options": [
+        {
+          "text": "Of course. We'll be there both days. Put us down for everything.",
+          "tag": "Gives in",
+          "why": "You agreed before you looked at the weekend, so changing it later will cost more."
+        },
+        {
+          "text": "I'd love to see them. Let me check that weekend and call you back by noon tomorrow.",
+          "tag": "Buys time",
+          "why": "Warm and clear, and it tells her exactly when she will know."
+        },
+        {
+          "text": "Oh, um, maybe? We might have a thing that weekend. I'd have to see. Possibly one of the days.",
+          "tag": "Vague",
+          "why": "No answer and no time for one, so she plans around a guess."
+        }
+      ],
+      "best": 1,
+      "principle": "A pause with a time in it is an answer she can plan around. A maybe isn't."
+    },
+    {
+      "id": "personal-02-p1",
+      "day": 2,
+      "type": "spot",
+      "ctx": "Front door · 8:05 am",
+      "setup": "You have your coat on and you're leaving for work. Your roommate comes out of the kitchen.",
+      "lines": [
+        {
+          "who": "Kofi",
+          "text": "Real quick before you go. My cousin needs a place for a few weeks, so he'll take our couch. I'm telling him yes today. You're good with that, right?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "ambush-ask",
+      "checks": [
+        "speed",
+        "fog"
+      ],
+      "tell": "A weeks-long houseguest comes up as you walk out, with a yes wanted today and \"a few weeks\" left open.",
+      "why": "You're caught on your way out, so stopping to think feels rude. He may simply have just heard from his cousin.",
+      "move": "pause",
+      "line": "I can't answer that on my way out. Let's talk tonight at seven, and I'll give you my answer then."
+    },
+    {
+      "id": "personal-03-s1",
+      "day": 3,
+      "type": "say",
+      "ctx": "Phone call · Thursday evening",
+      "setup": "Your father calls for the third time this week. He lives on his own, twenty minutes away.",
+      "lines": [
+        {
+          "who": "Dad",
+          "text": "The remote's acting up again. I had it working on Tuesday, and now it's stuck on the wrong input."
+        },
+        {
+          "who": "Dad",
+          "text": "Anyway. Are you around Sunday? I picked up those rolls you like."
+        }
+      ],
+      "ask": "Say in one sentence what he's trying to get done. Then ask one real question.",
+      "secs": 15,
+      "model": [
+        "I think he wants company on Sunday more than a working remote. Dad, what would you like to do while I'm there?",
+        "He's looking for a reason to see me. How have the evenings been this week, Dad?"
+      ],
+      "note": "Your guess can be wrong. The question is how you find out."
+    },
+    {
+      "id": "personal-03-r1",
+      "day": 3,
+      "type": "reply",
+      "ctx": "Dinner at your in-laws'",
+      "setup": "You're at your in-laws' table. You never quite know what to say to your father-in-law. He turns to you.",
+      "lines": [
+        {
+          "who": "Ray",
+          "text": "Well, I finally sold the boat last month. Thirty years I had that thing."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thirty years. How did it feel to watch it go?",
+          "tag": "Asks first",
+          "why": "One real question about him, and your attention is off yourself."
+        },
+        {
+          "text": "Oh, nice. I'm not really a boat person. I get seasick just looking at one.",
+          "tag": "Dodges",
+          "why": "It turns his news into a story about you."
+        },
+        {
+          "text": "Smart. Boats are money pits. You should put that cash somewhere safer now.",
+          "tag": "Pitches too soon",
+          "why": "Advice arrives before you know how he feels about it."
+        }
+      ],
+      "best": 0,
+      "principle": "When you don't know what to say, ask about the thing they just told you."
+    },
+    {
+      "id": "personal-03-p1",
+      "day": 3,
+      "type": "spot",
+      "ctx": "Your sister's front door",
+      "setup": "Your sister cooked dinner for the family at her place. You had a work deadline and kept your laptop open at the table. You are at the door, leaving.",
+      "lines": [
+        {
+          "who": "Priya",
+          "text": "Before you go. I spent two days on that dinner, and you were on your laptop for most of it. That stung. Not tonight, it's late. Can we talk tomorrow?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "ambush-ask",
+      "why": "The moment is awkward, but nothing is demanded on the spot. She names what happened and offers a time. That's honesty, so listen.",
+      "line": "You're right, and I'm sorry about the laptop. Yes, let's talk tomorrow. I'll call you at ten."
+    },
+    {
+      "id": "personal-04-s1",
+      "day": 4,
+      "type": "say",
+      "ctx": "Sunday lunch · your aunt's house",
+      "setup": "Your aunt is clearing out her house. Your apartment is small and already full.",
+      "lines": [
+        {
+          "who": "Aunt Ruth",
+          "text": "I'm giving you Grandpa's recliner. It's a good chair. I'll have your cousin drop it off on Saturday."
+        }
+      ],
+      "ask": "Say no in one sentence. A true reason or none.",
+      "secs": 8,
+      "model": [
+        "Thank you, Aunt Ruth, but I don't have room for it.",
+        "That's kind of you, and I'm going to say no to the recliner."
+      ],
+      "note": "No second sorry, and no story about a bad back you don't have."
+    },
+    {
+      "id": "personal-04-r1",
+      "day": 4,
+      "type": "reply",
+      "ctx": "Text from a friend",
+      "setup": "Your friend is moving for the third time this year. You helped with the first two. You have decided to keep this Saturday for yourself.",
+      "lines": [
+        {
+          "who": "Andre",
+          "text": "Moving day is Saturday! Can I count on you again? Pizza's on me."
+        }
+      ],
+      "options": [
+        {
+          "text": "Ah, I think my cousin might be in town that day. Let me see what happens.",
+          "tag": "Invents an excuse",
+          "why": "Now you have a story to keep straight, and he may ask again on Friday."
+        },
+        {
+          "text": "I'm so sorry. I feel terrible, I really do. It's been such a month. Sorry.",
+          "tag": "Apologizes",
+          "why": "Three apologies, and he still doesn't know whether you're coming."
+        },
+        {
+          "text": "I'm sitting this one out, Andre, and I hope the move goes smoothly.",
+          "tag": "Clear and calm",
+          "why": "One true sentence. He knows today and can ask someone else."
+        }
+      ],
+      "best": 2,
+      "principle": "A short, true no is kinder than an excuse, because it lets the other person plan."
+    },
+    {
+      "id": "personal-04-p1",
+      "day": 4,
+      "type": "spot",
+      "ctx": "Sibling group chat",
+      "setup": "You have collected everyone's share for your parents' holiday gift the last two years. This year's gift has just come up.",
+      "lines": [
+        {
+          "who": "Hannah",
+          "text": "Okay, gift time. Nobody chases us for money like you do, and Mom and Dad love what you pick. You're the organized one, so it's yours again. The rest of us would just mess it up."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "praise-and-dump",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "Praise is the only reason given, and the job is handed to you for a third year without a question.",
+      "why": "Turning it down feels like handing the compliment back. She may mean every word of it.",
+      "move": "trade",
+      "line": "Thanks. I've done it two years, so let's rotate. I'll send my list to whoever takes it this year."
+    },
+    {
+      "id": "personal-05-s1",
+      "day": 5,
+      "type": "say",
+      "ctx": "Your parents' kitchen · Sunday",
+      "setup": "You're visiting your parents for the weekend. On Friday you said you would leave Sunday at two. It is Sunday morning.",
+      "lines": [
+        {
+          "who": "Dad",
+          "text": "Stay till Monday. Your mother already made up the room again. What's one more night?"
+        }
+      ],
+      "ask": "Keep your answer. Nearly the same words, nothing new added.",
+      "push": [
+        "We hardly ever see you.",
+        "The traffic's better on Monday anyway."
+      ],
+      "secs": 10,
+      "model": [
+        "I love being here, Dad, and I'm still leaving at two.",
+        "I hear you. I'm still heading out at two today."
+      ],
+      "note": "Warm, and the same each time. You can add: \"Let's pick the next visit before I go.\""
+    },
+    {
+      "id": "personal-05-r1",
+      "day": 5,
+      "type": "reply",
+      "ctx": "Phone call · after your no",
+      "setup": "Last week you told a friend you can't join her 40th-birthday trip, which costs about $1,200. You said you'll be at the dinner in town. She calls.",
+      "lines": [
+        {
+          "who": "Kate",
+          "text": "It won't be the same without you. You only turn forty once. Just come."
+        }
+      ],
+      "options": [
+        {
+          "text": "I hear you, and I'm still not coming on the trip. See you at the dinner.",
+          "tag": "Holds",
+          "why": "The answer hasn't changed, nothing new is added, and the friendship stays in the sentence."
+        },
+        {
+          "text": "Okay, okay, you win. I'll put it on a card and figure the rest out later.",
+          "tag": "Caves on the push",
+          "why": "One push moved you, and the $1,200 problem is still yours."
+        },
+        {
+          "text": "It's $1,200, plus two days off work, plus my car needs brakes, plus flights are awful right now.",
+          "tag": "Over-explains",
+          "why": "Four reasons give her four things to solve for you."
+        }
+      ],
+      "best": 0,
+      "principle": "Repeat the answer and add warmth, not reasons."
+    },
+    {
+      "id": "personal-05-p1",
+      "day": 5,
+      "type": "spot",
+      "ctx": "Living room · Saturday morning",
+      "setup": "Last week your partner asked about signing up for a Thursday dance class together. You said, \"We'll see.\" You haven't brought it up since.",
+      "lines": [
+        {
+          "who": "Jamie",
+          "text": "One more time about the dance class, and then I'll let it go. When you said \"we'll see,\" I felt brushed off. Could I get a yes or a no?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "wear-down",
+      "why": "It follows a non-answer, once. The feeling is stated plainly, a no is welcome, and it ends there. That's honesty, so listen.",
+      "line": "You're right, \"we'll see\" wasn't an answer. The truth is I'm nervous about dancing. Let's try the first class."
+    },
+    {
+      "id": "personal-06-s1",
+      "day": 6,
+      "type": "say",
+      "ctx": "Text from your cousin",
+      "setup": "At Sunday dinner you told your cousin you'd bake the cake for her daughter's graduation party. Sixty people are coming. It is Tuesday, and you know you can't.",
+      "lines": [
+        {
+          "who": "Rosa",
+          "text": "So excited about the cake! Could you do lemon, with the school colors on top?"
+        }
+      ],
+      "ask": "Reopen it. Say what you can do.",
+      "secs": 12,
+      "model": [
+        "I've thought about it since Sunday, and I can't make the cake. I can bring four dozen cupcakes.",
+        "I said yes too fast on Sunday. A cake for sixty is more than I can do. I can cover the cupcakes."
+      ],
+      "note": "Go back early. Two days' notice is a kindness. Two hours' notice is a problem."
+    },
+    {
+      "id": "personal-06-r1",
+      "day": 6,
+      "type": "reply",
+      "ctx": "Text from your sister-in-law",
+      "setup": "At your nephew's birthday you agreed to coach his soccer team this fall. Since then you have looked at your work schedule. The season runs twelve weeks.",
+      "lines": [
+        {
+          "who": "Nora",
+          "text": "Schedule attached, Coach! First practice is Tuesday at five. The kids are thrilled."
+        }
+      ],
+      "options": [
+        {
+          "text": "Twelve weeks is a lot, huh? I wonder if one of the other parents would enjoy it more.",
+          "tag": "Hints",
+          "why": "She can't tell whether you're in or out, so nothing changes."
+        },
+        {
+          "text": "I said yes too fast at the party. I can't coach the season. I can run the first two Saturday clinics.",
+          "tag": "Reopens",
+          "why": "Plain and early, and it comes with something you can do."
+        },
+        {
+          "text": "Bad news. Work just told me I'm traveling every Tuesday this fall. So sorry!",
+          "tag": "Invents an excuse",
+          "why": "It isn't true, and she may offer to move practice to Wednesday."
+        }
+      ],
+      "best": 1,
+      "principle": "A changed answer lands best early, in plain words, with what you can still do."
+    },
+    {
+      "id": "personal-06-p1",
+      "day": 6,
+      "type": "spot",
+      "ctx": "Text from your brother",
+      "setup": "Your mother flies out on Thursday at seven in the morning. You haven't been asked about driving her to the airport.",
+      "lines": [
+        {
+          "who": "Luis",
+          "text": "Airport's sorted! I told Mom you'd take her Thursday at five, since you live closer and you're up early anyway. She's so relieved. You're a star."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "assumed-yes",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "You were never asked. The plan reaches you with your yes already in it, and Mom is counting on it.",
+      "why": "Saying you never agreed now feels like letting Mom down. He was likely just trying to get it settled.",
+      "move": "trade",
+      "line": "I wasn't asked, so let's sort it out now. I'll take her Thursday if you pick her up when she's back."
+    },
+    {
+      "id": "personal-07-s1",
+      "day": 7,
+      "type": "say",
+      "ctx": "Backyard barbecue · Saturday",
+      "setup": "An old friend takes you aside by the grill. You have known him for fifteen years.",
+      "lines": [
+        {
+          "who": "Diego",
+          "text": "I'm starting a food truck. I'm asking a few close friends to put in $2,000 each. Are you in?"
+        }
+      ],
+      "ask": "Pick one move and use it: pause, ask, no, hold or reopen.",
+      "secs": 12,
+      "model": [
+        "Tell me more about that. What does the $2,000 pay for, and what happens if it doesn't work out?",
+        "I don't decide money on the spot. I'll call you Sunday with an answer. And I'm glad you asked me."
+      ],
+      "note": "Either move works here. What matters is that your first sentence carries it."
+    },
+    {
+      "id": "personal-07-s2",
+      "day": 7,
+      "type": "say",
+      "ctx": "Text from your cousin",
+      "setup": "At lunch today you told your cousin you'd proofread his thesis. You pictured ten pages. You have a full week at work.",
+      "lines": [
+        {
+          "who": "Dev",
+          "text": "Sending it now! Forty pages, and it's due Monday morning. You're a lifesaver."
+        }
+      ],
+      "ask": "Pick one move and use it. Put it in the first sentence.",
+      "secs": 12,
+      "model": [
+        "I said yes too fast at lunch. I can't read forty pages by Monday. I can do the introduction.",
+        "Forty pages by Monday doesn't work for me. I can read ten. Which ten matter most?"
+      ],
+      "note": "Reopening the same day costs the least. Tonight he can still find another reader."
+    },
+    {
+      "id": "personal-07-r1",
+      "day": 7,
+      "type": "reply",
+      "ctx": "Phone call from your sister",
+      "setup": "Your sister calls on a weeknight. She sounds excited.",
+      "lines": [
+        {
+          "who": "Tessa",
+          "text": "I need to ask you something, and I need you to say yes before I tell you what it is."
+        }
+      ],
+      "options": [
+        {
+          "text": "Ha. Okay, fine, yes. So what did I just agree to?",
+          "tag": "Gives in",
+          "why": "A yes to an unknown ask is hard to take back once you hear it."
+        },
+        {
+          "text": "No. Whatever it is, the answer is no. I know exactly how these things go with you.",
+          "tag": "Too blunt",
+          "why": "It refuses something you haven't heard, and it stings."
+        },
+        {
+          "text": "I can't say yes to a mystery. Tell me more, and you'll get a real answer.",
+          "tag": "Asks first",
+          "why": "It keeps the mood light and gets the facts before the answer."
+        }
+      ],
+      "best": 2,
+      "principle": "When you don't know what's being asked, the right move is a question."
+    },
+    {
+      "id": "personal-07-p1",
+      "day": 7,
+      "type": "spot",
+      "ctx": "Text from a friend",
+      "setup": "A friend with two small children texts you on Monday.",
+      "lines": [
+        {
+          "who": "Leah",
+          "text": "You're so good with my kids. They ask about you all the time. What are you doing Friday night?"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "flattery-ask",
+      "why": "You can't tell from the words whether Friday is an invitation or a request to babysit.",
+      "innocent": "She's inviting you over for dinner, and the kids really do ask about you.",
+      "other": "She needs a sitter, and the praise and the open question come before the ask.",
+      "move": "ask",
+      "line": "That's sweet, I like them too. Tell me more about Friday. What do you have in mind?"
+    },
+    {
+      "id": "personal-08-s1",
+      "day": 8,
+      "type": "say",
+      "ctx": "Apartment hallway · evening",
+      "setup": "The internet bill comes out of your account. Your roommate hasn't paid his half, $35 a month, since March. It is now June. You asked for a minute to talk.",
+      "lines": [
+        {
+          "who": "Wei",
+          "text": "Sure, what's up?"
+        }
+      ],
+      "ask": "Put the ask in your first sentence. End with a next step.",
+      "secs": 20,
+      "model": [
+        "Could you send me your half of the internet, $105 for March through May, by Friday? I'll text you the bills tonight.",
+        "I'm asking for $105 by Friday. It's your half of the internet since March. Can you send it this week?"
+      ],
+      "note": "No \"so, um, I was wondering.\" The number and the date go first."
+    },
+    {
+      "id": "personal-08-r1",
+      "day": 8,
+      "type": "reply",
+      "ctx": "Phone call · he picks up",
+      "setup": "A friend borrowed your two folding tables in May. You are hosting twelve people on Saturday and need them back.",
+      "lines": [
+        {
+          "who": "Carlos",
+          "text": "Hey! Good to hear from you. What's going on?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Not much! So, funny thing, I was in the garage, and I'm having people over, and I was counting chairs and, well, do you remember back in May...",
+          "tag": "Buries the point",
+          "why": "Almost thirty words, and he still doesn't know what you need."
+        },
+        {
+          "text": "Could I get my folding tables back by Friday? I'm hosting twelve on Saturday. I can pick them up after work.",
+          "tag": "Point first",
+          "why": "The ask, the date, the reason and the next step, in ten seconds."
+        },
+        {
+          "text": "Oh, you know. Hosting twelve this weekend. I have no idea where I'll put everybody, ha.",
+          "tag": "Hints",
+          "why": "He would have to guess that this is about the tables."
+        }
+      ],
+      "best": 1,
+      "principle": "Say what you need and by when in the first sentence. The story can follow."
+    },
+    {
+      "id": "personal-08-p1",
+      "day": 8,
+      "type": "spot",
+      "ctx": "Phone call with your brother",
+      "setup": "Your mother's roof needs a $6,000 repair. You asked your brother how much he can put in.",
+      "lines": [
+        {
+          "who": "Marcus",
+          "text": "I just can't give you a number right now. My bonus letter comes on the 1st, and I'll call you that night with a real figure."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "strategic-vagueness",
+      "why": "He doesn't know yet and says so. He names the day he will know and promises a number then.",
+      "line": "That works. I'll hold off on booking the roofer until I hear from you on the 1st."
+    },
+    {
+      "id": "personal-09-s1",
+      "day": 9,
+      "type": "say",
+      "ctx": "Family group chat · June",
+      "setup": "Your family holds a cookout every Fourth of July, and everyone brings a dish. Last year nobody coordinated, and you ended up with six potato salads and no drinks.",
+      "lines": [
+        {
+          "who": "Ben",
+          "text": "Okay, what are we doing about food for the Fourth? Last year was a mess."
+        }
+      ],
+      "ask": "Suggest one thing. One reason they care about, one fact.",
+      "secs": 15,
+      "model": [
+        "I'd suggest one sign-up list, because then nobody has to guess what to bring. Last year we had six potato salads and no drinks.",
+        "Let's put the dishes on one shared list, so the table has everything. It would have caught last year's six potato salads."
+      ],
+      "note": "One reason is enough. A second and a third give people something to pick at."
+    },
+    {
+      "id": "personal-09-r1",
+      "day": 9,
+      "type": "reply",
+      "ctx": "Friend group chat",
+      "setup": "Ten friends are picking a place for a farewell dinner for Renee, who is moving away. Jamal is organizing, and he has said he doesn't want to chase deposits.",
+      "lines": [
+        {
+          "who": "Jamal",
+          "text": "Okay, where are we going? I need ideas by tonight."
+        }
+      ],
+      "options": [
+        {
+          "text": "The Thai place on Elm is cheaper, closer, has parking, does vegan, and the other place was loud and slow last time.",
+          "tag": "Over-explains",
+          "why": "Six reasons, and none is the one Jamal said he cares about."
+        },
+        {
+          "text": "I don't know, maybe the Thai place on Elm? But whatever people want is fine with me, really.",
+          "tag": "Vague",
+          "why": "A suggestion with no reason is easy to scroll past."
+        },
+        {
+          "text": "I'd suggest the Thai place on Elm, because they seat ten with no deposit. We did Hector's graduation dinner there that way.",
+          "tag": "Clear and calm",
+          "why": "One reason that matters to the organizer, and one example."
+        }
+      ],
+      "best": 2,
+      "principle": "Pick the one reason your listener cares about, and back it with one example."
+    },
+    {
+      "id": "personal-09-p1",
+      "day": 9,
+      "type": "spot",
+      "ctx": "Coffee with a friend",
+      "setup": "A friend from college has started selling a line of protein shakes. He wants you to join his team. The starter kit costs $400.",
+      "lines": [
+        {
+          "who": "Tom",
+          "text": "My sponsor made $4,000 last month, working from her couch. You'd be great at this. No pressure, but I can get you signed up tonight, before the kit price changes."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "cherry-picked",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "One person's single month stands in for what you could expect. The typical result is missing.",
+      "why": "One big figure looks like evidence, and it's awkward to ask for the average. He may believe in it completely.",
+      "move": "ask",
+      "line": "Good for her. What does a typical person on your team make in six months, after paying for the kit?"
+    },
+    {
+      "id": "personal-10-s1",
+      "day": 10,
+      "type": "say",
+      "ctx": "Kitchen table · Saturday morning",
+      "setup": "You want to turn the guest room into an office. Your partner's parents stay in that room twice a year, and your partner cares about that.",
+      "lines": [
+        {
+          "who": "Alex",
+          "text": "You said you had an idea about the guest room?"
+        }
+      ],
+      "ask": "Name the strongest objection yourself, then answer it.",
+      "secs": 15,
+      "model": [
+        "I'd like to make it an office. The obvious worry is where your parents sleep. I'd put in a sofa bed that sleeps two.",
+        "I want that room as an office. The big question is your parents' visits. Here's how I'd handle it: a sofa bed that sleeps two."
+      ],
+      "note": "Naming the worry first shows you've thought about what matters to Alex."
+    },
+    {
+      "id": "personal-10-r1",
+      "day": 10,
+      "type": "reply",
+      "ctx": "Apartment · roommate meeting",
+      "setup": "Three of you share an apartment. You want to hire a cleaner once a month for $120, split three ways. You have just raised it.",
+      "lines": [
+        {
+          "who": "Dana",
+          "text": "A cleaner? I don't know. That feels like a lot for an apartment this size."
+        }
+      ],
+      "options": [
+        {
+          "text": "The obvious worry is cost. It's $40 each a month, and we can try it for two months and then vote.",
+          "tag": "Names it",
+          "why": "It names her real objection and answers it with a number and a way out."
+        },
+        {
+          "text": "Yeah, it's probably too expensive. And maybe it's weird to have a stranger in here. I don't know. Forget I said anything.",
+          "tag": "Vague",
+          "why": "It raises two worries, answers neither, and drops the idea."
+        },
+        {
+          "text": "It's really not a lot. Everyone I know has one. We'd be the only apartment without.",
+          "tag": "Pressures",
+          "why": "It skips her worry and leans on what other people do."
+        }
+      ],
+      "best": 0,
+      "principle": "Name the strongest objection in their words, then answer it. A worry left hanging counts against the idea."
+    },
+    {
+      "id": "personal-10-p1",
+      "day": 10,
+      "type": "spot",
+      "ctx": "Your driveway · Friday",
+      "setup": "You're packing the car for a 600-mile drive tomorrow. Your father walks around it and crouches by a front tire.",
+      "lines": [
+        {
+          "who": "Dad",
+          "text": "The tread on these is down to 3/32 of an inch, and they're calling for rain the whole way. A set runs about $500. Your car, your call. I'd hate to say nothing."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "vague-fear",
+      "why": "The risk is specific and you can measure it yourself. He gives a price and leaves the decision to you.",
+      "line": "Thanks for looking, Dad. I'll measure them myself tonight and call the tire shop first thing."
+    },
+    {
+      "id": "personal-11-s1",
+      "day": 11,
+      "type": "say",
+      "ctx": "Living room · weeknight",
+      "setup": "You want to adopt a cat. Your roommate has gone quiet both times you mentioned it. You have a list of reasons ready.",
+      "lines": [
+        {
+          "who": "Mei",
+          "text": "You wanted to talk about something? Is this the cat again?"
+        }
+      ],
+      "ask": "Ask before you pitch. Then stop and wait.",
+      "push": [
+        "It's mostly the litter smell. And I don't want to be the one feeding it when you travel."
+      ],
+      "secs": 10,
+      "model": [
+        "It is. Before I make my case, what would make a cat a no for you?",
+        "Yes, the cat. I'd like to hear your side first. What worries you most about it?"
+      ],
+      "note": "After her answer, play it back before anything else: \"So it's the smell, and feeding it when I travel. Right?\""
+    },
+    {
+      "id": "personal-11-r1",
+      "day": 11,
+      "type": "reply",
+      "ctx": "In the car · Sunday",
+      "setup": "Your family rents a lake house for a week every August. You'd like your partner to come for the whole week this year. You have just asked.",
+      "lines": [
+        {
+          "who": "Jordan",
+          "text": "A whole week with your family? I don't know."
+        }
+      ],
+      "options": [
+        {
+          "text": "You'll love it. There's a boat, my mom cooks everything, and you can read on the dock all day.",
+          "tag": "Pitches too soon",
+          "why": "It sells the week before you know what the doubt is."
+        },
+        {
+          "text": "What part of the week worries you most? I'd like to hear that before I say anything else.",
+          "tag": "Asks first",
+          "why": "You can only answer the real concern once you've heard it."
+        },
+        {
+          "text": "Okay, forget I asked. I'll tell them we can't make it this year. It's fine, really, don't worry about it.",
+          "tag": "Gives in",
+          "why": "You dropped the ask without learning what the hesitation was."
+        }
+      ],
+      "best": 1,
+      "principle": "Find out what the hesitation is made of before you try to answer it."
+    },
+    {
+      "id": "personal-11-p1",
+      "day": 11,
+      "type": "spot",
+      "ctx": "Phone call from a friend",
+      "setup": "A friend is moving out of state and selling her dining table and chairs. Yesterday you offered $250. She calls you back.",
+      "lines": [
+        {
+          "who": "Aisha",
+          "text": "I'd take $250 in a second, but the set is half my sister's, and she won't go under $450. No point calling her, she won't budge. Can you do $450?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "absent-decider",
+      "checks": [
+        "fog",
+        "secrecy"
+      ],
+      "tell": "The price belongs to someone who isn't on the call, you're told not to bother asking her, and only you are asked to move.",
+      "why": "With the decider out of reach, every concession has to come from you. The set may really be half her sister's.",
+      "move": "check",
+      "line": "Got it. Could we call your sister together? I'd like to hear her number before I change mine."
+    },
+    {
+      "id": "personal-12-s1",
+      "day": 12,
+      "type": "say",
+      "ctx": "Sunday dinner · eight people",
+      "setup": "The family is choosing a place for your parents' 40th anniversary dinner. Your mother has trouble with stairs. You start to speak, and your uncle talks over you.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I think the pavilion at the park would work, because..."
+        },
+        {
+          "who": "Victor",
+          "text": "The steakhouse, obviously. Remember the retirement dinner? So who's calling them?"
+        }
+      ],
+      "ask": "Take the floor back and finish your sentence.",
+      "secs": 10,
+      "model": [
+        "I'd like to finish that thought. The pavilion has no stairs, and that matters for Mom.",
+        "Hang on, Victor, I wasn't done. The pavilion works because Mom can't manage the steakhouse stairs."
+      ],
+      "note": "No \"sorry\" and no wind-up. Pick up the sentence you were already in."
+    },
+    {
+      "id": "personal-12-r1",
+      "day": 12,
+      "type": "reply",
+      "ctx": "Family video call",
+      "setup": "Your family is setting the holiday schedule on a video call. You drive four hours home after dinner. Five minutes in, you haven't said anything yet.",
+      "lines": [
+        {
+          "who": "Claire",
+          "text": "So, dinner on the 24th at six. Anyone have thoughts before we lock it in?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Sorry, this is probably silly, and ignore me if it's a pain, but I was sort of wondering about the time, maybe?",
+          "tag": "Apologizes",
+          "why": "An apology and two hedges come first, and the point never arrives."
+        },
+        {
+          "text": "No, I'm good with whatever works for everyone. I'll text you later if I think of something.",
+          "tag": "Dodges",
+          "why": "The decision closes tonight. Later is too late."
+        },
+        {
+          "text": "Yes. Could we eat at four instead of six? We drive four hours home that night.",
+          "tag": "Point first",
+          "why": "It starts with the ask, gives one reason, and ends."
+        }
+      ],
+      "best": 2,
+      "principle": "Speak while the decision is still open. One plain sentence early beats a careful one afterward."
+    },
+    {
+      "id": "personal-12-p1",
+      "day": 12,
+      "type": "spot",
+      "ctx": "Cousins' group chat",
+      "setup": "Eight cousins are planning a beach week. Two messages ago you wrote, \"Before we book, I have a question about the dates.\" Nobody answered.",
+      "lines": [
+        {
+          "who": "Bea",
+          "text": "Love it. Sounds like everyone's in for the big house, $450 each. I'm booking it now, before someone else grabs that week. On to the fun part: who's bringing what?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "steamroll",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "The topic closes with your question still open, and $450 gets committed in your name.",
+      "why": "Once a group is moving on, raising a hand feels like spoiling the mood. She may simply have missed your message.",
+      "move": "hold",
+      "line": "Before you book, I still have a question about the dates. Can we settle that first?"
+    },
+    {
+      "id": "personal-13-s1",
+      "day": 13,
+      "type": "say",
+      "ctx": "Family reunion · dessert table",
+      "setup": "You booked the hall and sent the sixty invitations for the family reunion. Your cousin Eli ran all the food. Your aunt finds you by the dessert table.",
+      "lines": [
+        {
+          "who": "Aunt June",
+          "text": "Wasn't Eli wonderful? He put this whole weekend together for us!"
+        }
+      ],
+      "ask": "State your part plainly. Credit Eli for his.",
+      "secs": 12,
+      "model": [
+        "He was. Eli ran all the food, which was the hard part. I booked the hall and sent the invitations.",
+        "It took two of us. I handled the hall and the invitations, and the food was all Eli. He did a great job."
+      ],
+      "note": "Light and factual. You're adding a fact, not correcting your aunt."
+    },
+    {
+      "id": "personal-13-r1",
+      "day": 13,
+      "type": "reply",
+      "ctx": "Dinner with friends",
+      "setup": "You spent six weeks planning your anniversary trip: flights, trains, every hotel. Your partner found the small fish restaurant that became the best night. Friends ask how it came together.",
+      "lines": [
+        {
+          "who": "Riley",
+          "text": "Oh, we just kind of threw it together. It all worked out."
+        }
+      ],
+      "options": [
+        {
+          "text": "I planned that one, six weeks of it, and loved it. Riley found the fish place, which was our best night.",
+          "tag": "Clear and calm",
+          "why": "Your part as a plain fact, and real credit by name."
+        },
+        {
+          "text": "Well, \"we\" is generous. But sure, the whole thing just threw itself together, flights and all.",
+          "tag": "Hints",
+          "why": "The sarcasm lands, and nobody learns what you did."
+        },
+        {
+          "text": "You always do this. I spent six weeks on that trip, and you booked exactly nothing.",
+          "tag": "Accuses",
+          "why": "\"Always\" starts a fight about character in front of friends."
+        }
+      ],
+      "best": 0,
+      "principle": "Say your part as a plain fact and give true credit by name. Neither needs an accusation."
+    },
+    {
+      "id": "personal-13-p1",
+      "day": 13,
+      "type": "spot",
+      "ctx": "Lunch with your partner's parents",
+      "setup": "You built the four raised beds in March. Your partner, Sam, chose the plants and has watered and weeded every day since. Sam's mother admires the garden.",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "Thanks! We finally got the garden done this spring. It was a lot of work."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "credit-fog",
+      "why": "\"We\" is accurate here. You both did real parts, and nothing is being hidden or claimed.",
+      "line": "We did. I built the beds, and Sam is the reason anything in them is still alive."
+    },
+    {
+      "id": "personal-15-p1",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Text from an unknown number",
+      "setup": "Your niece Lily is away at college. A text arrives from a number you don't recognize.",
+      "lines": [
+        {
+          "who": "Unknown number",
+          "text": "Hi it's Lily! Dropped my phone in the lake so this is a friend's. I'm $600 short on rent and it's due today. Can you send it to her account? Please don't tell Mom and Dad."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "impersonation",
+      "checks": [
+        "speed",
+        "secrecy"
+      ],
+      "tell": "A new number, money due today, someone else's account, and a request not to tell her parents.",
+      "why": "A family name, a rush and a secret make checking feel unkind. If it really is Lily, one call settles it.",
+      "move": "check",
+      "line": "I'm going to call the number I have for you. If I can't reach you, I'll call your mom."
+    },
+    {
+      "id": "personal-15-p2",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Phone call with your sister",
+      "setup": "Your father retires at the end of the month. Your sister calls in the evening.",
+      "lines": [
+        {
+          "who": "Gina",
+          "text": "Don't say a word to Dad! Surprise family dinner on the 20th. You're free, right? I need $45 a head by Friday to hold the room. Mom has the details if you want to check."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "secrecy-demand",
+      "why": "The secret is short and kind, and it's kept only from the person being surprised. You're invited to check with Mom.",
+      "line": "I love it. I'll send my $45 tonight, and my lips are sealed."
+    },
+    {
+      "id": "personal-15-s1",
+      "day": 15,
+      "type": "say",
+      "ctx": "Phone call · 9:40 pm",
+      "setup": "Your younger brother has found an apartment. He calls late in the evening.",
+      "lines": [
+        {
+          "who": "Noah",
+          "text": "I need you to sign as guarantor on my lease, and I need it tonight. It's just a formality. I'll email the form, you sign, done."
+        }
+      ],
+      "ask": "Ask a question and say what you'd check. No verdict on him.",
+      "secs": 12,
+      "model": [
+        "I want to help. What would I owe if rent is missed? Send me the whole lease and I'll read it tonight.",
+        "Let me get back to you in an hour. I'd like to read what a guarantor owes before I sign. What's the rent?"
+      ],
+      "note": "Two checks trip here: speed, and fog about what you'd owe. Neither says anything about him."
+    },
+    {
+      "id": "personal-15-r1",
+      "day": 15,
+      "type": "reply",
+      "ctx": "Text from a friend",
+      "setup": "A friend who has been out of work since spring sends you a screenshot of a job ad.",
+      "lines": [
+        {
+          "who": "Ravi",
+          "text": "Look at this. $250 a day testing apps from home. They only need a $50 deposit to unlock the first tasks. Should I do it? I could really use it."
+        }
+      ],
+      "options": [
+        {
+          "text": "Come on, that's obviously fake. How are you falling for this? You're smarter than that.",
+          "tag": "Too blunt",
+          "why": "It judges him, and he may stop showing you things like this."
+        },
+        {
+          "text": "Hmm, I don't know. Could be fine? Maybe try the $50 and see what happens.",
+          "tag": "Vague",
+          "why": "A shrug sends him ahead with nothing checked."
+        },
+        {
+          "text": "Hold off on the $50. Paying to get paid is the part I'd check. Want to look the company up together tonight?",
+          "tag": "Checks",
+          "why": "It names what to check and stays on his side."
+        }
+      ],
+      "best": 2,
+      "principle": "Run the checks on the offer, and keep the person out of the verdict."
+    },
+    {
+      "id": "personal-16-p1",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Phone call from your cousin",
+      "setup": "Your car is on its last legs. Your cousin is selling his six-year-old hatchback. You haven't seen it or had anyone look at it.",
+      "lines": [
+        {
+          "who": "Omar",
+          "text": "For family I'll do $8,500. But I need a yes on this call. Once we hang up, it goes on the listing site at ten thousand."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "exploding-offer",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "The price lasts only as long as the call, and no reason is given. There's no time for a mechanic.",
+      "why": "An offer that ends when you stop to think keeps you from comparing. He may just want it settled.",
+      "move": "pause",
+      "line": "I'd like it, and I don't buy a car on one call. What's behind the deadline? I'll answer Saturday, once a mechanic has seen it."
+    },
+    {
+      "id": "personal-16-p2",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Text from your cousin",
+      "setup": "Your cousin is getting married in three weeks. You haven't sent back the reply card.",
+      "lines": [
+        {
+          "who": "Sofia",
+          "text": "Quick one. The caterer locks the count at noon tomorrow, so I just need your answer today. No reply and I'll put you down as one."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-deadline",
+      "why": "The caterer's cutoff is a reason you could check, and she spells out what a missed reply would mean.",
+      "line": "Thanks for chasing me. Put me down for two. I'll text you my guest's name tonight."
+    },
+    {
+      "id": "personal-16-s1",
+      "day": 16,
+      "type": "say",
+      "ctx": "Phone call with your grandmother",
+      "setup": "Your grandmother is hosting a big family lunch on the 30th, three weeks away. You may have to work that Saturday, and you won't know until Friday.",
+      "lines": [
+        {
+          "who": "Grandma",
+          "text": "I need to know today if you're coming on the 30th. Just tell me yes."
+        }
+      ],
+      "ask": "Ask what's driving the date. Say what you'll do if it can't wait.",
+      "push": [
+        "I just want to know. Is that so much to ask?"
+      ],
+      "secs": 12,
+      "model": [
+        "I'd love to come. What do you need to settle today? If it can't wait, put me down as a probably, and I'll confirm Friday.",
+        "I want to be there, Grandma. Is there something you have to book today? If so, pencil me in, and I'll confirm Friday."
+      ],
+      "note": "She may have a real reason, like a table to book. If she pushes: \"It's a probably today, and a sure answer Friday.\""
+    },
+    {
+      "id": "personal-16-r1",
+      "day": 16,
+      "type": "reply",
+      "ctx": "Friend group chat · 10:15 pm",
+      "setup": "Five friends are renting a cabin in October. You haven't checked whether you can get that Friday off.",
+      "lines": [
+        {
+          "who": "Jake",
+          "text": "The owner's holding the cabin till midnight. I need $180 from each of you tonight or we lose it."
+        }
+      ],
+      "options": [
+        {
+          "text": "What happens at midnight, exactly? If it truly can't wait, book without me and I'll join if I get the day off.",
+          "tag": "Asks first",
+          "why": "It asks about the clock and says what you'll do if it's real."
+        },
+        {
+          "text": "Okay, sending the $180 right now. I'll figure out the day off later. It'll probably be fine.",
+          "tag": "Gives in",
+          "why": "You paid before you knew whether you can go."
+        },
+        {
+          "text": "That sounds made up to me. Owners always say midnight to rush people into paying.",
+          "tag": "Accuses",
+          "why": "It may be a real hold, and now Jake has to defend himself."
+        }
+      ],
+      "best": 0,
+      "principle": "Ask what the deadline is made of, and say what you'll do if it can't move."
+    },
+    {
+      "id": "personal-17-p1",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Text from a friend",
+      "setup": "Yesterday a friend asked to borrow $300 until the 1st, and you said yes. You haven't sent it yet.",
+      "lines": [
+        {
+          "who": "Grace",
+          "text": "You're the best, seriously. I knew I could count on you. Small change of plan, though. Could you make it $800? I'll get it back to you sometime in the spring."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "low-ball",
+      "checks": [
+        "fog",
+        "debt"
+      ],
+      "tell": "After your yes, the amount nearly triples and the payback date turns into \"sometime.\"",
+      "why": "Having said yes once, backing out of the bigger ask feels like going back on your word. Her situation may truly have changed.",
+      "move": "pause",
+      "line": "That's a different deal. The $300 until the 1st still stands. Let me think about the rest and text you tomorrow."
+    },
+    {
+      "id": "personal-17-p2",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Phone call with your sister",
+      "setup": "You drove your mother to the clinic on Tuesday as a one-time favor. Your sister, who handles most of the appointments, calls on Wednesday.",
+      "lines": [
+        {
+          "who": "Elena",
+          "text": "Thanks again for Tuesday. The clinic says she'll need to come back a few more times. Could you take those too?"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "foot-in-door",
+      "why": "You can't tell how many visits \"a few more\" means, or whether this is now your job.",
+      "innocent": "The plan really did grow, and she's telling you and asking openly.",
+      "other": "One ride is turning into a standing job, with the size left open until you've agreed.",
+      "move": "ask",
+      "line": "Glad it helped. How many visits, and which days? Then I can tell you which ones I can take."
+    },
+    {
+      "id": "personal-17-s1",
+      "day": 17,
+      "type": "say",
+      "ctx": "Text from a friend",
+      "setup": "You agreed to keep a friend's dog from Friday to Sunday while she is away. It is Thursday night.",
+      "lines": [
+        {
+          "who": "Zoe",
+          "text": "So we decided to stay longer! It'll be nine days now. He already loves you, so that's fine, right?"
+        }
+      ],
+      "ask": "Name what changed. Judge the new ask on its own.",
+      "secs": 12,
+      "model": [
+        "That's a different deal. The weekend still stands. Nine days I can't do. Can someone take him from Monday?",
+        "Nine days is a new ask, so let me think again. I'll text you by nine tonight. The weekend is still a yes."
+      ],
+      "note": "Test it this way: would you have said yes to nine days if she'd asked for that first?"
+    },
+    {
+      "id": "personal-17-r1",
+      "day": 17,
+      "type": "reply",
+      "ctx": "Phone call · Sunday evening",
+      "setup": "Your sister-in-law lives nearby. Last week you had the flu, and she dropped off dinner twice without being asked. You thanked her. Nothing was said about anything in return.",
+      "lines": [
+        {
+          "who": "Kim",
+          "text": "Since I brought you dinner twice last week, I figured you'd drive me to work all next week. My car's in the shop. Monday through Friday, okay?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Oh. Sure, I guess that's only fair. All five days. I'll move things around and make it work somehow.",
+          "tag": "Gives in",
+          "why": "Two dinners you didn't ask for just bought five mornings."
+        },
+        {
+          "text": "Those dinners really helped, thank you. Next week is a separate question. I can drive you Tuesday and Thursday.",
+          "tag": "Clear and calm",
+          "why": "It thanks the favor and judges the new ask on its own."
+        },
+        {
+          "text": "I never asked you to do that. You can't just hand me a bill for it afterward.",
+          "tag": "Attacks",
+          "why": "It's accurate, and it turns a kindness into a fight."
+        }
+      ],
+      "best": 1,
+      "principle": "Thank the favor, then answer the new ask on its own terms."
+    },
+    {
+      "id": "personal-18-p1",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Friend group chat",
+      "setup": "Six friends are choosing a regular night for a monthly dinner. You were offline all afternoon, and you would have picked Tuesdays.",
+      "lines": [
+        {
+          "who": "Lena",
+          "text": "Okay, poll's closed. Everyone voted but you: four for Thursdays, one for Tuesdays. It's pinned at the top. If Thursdays are impossible for you, say so by tomorrow and we'll run it again."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-consensus",
+      "why": "The count is there for you to check, and you're invited to object before anything is settled.",
+      "line": "I'd have picked Tuesdays, but Thursdays work. Thanks for running the poll."
+    },
+    {
+      "id": "personal-18-p2",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Phone call from your uncle",
+      "setup": "Your grandmother died in the spring. Your uncle is handling her estate. You haven't spoken with the lawyer yourself.",
+      "lines": [
+        {
+          "who": "Paul",
+          "text": "Grandma's lawyer says all of us have to sign by Friday. It's standard. I'll bring the form Thursday, and you don't need to read the whole thing."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "borrowed-authority",
+      "checks": [
+        "secrecy",
+        "speed"
+      ],
+      "tell": "A lawyer you haven't heard from is the reason, the date is close, and you're told not to read it.",
+      "why": "A lawyer's name ends most questions, more so in a sad season. He may be passing it on in good faith.",
+      "move": "check",
+      "line": "I'll read it before I sign. Could you send it today, with the lawyer's number in case I have a question?"
+    },
+    {
+      "id": "personal-18-s1",
+      "day": 18,
+      "type": "say",
+      "ctx": "Sibling group chat",
+      "setup": "Your brother is organizing your mother's 70th birthday weekend. He posts the cost with no breakdown.",
+      "lines": [
+        {
+          "who": "Theo",
+          "text": "Ran the numbers for Mom's 70th. It comes to $640 each. Send it to me by the 5th."
+        }
+      ],
+      "ask": "Ask one question about the number. Then wait.",
+      "push": [
+        "It's just what it costs. Everyone else already paid."
+      ],
+      "secs": 10,
+      "model": [
+        "Thanks for pulling this together. How was the $640 worked out?",
+        "Thanks, Theo. Can you send the breakdown? I'd like to see what the $640 covers."
+      ],
+      "note": "After the push, stay curious: \"Glad to pay my share. I'd still like to see the breakdown first.\""
+    },
+    {
+      "id": "personal-18-r1",
+      "day": 18,
+      "type": "reply",
+      "ctx": "Kitchen · Tuesday night",
+      "setup": "Your partner's mother has asked about Thanksgiving. A full week there is more than you want. Two or three days would suit you.",
+      "lines": [
+        {
+          "who": "Casey",
+          "text": "Mom needs an answer. Are we going for the week, or am I telling her we're not coming?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Fine. Tell her we'll come for the week. It's easier than arguing about it.",
+          "tag": "Gives in",
+          "why": "You picked one of two options when neither was the one you wanted."
+        },
+        {
+          "text": "Why do you make it sound like I'm the bad guy if we don't stay for the whole week?",
+          "tag": "Accuses",
+          "why": "It argues about the framing, and the plan is no closer."
+        },
+        {
+          "text": "Are those the only two? What would Thursday to Saturday look like? I'd be glad to do that.",
+          "tag": "Asks first",
+          "why": "One calm question opens a third option."
+        }
+      ],
+      "best": 2,
+      "principle": "When you're handed two options, ask what a third would look like."
+    },
+    {
+      "id": "personal-19-p1",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Apartment kitchen · morning",
+      "setup": "Your roommate's music has kept you up past midnight three nights this week. You have just asked her to turn it off by eleven on weeknights.",
+      "lines": [
+        {
+          "who": "Ivy",
+          "text": "What about your dishes? They sat in the sink the whole weekend, and I didn't say a word. If we're doing complaints, let's start there. We'll see about the music."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "topic-switch",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "tell": "Your request about the music is answered with a complaint about you, and all the music gets is \"we'll see.\"",
+      "why": "Once you start on the dishes, the music never gets settled. Her complaint may be fair. It can go second.",
+      "move": "hold",
+      "line": "We can talk about the dishes next. First, the music. Can it be off by eleven on weeknights?"
+    },
+    {
+      "id": "personal-19-p2",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Phone call with your brother",
+      "setup": "Your brother borrowed $200 in March. You mentioned it to your mother last week. Today you ask him about it.",
+      "lines": [
+        {
+          "who": "Nate",
+          "text": "You're right, I owe you the $200. You'll have it Friday. And it stung that you told Mom before talking to me. Can we please talk about that too?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "topic-switch",
+      "why": "He answers your point first, with a date. Then he says plainly what hurt and asks to talk. It deserves a hearing.",
+      "line": "Friday works, thank you. And yes, let's talk about Mom. I can see why that stung."
+    },
+    {
+      "id": "personal-19-s1",
+      "day": 19,
+      "type": "say",
+      "ctx": "Phone call with a friend",
+      "setup": "A friend borrowed your car for a weekend. It came back with a new scratch along the passenger door. You have just brought it up.",
+      "lines": [
+        {
+          "who": "Maya",
+          "text": "Wow. I drove you to the airport twice last year, and you're coming at me over a scratch?"
+        }
+      ],
+      "ask": "Don't defend yourself. Name one fact and come back to your topic.",
+      "push": [
+        "I can't believe you're making this a thing."
+      ],
+      "secs": 12,
+      "model": [
+        "I'm grateful for those rides, and we can talk about them next. First, the door has a new scratch. How should we handle it?",
+        "You did, and thank you. Right now I'd like to sort out the scratch on the passenger door."
+      ],
+      "note": "After the push, same fact, same topic: \"I hear you. The scratch is there, and I'd like to settle it.\""
+    },
+    {
+      "id": "personal-19-r1",
+      "day": 19,
+      "type": "reply",
+      "ctx": "Phone call with your sister",
+      "setup": "Your sister said she would book the campsite for the family trip by Thursday. It is Saturday, and the site is sold out. You never agreed to remind her.",
+      "lines": [
+        {
+          "who": "Beth",
+          "text": "Well, if you'd reminded me on Thursday, I would have booked it."
+        }
+      ],
+      "options": [
+        {
+          "text": "Happy to send reminders next time. You'd said you'd book by Thursday. Let's see what's still open.",
+          "tag": "Holds",
+          "why": "It offers what's fair, keeps the fact in place, and moves to the fix."
+        },
+        {
+          "text": "You're right, I should have checked in with you. I'm sorry. I've been so scattered lately, it's on me.",
+          "tag": "Apologizes",
+          "why": "You took the blame for a job that wasn't yours."
+        },
+        {
+          "text": "So it's my fault you can't remember one thing? Unbelievable. This happens every single time with you.",
+          "tag": "Attacks",
+          "why": "Now the call is about who's worse, and nobody has a campsite."
+        }
+      ],
+      "best": 0,
+      "principle": "Offer what's fair, leave the fact where it is, and move to the fix."
+    },
+    {
+      "id": "personal-20-s1",
+      "day": 20,
+      "type": "say",
+      "ctx": "Phone call · the next day",
+      "setup": "At a family dinner last night, your older brother joked about your job search in front of the cousins. You went quiet and left early. He calls.",
+      "lines": [
+        {
+          "who": "Rob",
+          "text": "Hey, you took off early last night. Everything okay?"
+        }
+      ],
+      "ask": "Say what happened, how you felt and what you'd like. Then ask for his side.",
+      "secs": 15,
+      "model": [
+        "When you joked about my job search in front of the cousins, I felt small. I'd like that kept private. How did you see it?",
+        "Last night's joke about my job search stung. I'd like you to leave that topic alone in a group. What was going on for you?"
+      ],
+      "note": "\"You joked\" is an event. \"You're always putting me down\" is a verdict on him. Stay with the event."
+    },
+    {
+      "id": "personal-20-r1",
+      "day": 20,
+      "type": "reply",
+      "ctx": "Text from a friend",
+      "setup": "A close friend canceled dinner an hour before, for the third time in two months. You had turned down other plans to keep Friday free.",
+      "lines": [
+        {
+          "who": "Tara",
+          "text": "Sooo sorry again!! Rain check? You know how my weeks get."
+        }
+      ],
+      "options": [
+        {
+          "text": "No worries at all! I'm sure something more important came up. Again. It's totally fine, really.",
+          "tag": "Hints",
+          "why": "She has to guess that you're hurt, and the dig makes it harder to hear."
+        },
+        {
+          "text": "When Friday got canceled an hour before, I felt let down. I'd like a day's notice if plans change. What happened on your end?",
+          "tag": "Names it",
+          "why": "The event, the feeling, the wish, and a real question for her."
+        },
+        {
+          "text": "You're so flaky. You obviously don't value my time or this friendship, and I'm done making plans.",
+          "tag": "Accuses",
+          "why": "It judges her character, so she'll defend it and miss the point."
+        }
+      ],
+      "best": 1,
+      "principle": "Describe the event, say the feeling and the wish, then ask. Leave their character out of it."
+    },
+    {
+      "id": "personal-20-p1",
+      "day": 20,
+      "type": "spot",
+      "ctx": "Phone call with your mother",
+      "setup": "You have just told your mother you can't come for the long weekend in May.",
+      "lines": [
+        {
+          "who": "Mom",
+          "text": "That's all right, honey. I know work is busy. I suppose the house will be quiet again this year."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "guilt-trip",
+      "why": "You can't tell whether she's sharing how it feels or hoping the feeling will change your answer.",
+      "innocent": "She misses you and is saying so in the only way that comes out.",
+      "other": "The sadness is doing the asking, and a yes would be the quickest way to end it.",
+      "move": "ask",
+      "line": "It sounds like the quiet has been hard. Tell me more about that. I can't do May, and I'd like to plan a visit."
+    },
+    {
+      "id": "personal-21-p1",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Phone call · Thursday",
+      "setup": "A friend asked you to help run her garage sale on Saturday. You told her you can't that day.",
+      "lines": [
+        {
+          "who": "Meg",
+          "text": "Fine. Forget it. I'll haul every box out myself and run the table alone. I only spent two weekends painting your kitchen, but whatever."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "guilt-trip",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "Your no is recast as harm done to her, and a past favor is presented as a bill.",
+      "why": "Saying yes would make the bad feeling stop at once. She may be truly worn out, and your answer can still stand.",
+      "move": "hold",
+      "line": "I hear how much is on you, and I remember the kitchen. Saturday is still a no. Could I help set up Friday night?"
+    },
+    {
+      "id": "personal-21-p2",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Phone call from your aunt",
+      "setup": "Every June you take your grandfather fishing for a weekend. You called last week to invite him again. Your aunt, who lives near him, calls you back.",
+      "lines": [
+        {
+          "who": "Aunt Faye",
+          "text": "Your grandfather doesn't want to go fishing this year. He told me the boat is too much for him now. So let's drop it, okay?"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "borrowed-authority",
+      "why": "You can't tell whether these are his words or her worry about him on a boat.",
+      "innocent": "He said exactly that, and she's passing it on so you can plan.",
+      "other": "It's her own worry about the boat, carried in his name.",
+      "move": "check",
+      "line": "Thanks for telling me. I'll call him tonight and ask what kind of trip he'd like."
+    },
+    {
+      "id": "personal-21-s1",
+      "day": 21,
+      "type": "say",
+      "ctx": "Your father-in-law's cabin",
+      "setup": "In April your father-in-law said that if you rebuilt the dock, your family could use his cabin for a week in July. You finished the dock on Saturday.",
+      "lines": [
+        {
+          "who": "Abe",
+          "text": "The dock looks great. Before July, though, I'd also need the deck stained. Then we're all set."
+        }
+      ],
+      "ask": "Ask what changed. Give the innocent reading a chance. Keep your answer.",
+      "secs": 12,
+      "model": [
+        "Glad you like it. We agreed on the dock for the July week. Did something change with the deck?",
+        "Thanks. The deck is new to me. What happened there? I'd like to keep to what we agreed in April."
+      ],
+      "note": "There may be a real reason. If he has one, you can treat the deck as its own trade."
+    },
+    {
+      "id": "personal-21-r1",
+      "day": 21,
+      "type": "reply",
+      "ctx": "Phone call with a friend",
+      "setup": "You asked a friend to lend you her pickup truck on Saturday. Last time you borrowed it, you brought it back three hours late.",
+      "lines": [
+        {
+          "who": "Jo",
+          "text": "I'm going to say no this time. Last time it came back late and I missed my shift. I'd rather tell you that than make something up."
+        }
+      ],
+      "options": [
+        {
+          "text": "Wow. So one late return and now I can't be trusted with anything? Okay then, good to know.",
+          "tag": "Accuses",
+          "why": "It punishes her for giving you the real reason."
+        },
+        {
+          "text": "Come on, I really need it. You know I'd lend you mine in a heartbeat.",
+          "tag": "Pressures",
+          "why": "It leans on guilt to move a no that was clearly given."
+        },
+        {
+          "text": "Thanks for being straight with me. You're right about last time, and I'm sorry it cost you a shift. I'll rent one.",
+          "tag": "Clear and calm",
+          "why": "It takes the no the way you'd want yours taken."
+        }
+      ],
+      "best": 2,
+      "principle": "A plain no with a true reason is someone being straight with you. Thank it and take it."
+    },
+    {
+      "id": "personal-22-s1",
+      "day": 22,
+      "type": "say",
+      "ctx": "Phone call with a friend",
+      "setup": "You have a medical appointment on the 12th and would rather not go alone. You haven't asked anyone yet. You and a close friend are catching up.",
+      "lines": [
+        {
+          "who": "Emma",
+          "text": "Anyway, that's all my news. What's going on with you?"
+        }
+      ],
+      "ask": "Make the ask in one sentence. Make a no easy.",
+      "secs": 10,
+      "model": [
+        "Would you be open to coming with me to an appointment on the 12th? It's fine if not.",
+        "Could you come with me to an appointment on the 12th? I'd like the company, and no is a fine answer."
+      ],
+      "note": "You're practicing the asking. Her answer isn't the score. If you asked, it counts."
+    },
+    {
+      "id": "personal-22-r1",
+      "day": 22,
+      "type": "reply",
+      "ctx": "Sunday · your front step",
+      "setup": "Your mother-in-law lives ten minutes away and often stops by without notice on Sundays. You like her. Some Sundays you're not up for company. She has just arrived.",
+      "lines": [
+        {
+          "who": "Linda",
+          "text": "Surprise! I was in the neighborhood. I brought the good bread."
+        }
+      ],
+      "options": [
+        {
+          "text": "Come in! Would you be open to texting before you come by? Some Sundays we're wiped out. Fine if you forget now and then.",
+          "tag": "Clear and calm",
+          "why": "A welcome, one plain ask, and room for her to say no."
+        },
+        {
+          "text": "It's so funny, we never know when the doorbell will ring on a Sunday! Keeps us on our toes.",
+          "tag": "Hints",
+          "why": "A joke about the problem leaves her guessing what you want."
+        },
+        {
+          "text": "I'm sorry, I hate to bring this up, and it's not you at all, we love you, it's just, sometimes, Sundays are...",
+          "tag": "Over-explains",
+          "why": "All cushion and no request. She still doesn't know what to do."
+        }
+      ],
+      "best": 0,
+      "principle": "One plain sentence with room for a no is easier to hear than a hint."
+    },
+    {
+      "id": "personal-22-p1",
+      "day": 22,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft text to a friend",
+      "setup": "Your friend says she might skip your birthday dinner on Saturday. You are hurt, and you have typed a reply.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "No, it's fine. I'll just sit there by myself on my birthday. Don't worry about me, I'm used to it."
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "open",
+        "free"
+      ],
+      "tell": "It hides what you want and makes her pay for a no with guilt.",
+      "why": "It may get her there once. It also teaches her that saying no to you has a price.",
+      "line": "I'd really like you there Saturday. Would you be open to coming for the first hour? It's fine if not."
+    },
+    {
+      "id": "personal-23-s1",
+      "day": 23,
+      "type": "say",
+      "ctx": "Phone call with your brother",
+      "setup": "Your brother has two children, ages four and six. You have a list of bedtime tips you would love to give him.",
+      "lines": [
+        {
+          "who": "Max",
+          "text": "The kids won't go to bed. Every night is a battle. I've tried everything."
+        }
+      ],
+      "ask": "Ask about the last time. No advice yet.",
+      "push": [
+        "Last night? It started when I turned the TV off at eight. Then one wanted water, then a story, then another story."
+      ],
+      "secs": 10,
+      "model": [
+        "That sounds exhausting. Tell me about last night. What happened from dinner on?",
+        "Walk me through the last time. What did last night look like, start to finish?"
+      ],
+      "note": "Then follow one detail: \"What happened right after the TV went off?\" Advice can wait until he asks."
+    },
+    {
+      "id": "personal-23-r1",
+      "day": 23,
+      "type": "reply",
+      "ctx": "Walk with a friend",
+      "setup": "A friend used to run three times a week. You have run for years, and you have plenty of opinions about how to start again.",
+      "lines": [
+        {
+          "who": "Ian",
+          "text": "I keep saying I'll start running again, and I never do. What's wrong with me?"
+        }
+      ],
+      "options": [
+        {
+          "text": "You need a plan. Sign up for a 5K in the spring and tell everyone. That's what worked for me.",
+          "tag": "Pitches too soon",
+          "why": "It answers a question he didn't ask, using your life."
+        },
+        {
+          "text": "Tell me about the last time you did get out for a run. What was different that day?",
+          "tag": "Asks first",
+          "why": "It asks what happened, and the answer will be about him."
+        },
+        {
+          "text": "Nothing's wrong with you. Everyone's busy. Don't be so hard on yourself.",
+          "tag": "Dodges",
+          "why": "It's kind, and it closes the subject he just opened."
+        }
+      ],
+      "best": 1,
+      "principle": "Before advice, get the story of the most recent time. What someone did tells you more than what they think."
+    },
+    {
+      "id": "personal-23-p1",
+      "day": 23,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft text to a friend",
+      "setup": "You and your partner are deciding whether to remodel the kitchen. The contractor needs an answer by the 30th. The only person you know who has remodeled is a friend. You have typed her a message.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "You're the only person I know who's been through a remodel. Could I ask how it really went, hard parts too? We have to answer the contractor by the 30th. Fine if not."
+        }
+      ],
+      "verdict": "fair",
+      "why": "Every part is true: she is the one you know, the date is real, and a no is easy. It asks what happened.",
+      "line": "Could I hear how your remodel really went, hard parts included? We decide by the 30th. Fine if not."
+    },
+    {
+      "id": "personal-24-s1",
+      "day": 24,
+      "type": "say",
+      "ctx": "New apartment · move-in day",
+      "setup": "Three of you are renting a $2,400 apartment. Your room is half the size of the other two. Before move-in day you decided what you'd pay for it: $650.",
+      "lines": [
+        {
+          "who": "Val",
+          "text": "Let's keep it simple and do thirds. $800 each."
+        }
+      ],
+      "ask": "Say your number, one reason, then stop.",
+      "push": [
+        "Come on, thirds is so much easier."
+      ],
+      "secs": 10,
+      "model": [
+        "Thirds is simple, but I'm at $650, because my room is half the size of yours.",
+        "I'm at $650 for the small room, because it's half the size of the other two."
+      ],
+      "note": "After the push, the same number: \"Easier, yes. I'm still at $650 for that room.\""
+    },
+    {
+      "id": "personal-24-r1",
+      "day": 24,
+      "type": "reply",
+      "ctx": "Group chat · wedding gift",
+      "setup": "Five friends are buying a joint wedding gift. You set your own limit at $100 before the chat started.",
+      "lines": [
+        {
+          "who": "Cam",
+          "text": "I say we each put in $300 and get them the honeymoon upgrade. Everybody good?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Um, okay. $300 it is. I'll move some things around this month and make it work somehow.",
+          "tag": "Gives in",
+          "why": "You left your own number the moment you heard his."
+        },
+        {
+          "text": "$300 is a lot right now, with the car, and rent went up, and December was brutal, so I don't know...",
+          "tag": "Over-explains",
+          "why": "Three reasons and no number. The group can't plan around it."
+        },
+        {
+          "text": "We're a long way apart. I'm at $100, because that's what I set aside for this.",
+          "tag": "Clear and calm",
+          "why": "Your number, one reason, and then silence."
+        }
+      ],
+      "best": 2,
+      "principle": "Say your number, give one reason, and stop. The silence afterward isn't yours to fill."
+    },
+    {
+      "id": "personal-24-p1",
+      "day": 24,
+      "type": "spot",
+      "ctx": "Your garage · Saturday",
+      "setup": "You're selling a riding mower you no longer need. Used ones like it list for $900 to $1,100. Your brother-in-law comes to look.",
+      "lines": [
+        {
+          "who": "Gus",
+          "text": "Tell you what. I'll take it off your hands for $200. Honestly, it's been sitting in here a year, and the seat's cracked. We're family, right?"
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "extreme-anchor",
+      "checks": [
+        "fog",
+        "debt"
+      ],
+      "tell": "$200 is a fraction of what these sell for. A cracked seat doesn't explain $700, and \"we're family\" fills the gap.",
+      "why": "A low opening number makes $500 start to sound generous. He may honestly have no idea what they go for.",
+      "move": "hold",
+      "line": "We're a long way apart. I'm at $900, because that's what these sell for used. Happy to show you the listings."
+    },
+    {
+      "id": "personal-25-s1",
+      "day": 25,
+      "type": "say",
+      "ctx": "Text from a friend",
+      "setup": "You have hosted game night three months in a row. Each time you cooked, and you cleaned up alone afterward. You don't mind hosting.",
+      "lines": [
+        {
+          "who": "Hal",
+          "text": "You're hosting again this month, right? Your place is the biggest."
+        }
+      ],
+      "ask": "Turn the yes into a trade. Use \"If..., then...\"",
+      "push": [
+        "I'm a terrible cook, though. Can't you just do the food too?"
+      ],
+      "secs": 10,
+      "model": [
+        "If I host, then you bring the food and stay to clean up. Deal?",
+        "Happy to, with a trade. If it's at my place, then the cooking and the dishes are on you this time."
+      ],
+      "note": "A trade is a yes with the load shared. If he pushes: \"Then bring takeout. The cleanup is still yours.\""
+    },
+    {
+      "id": "personal-25-r1",
+      "day": 25,
+      "type": "reply",
+      "ctx": "Apartment · Wednesday",
+      "setup": "You and your roommate alternate weeks cleaning the bathroom and the kitchen. This is his bathroom week.",
+      "lines": [
+        {
+          "who": "Lee",
+          "text": "Could you take my bathroom turn this week? I have two exams and I'm drowning."
+        }
+      ],
+      "options": [
+        {
+          "text": "If I take the bathroom this week, then you take my kitchen week next. Good luck with the exams.",
+          "tag": "Trades",
+          "why": "He gets the help, and the load stays even."
+        },
+        {
+          "text": "Sure, no problem at all. I'll do it both weeks if you need me to. Good luck with the exams.",
+          "tag": "Gives in",
+          "why": "Kind once. As a habit, the rotation quietly becomes yours."
+        },
+        {
+          "text": "No. Your turn is your turn. Everybody's busy, and I did mine last week.",
+          "tag": "Too blunt",
+          "why": "It holds the line and spends goodwill you didn't need to spend."
+        }
+      ],
+      "best": 0,
+      "principle": "A trade lets you be generous and keeps things even."
+    },
+    {
+      "id": "personal-25-p1",
+      "day": 25,
+      "type": "spot",
+      "ctx": "Phone call with a friend",
+      "setup": "Last week a close friend asked you to head up her wedding party: the shower, the weekend trip and the toast. You told her that's more than you can take on this year.",
+      "lines": [
+        {
+          "who": "Ana",
+          "text": "I'll be honest, I was sad when you said no. Joy's taking the shower and the trip. Would you still give the toast? You tell the best stories."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "door-in-face",
+      "why": "She heard your limit and cut the ask to fit it. Her sadness is stated, not used. A no is still open.",
+      "line": "Yes, I'd love to give the toast. Thank you for working it out with me."
+    },
+    {
+      "id": "personal-26-s1",
+      "day": 26,
+      "type": "say",
+      "ctx": "Family video call · November",
+      "setup": "Your family has fourteen adults, and everyone buys a gift for everyone. You want to switch to drawing one name each, with a $50 limit. You asked for a minute on the call.",
+      "lines": [
+        {
+          "who": "Mom",
+          "text": "You said you had an idea about the gifts this year. Go ahead."
+        }
+      ],
+      "ask": "Point first. Use a contrast, a list of three or a short story. End with an ask.",
+      "secs": 60,
+      "model": [
+        "I'd like us to draw names this year, one gift each, up to $50. Last year I bought thirteen gifts in a week, and I can't tell you what half of them were. With one name, I can really think about one person. It's cheaper, it's calmer, and it's more personal. Can we try it for one year and vote again next November?",
+        "Here's my idea: one name each, a $50 limit. Right now that's 182 gifts between us. With a draw it's fourteen. Last year Uncle Pete got four scarves. I'd rather give one thing somebody wants than thirteen things nobody remembers. Could everyone tell me yes or no by Sunday, and I'll run the draw?"
+      ],
+      "note": "Before any pitch, run the four tests: true, open, free, good. This one passes because a no costs nothing."
+    },
+    {
+      "id": "personal-26-r1",
+      "day": 26,
+      "type": "reply",
+      "ctx": "Friend group chat",
+      "setup": "Eight college friends hold a reunion every summer. The resort you usually book costs $400 a person. A state park with cabins and a lake would cost $60.",
+      "lines": [
+        {
+          "who": "Pat",
+          "text": "Okay, reunion time. Same resort as always, or does anyone have another idea?"
+        }
+      ],
+      "options": [
+        {
+          "text": "So I've been thinking about the reunion a lot, and looking at places, and there are so many factors, like cost and distance, and I made a spreadsheet, so...",
+          "tag": "Buries the point",
+          "why": "Almost thirty words in, and nobody knows what you're proposing."
+        },
+        {
+          "text": "I'd like us to try the state park. The resort is $400 each, the park $60, with cabins and a lake. Vote by Friday?",
+          "tag": "Point first",
+          "why": "The ask, one clear contrast, and a next step."
+        },
+        {
+          "text": "Everyone's sick of the resort and nobody can afford it. We'd be crazy not to switch. Trust me on this.",
+          "tag": "Pressures",
+          "why": "It speaks for people who haven't spoken and gives no facts."
+        }
+      ],
+      "best": 1,
+      "principle": "Lead with the ask, show one clear contrast, and end with what you want them to do."
+    },
+    {
+      "id": "personal-26-p1",
+      "day": 26,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft message to your partner",
+      "setup": "You want a camper van. It costs about $40,000. The two of you take two trips a year and usually pay $120 a night for hotels. You have drafted your pitch.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Hotels can run up to $300 a night, so the van basically pays for itself. We'd be saving money from the first trip. What do you think?"
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "true",
+        "open"
+      ],
+      "tell": "It quotes the priciest hotel night and leaves out the $40,000 and how rarely you'd use it.",
+      "why": "A picked number can win the moment. When the full math comes out, your next pitch is worth less.",
+      "line": "I'd love a camper van. It's about $40,000, so it won't pay for itself. Can we look at the numbers Saturday?"
+    },
+    {
+      "id": "personal-27-s1",
+      "day": 27,
+      "type": "say",
+      "ctx": "Living room · Tuesday evening",
+      "setup": "For a year you and your partner have talked loosely about moving closer to your family, three states away. Nothing has been decided. You bring it up again.",
+      "lines": [
+        {
+          "who": "Morgan",
+          "text": "We'll figure it out. Let's just see how the year goes."
+        }
+      ],
+      "ask": "Ask what it depends on, for a date and for a next step. Don't settle for \"we'll see.\"",
+      "secs": 45,
+      "model": [
+        "I don't want to leave it at \"we'll see\" for another year. I'd like an hour this Sunday to talk about the move. Two questions: what would you need to know to feel good about it, and by when could we decide? I'll bring rent numbers for both cities. Does Sunday at ten work?",
+        "I hear you, and I need more than \"we'll see.\" This matters to me. Could we sit down Saturday morning and each say what the decision depends on for us? I'd also like us to pick a date to decide by, even if the answer is no. I'll make the coffee."
+      ],
+      "note": "\"Even if the answer is no\" matters. You're asking for a decision, not for your way."
+    },
+    {
+      "id": "personal-27-r1",
+      "day": 27,
+      "type": "reply",
+      "ctx": "Phone call with your sister",
+      "setup": "Your mother moved into a care home in March. Her house has stood empty since, and you and your sister own the decision together. You raise it for the third time.",
+      "lines": [
+        {
+          "who": "Mia",
+          "text": "Let's not rush into anything with Mom's house. These things sort themselves out."
+        }
+      ],
+      "options": [
+        {
+          "text": "Yeah, okay, you're probably right. I guess we'll just see what happens with it.",
+          "tag": "Gives in",
+          "why": "A third \"we'll see\" means the calendar decides for you both."
+        },
+        {
+          "text": "No. We're deciding today. I'm tired of waiting on you, and so is the tax bill.",
+          "tag": "Pressures",
+          "why": "It forces a clock on her and makes her the problem."
+        },
+        {
+          "text": "I don't want to rush either. What would each of us need to know to decide? Could we talk on the 15th?",
+          "tag": "Asks first",
+          "why": "It asks what the decision depends on and puts a date on it."
+        }
+      ],
+      "best": 2,
+      "principle": "A big shared decision needs three things said out loud: what it depends on, who decides, and by when."
+    },
+    {
+      "id": "personal-27-p1",
+      "day": 27,
+      "type": "spot",
+      "ctx": "Apartment · early in the month",
+      "setup": "You and your roommate share a lease that ends in two months. Notice is due to the landlord by the 1st. You ask whether he plans to renew.",
+      "lines": [
+        {
+          "who": "Chris",
+          "text": "Probably, yeah. I like it here, and I don't want to move again. I'm just waiting on a couple of things. I'll let you know soon, okay?"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "strategic-vagueness",
+      "why": "You can't tell whether \"soon\" has a date behind it, or what the couple of things are.",
+      "innocent": "He's waiting on something real, like a job answer, and will tell you the day he hears.",
+      "other": "\"Soon\" has no date, so the 1st arrives and the choice gets made by default.",
+      "move": "ask",
+      "line": "Got it. When will you know? Notice is due on the 1st, so I need your answer by the 25th."
+    }
+  ],
+  "missions": {
+    "1": "Count the asks from family, friends, roommates and the group chat today, down to \"can you grab milk?\", and change nothing.",
+    "2": "When someone at home or a friend asks for a small favor, a plan or a ride, say you'll check, and name when you'll answer.",
+    "3": "In one ordinary chat with a relative, friend or roommate, find out one thing about their week that you didn't know.",
+    "4": "Turn down one small thing at home or from a friend, like seconds, a show or a spare ticket, in one kind sentence.",
+    "5": "When a relative or friend asks a second time after your no, answer warmly in almost the same words, or rehearse three pushes with someone you trust.",
+    "6": "Go back to one small yes you gave a friend or relative too fast, and say plainly what you can do instead.",
+    "7": "Call or sit down with one friend or relative, ask about their week, and follow up twice before you talk about yours.",
+    "8": "Send one message to a relative, friend or roommate with the ask in the first sentence: who brings what, who pays what, or which day.",
+    "9": "Suggest one thing at home, such as a meal, a weekend plan or a chore swap, with one reason they care about and one example.",
+    "10": "When you propose a plan to your partner, family or roommates, name their likely worry first, then give your answer to it.",
+    "11": "Before you argue for a plan at home, ask what worries them most about it, and say their answer back before you reply.",
+    "12": "Say one thing early at a family meal, on a group call or in the group chat, while the plan is still open.",
+    "13": "Thank one person at home by name for work that usually goes unseen, and mention one thing you handled this week as a plain fact.",
+    "14": "Thank someone at home or a friend for one particular thing they did, and say what it made easier for you.",
+    "15": "Take one request from family or friends, or one ad, through the five checks, starting with the kindest explanation you can think of.",
+    "16": "When a relative or friend wants an answer by a certain day, ask kindly what's driving the date, or let one online offer sit for 24 hours.",
+    "17": "Pick one thing you share at home, such as a streaming plan, a membership or a standing favor, and ask yourself whether you'd agree to all of it today.",
+    "18": "When \"everybody thinks so\" or \"Mom says\" comes up, ask one curious question: who said what, or what a third option would be.",
+    "19": "After one family or household conversation, write five plain lines on what was said and agreed, and keep them or send them.",
+    "20": "With someone you love, name one particular thing you appreciate about them, and voice one small preference, like which night you'd rather stay in.",
+    "21": "List three relatives or friends who dealt plainly with you this week, and tell one of them thanks.",
+    "22": "Ask a relative, friend or roommate for one small thing you'd usually do without, and write your guess at the answer first.",
+    "23": "When someone close brings you a problem, spend ten minutes on what happened the most recent time, and hold your advice until they ask.",
+    "24": "For one shared cost, such as rent, a trip, a gift or a big purchase, write your number and your limit, and look up two real prices.",
+    "25": "Answer one request at home with a trade, such as \"If I cook, then you do the dishes,\" or offer two options you'd be glad to do.",
+    "26": "Give your sixty seconds to someone at home or a friend, about something you'd like to do together, then ask what they took from it.",
+    "27": "Ask the person involved for a set time to talk through one big shared decision, and say what you'd like to settle.",
+    "28": "Pick one person close to you, share the next thing you'll practice, and name the date they should ask how it's going."
+  },
+  "roleplays": [
+    {
+      "id": "personal-rp1",
+      "title": "Hosting again this year",
+      "fromDay": 5,
+      "scene": "A phone call in early November, while you are cooking dinner.",
+      "them": "Carmen, your older sister, who organizes every family holiday and is stretched thin",
+      "want": "wants you to host the family Thanksgiving for the fourth year in a row",
+      "you": "You have already decided not to host this year. You would be glad to bring two dishes wherever it is held.",
+      "pushes": [
+        "surprise that it's even a question",
+        "a compliment about your cooking",
+        "\"it's only one day\"",
+        "a mention that everyone already assumes it's at your place"
+      ],
+      "yield": "you state your answer clearly twice in nearly the same words, or offer a trade she could live with",
+      "checks": [
+        "Was my answer in my first sentence?",
+        "Did I add a second reason?",
+        "Did I stay warm while I repeated it?"
+      ]
+    },
+    {
+      "id": "personal-rp2",
+      "title": "The Tuesday choir",
+      "fromDay": 6,
+      "scene": "A phone call on Sunday evening, two days after the party where you said yes.",
+      "them": "Kevin, a warm, organized friend who sings in a community choir and has already given the director your name",
+      "want": "wants you to keep the yes you gave at the party: twelve Tuesday rehearsals and two concerts this fall",
+      "you": "You said yes too fast. You can't give up twelve Tuesdays. You'd gladly come to both concerts and help set up, and you want to say so plainly.",
+      "pushes": [
+        "disappointment",
+        "\"but you said yes\"",
+        "\"I already gave the director your name\"",
+        "\"it's only Tuesday nights\""
+      ],
+      "yield": "you say plainly that your answer has changed and what you can do instead",
+      "checks": [
+        "Did I change my answer without a long apology?",
+        "Did I say what I can do?",
+        "Did I give a clear new answer?"
+      ]
+    },
+    {
+      "id": "personal-rp3",
+      "title": "An aide for Dad",
+      "fromDay": 10,
+      "scene": "A video call with your brother on Sunday afternoon.",
+      "them": "Derek, your older brother, polite, careful with money and not yet convinced",
+      "want": "wants to hear your idea, then asks about the cost, about the risk and about the timing, one question at a time",
+      "you": "You propose hiring an aide for your father two mornings a week, with the cost split between the two of you. You have about a minute to make the case.",
+      "pushes": [
+        "a question about the cost",
+        "a question about what could go wrong",
+        "\"why now?\"",
+        "no praise for the idea"
+      ],
+      "yield": "you name his strongest worry yourself and answer it",
+      "checks": [
+        "Was my ask in the first sentence?",
+        "Was my main reason one that Derek cares about?",
+        "Did I name the strongest objection and answer it?"
+      ]
+    },
+    {
+      "id": "personal-rp4",
+      "title": "Grandma's recipe book",
+      "fromDay": 13,
+      "scene": "A family brunch, a week after the recipe books were handed out. Relatives are asking how the book came together.",
+      "them": "Nicole, your upbeat sister, who tells a good story and rounds things off to \"we\"",
+      "want": "wants to tell the relatives how the book came together, then move on to the next story",
+      "you": "You collected forty of your grandmother's recipes, typed them and had the book printed. Nicole took the cover photo. You want your part known, without a fight.",
+      "pushes": [
+        "\"oh, you know what I mean\"",
+        "a joke about you keeping score",
+        "\"it was a team effort\"",
+        "a quick change of subject"
+      ],
+      "yield": "you state your part as a plain fact and credit her by name for hers",
+      "checks": [
+        "Did I state my part in one plain sentence?",
+        "Did I credit Nicole by name for something true?",
+        "Did I accuse her of anything?"
+      ]
+    },
+    {
+      "id": "personal-rp5",
+      "title": "The family cruise",
+      "fromDay": 16,
+      "scene": "Your father calls at nine in the evening with a booking page open.",
+      "them": "Frank, your father, excited about a family cruise next spring. If you ask, he checks and finds the cabins are on hold until Friday.",
+      "want": "wants your yes and a $500 deposit tonight",
+      "you": "You would like to go, and you need to check dates and money first. You want to ask about the clock without spoiling his excitement.",
+      "pushes": [
+        "\"the price could go up\"",
+        "\"your sister already said yes\"",
+        "\"I have the page open right now\"",
+        "\"it would mean a lot to your mother\""
+      ],
+      "yield": "you ask what's driving tonight and say when you will answer",
+      "checks": [
+        "Did I ask what's driving the date?",
+        "Did I say what I'll do if it can't wait?",
+        "Did I stay curious instead of accusing?"
+      ]
+    },
+    {
+      "id": "personal-rp6",
+      "title": "The summer guest",
+      "fromDay": 25,
+      "scene": "The apartment kitchen on a weeknight.",
+      "them": "Keisha, an easygoing roommate who is happy and hasn't thought about the bills",
+      "want": "wants her boyfriend to stay through August, with rent and utilities left as they are",
+      "you": "You don't mind him staying. You want a fair exchange, such as utilities split three ways and a place for him in the chore rotation.",
+      "pushes": [
+        "\"he's barely here\"",
+        "\"he's so helpful around the place\"",
+        "\"it's only for the summer\"",
+        "\"we never had rules about guests\""
+      ],
+      "yield": "you offer a clear trade in \"If..., then...\" form that she could live with",
+      "checks": [
+        "Did I trade instead of giving in or refusing?",
+        "Did I use \"If..., then...\"?",
+        "Did my tone stay friendly?"
+      ]
+    },
+    {
+      "id": "personal-rp7",
+      "title": "Buy, or rent another year",
+      "fromDay": 27,
+      "scene": "The talk you asked for, at the kitchen table on Saturday morning.",
+      "them": "Taylor, your partner, loving, careful with money, and quick to say \"let's see how things go\"",
+      "want": "wants to put off deciding whether the two of you buy a home this year",
+      "you": "You want to leave with three things: what the decision depends on for each of you, a date to decide by, and one next step.",
+      "pushes": [
+        "\"let's see how the year goes\"",
+        "\"it's not a good time with work\"",
+        "\"we don't have to decide now\"",
+        "a move to a lighter subject"
+      ],
+      "yield": "you ask what the decision depends on and for a date, and then Taylor gives specifics",
+      "checks": [
+        "Did I ask what the decision depends on, or for a date?",
+        "Did I let a vague answer pass?",
+        "Did we end with a next step?"
+      ]
+    }
+  ]
+}

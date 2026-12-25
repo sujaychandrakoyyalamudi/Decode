@@ -1,0 +1,2189 @@
+{
+  "id": "tech",
+  "name": "Tech & Engineering",
+  "items": [
+    {
+      "id": "tech-02-s1",
+      "day": 2,
+      "type": "say",
+      "ctx": "Stand-up · last minute",
+      "setup": "Stand-up is wrapping up. Your tech lead adds one more thing and looks at you. You haven't checked what else is on your board this week.",
+      "lines": [
+        {
+          "who": "Luis",
+          "text": "One more thing before we drop. Can you own the runbook for next week's certificate rotation? I only need a name for the ticket."
+        }
+      ],
+      "ask": "Buy time. Give a time, then stop talking.",
+      "push": [
+        "It's only a name for now. We can sort out the details later."
+      ],
+      "secs": 10,
+      "model": [
+        "Let me look at my board and tell you by two today.",
+        "I'll check what's on my plate and give you an answer by two."
+      ],
+      "note": "After the push, the same line again is enough: \"You'll have my answer by two.\""
+    },
+    {
+      "id": "tech-02-r1",
+      "day": 2,
+      "type": "reply",
+      "ctx": "Chat message · 5:40 pm",
+      "setup": "You're packing up for the day. A designer you work with messages you about a client call. You haven't looked at tomorrow's calendar.",
+      "lines": [
+        {
+          "who": "Diego",
+          "text": "Any chance you could join the client call at 8 tomorrow to explain the API limits? I told them I'd confirm tonight."
+        }
+      ],
+      "options": [
+        {
+          "text": "Let me check my morning and tell you by seven tonight.",
+          "tag": "Buys time",
+          "why": "It names a time that still lets him confirm tonight, and it needs no apology."
+        },
+        {
+          "text": "Sure, I can make 8 work. Send me the invite and I'll be there.",
+          "tag": "Gives in",
+          "why": "You agreed before you looked, so any clash tomorrow is now yours to fix."
+        },
+        {
+          "text": "Oh no, I'm so sorry. Mornings are rough for me, and I'd hate to let you down. Sorry.",
+          "tag": "Apologizes",
+          "why": "Two apologies and no answer. He still can't confirm anything tonight."
+        }
+      ],
+      "best": 0,
+      "principle": "Moving the answer to a time you pick is a full answer, and it needs no apology."
+    },
+    {
+      "id": "tech-02-p1",
+      "day": 2,
+      "type": "spot",
+      "ctx": "Chat message · mid-incident",
+      "setup": "You are on call and halfway through a production incident. The product manager messages you directly.",
+      "lines": [
+        {
+          "who": "Raj",
+          "text": "Sorry to grab you mid-incident. Quick one: I'm in the roadmap review and they want a date for offline mode. Is March 15 OK? I can't leave it blank, and I'm typing it in now."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "ambush-ask",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "A date for a whole feature, asked for mid-incident, and typed into the roadmap while you're still reading.",
+      "why": "Caught mid-task with people waiting, you reach for the answer that ends the interruption fastest.",
+      "move": "pause",
+      "line": "I can't give a date mid-incident. Put TBD for now, and I'll get back to you by four tomorrow."
+    },
+    {
+      "id": "tech-03-s1",
+      "day": 3,
+      "type": "say",
+      "ctx": "Pull request thread",
+      "setup": "You posted that your change passes every test on your machine and is ready for Friday's release. The QA engineer replies in the thread.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "All green on my machine. Ready for Friday."
+        },
+        {
+          "who": "Rosa",
+          "text": "That's the third build this week where login broke on staging. I can't sign off on Friday like this."
+        }
+      ],
+      "ask": "Say in one sentence what Rosa is trying to get done. Then ask her one real question.",
+      "secs": 15,
+      "model": [
+        "You want a build you can sign off on Friday without surprises. What does staging do that my machine doesn't?",
+        "Sounds like you need login to hold on staging before you sign. Which step fails for you?"
+      ],
+      "note": "Notice the pull to defend your tests. Her goal comes first, your tests second."
+    },
+    {
+      "id": "tech-03-r1",
+      "day": 3,
+      "type": "reply",
+      "ctx": "Video call · weekly check-in",
+      "setup": "The bulk import feature is two weeks late. The product manager opens your weekly call.",
+      "lines": [
+        {
+          "who": "Hannah",
+          "text": "Sales asks me every day when bulk import ships, and I have nothing to tell them."
+        }
+      ],
+      "options": [
+        {
+          "text": "It's not all on me. The spec changed twice, the API team was late, and I lost a week to the outage.",
+          "tag": "Over-explains",
+          "why": "She asked for something to tell sales. This answers a charge she didn't make."
+        },
+        {
+          "text": "So you need something you can tell sales. Would a date range do, or do they need a firm day?",
+          "tag": "Asks first",
+          "why": "It names what she needs and asks one question that moves it forward."
+        },
+        {
+          "text": "I'm sorry, I know, I'm really sorry. I'll work the weekend and try to catch up.",
+          "tag": "Apologizes",
+          "why": "It's about how you look, and she still has nothing to tell sales."
+        }
+      ],
+      "best": 1,
+      "principle": "Say what the other person needs before you say anything about yourself."
+    },
+    {
+      "id": "tech-03-p1",
+      "day": 3,
+      "type": "spot",
+      "ctx": "Sprint planning · whole team",
+      "setup": "Nine people are on the call, and it is nearly over. You fixed two billing bugs last month. The engineering manager stops at one last unassigned ticket.",
+      "lines": [
+        {
+          "who": "Elena",
+          "text": "Before everyone drops: I need an owner for the refund bug, and you know billing better than anyone here. Will you take it? If your plate's full, say so, and Nate and I will split it."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "public-corner",
+      "why": "She asks in front of everyone and adds praise, but the no is real and she says what happens if you pass.",
+      "line": "Thanks. I can take it if it can wait until Wednesday."
+    },
+    {
+      "id": "tech-04-s1",
+      "day": 4,
+      "type": "say",
+      "ctx": "Chat message · Tuesday morning",
+      "setup": "An engineer on another team is starting a weekly meetup. You don't want another standing meeting.",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "We're starting a frontend guild, Thursdays at 5. Want in? I can add you to the invite right now."
+        }
+      ],
+      "ask": "Say no in one sentence. A true reason or none.",
+      "secs": 8,
+      "model": [
+        "Thanks for asking, but I'm going to pass on the guild.",
+        "Thanks, but another weekly meeting doesn't work for me."
+      ],
+      "note": "Leave out \"maybe later\" unless you mean it."
+    },
+    {
+      "id": "tech-04-r1",
+      "day": 4,
+      "type": "reply",
+      "ctx": "Email · third follow-up",
+      "setup": "A sales rep for a monitoring tool has emailed you three times. Your team is happy with its current setup and isn't looking to change.",
+      "lines": [
+        {
+          "who": "Chris",
+          "text": "Could I get 30 minutes next week to show you the platform? I think you'd be surprised."
+        }
+      ],
+      "options": [
+        {
+          "text": "I'd love to, but our budget is frozen until next year, so it's out of my hands.",
+          "tag": "Invents an excuse",
+          "why": "It isn't true, and it tells him exactly when to write again."
+        },
+        {
+          "text": "Maybe at some point. Things are busy right now, so try me again in a few weeks?",
+          "tag": "Vague",
+          "why": "A maybe is an invitation. You'll be writing this email again next month."
+        },
+        {
+          "text": "Thanks, but we're not looking to change tools, so I'll pass on the demo.",
+          "tag": "Clear and calm",
+          "why": "One sentence, one true reason, and nothing left to follow up on."
+        }
+      ],
+      "best": 2,
+      "principle": "A true no in one sentence leaves nothing to chase, while an invented excuse or a maybe invites the next email."
+    },
+    {
+      "id": "tech-04-p1",
+      "day": 4,
+      "type": "spot",
+      "ctx": "Team retro · action items",
+      "setup": "The team agrees the onboarding wiki is out of date. No one has offered to fix it. A senior engineer turns to you.",
+      "lines": [
+        {
+          "who": "Kate",
+          "text": "You write clearer docs than anyone on the team. Everyone still uses your setup guide. You should own the wiki rewrite. I'll put your name on the action item."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "praise-and-dump",
+      "checks": [
+        "debt",
+        "fog"
+      ],
+      "tell": "The compliment is the whole case. There's no size, no date and no question, and your name is already going on the item.",
+      "why": "The work and the compliment arrive as one package, so a no to one feels like a no to both.",
+      "move": "hold",
+      "line": "Thank you. I'm going to pass on owning the wiki rewrite."
+    },
+    {
+      "id": "tech-05-s1",
+      "day": 5,
+      "type": "say",
+      "ctx": "Chat message · release day",
+      "setup": "This morning you told Ben you won't approve his pull request until it has tests. The release branch is cut at four. He messages again.",
+      "lines": [
+        {
+          "who": "Ben",
+          "text": "Can you just approve it? I'll add the tests in a follow-up, promise."
+        }
+      ],
+      "ask": "Hold your answer. Same words, no new reasons.",
+      "push": [
+        "It's a twelve-line change.",
+        "The branch is cut in an hour, and this will miss it."
+      ],
+      "secs": 10,
+      "model": [
+        "I hear you, and I'm not approving it without the tests.",
+        "I get that it's tight. It still needs the tests before I approve."
+      ],
+      "note": "If you want to help, offer a trade: \"Add one test for the main path and I'll review it right away.\""
+    },
+    {
+      "id": "tech-05-r1",
+      "day": 5,
+      "type": "reply",
+      "ctx": "Stand-up · the next morning",
+      "setup": "Yesterday you told your director you'd have a real estimate for the permissions rewrite on Thursday, after the spike. He raises it again in front of the team.",
+      "lines": [
+        {
+          "who": "Victor",
+          "text": "Just ballpark it for me. Two weeks? Three? I won't hold you to it."
+        }
+      ],
+      "options": [
+        {
+          "text": "Fine. If I had to guess right now, call it two weeks. Maybe three with testing.",
+          "tag": "Caves on the push",
+          "why": "A guess said aloud tends to become the plan, and Thursday's real number has to argue with it."
+        },
+        {
+          "text": "I'll have a real number Thursday, after the spike. I'm not going to guess before then.",
+          "tag": "Holds",
+          "why": "Same answer as yesterday, no new reasons, and a date he can plan around."
+        },
+        {
+          "text": "I can't, because the old code is a mess, the vendor API is undocumented, and my last guess went badly.",
+          "tag": "Over-explains",
+          "why": "Each reason is something to argue with. \"How bad can the old code be?\""
+        }
+      ],
+      "best": 1,
+      "principle": "A pause is an answer too, and it holds up best when you repeat it in the same words."
+    },
+    {
+      "id": "tech-05-p1",
+      "day": 5,
+      "type": "spot",
+      "ctx": "Email · second message",
+      "setup": "Two weeks ago a recruiter wrote to you about a staff engineer role. You read it and never replied. Today a second email arrives.",
+      "lines": [
+        {
+          "who": "Jamal",
+          "text": "Trying once more on the staff role, since I never heard back. The range is $190,000 to $220,000. If this is a bad time, tell me and I'll close the file. Thanks either way!"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "wear-down",
+      "why": "It's one follow-up after two weeks of silence, and it hands you an easy way to say no.",
+      "line": "Thanks for following up. I'm going to pass on this one, so please close the file."
+    },
+    {
+      "id": "tech-06-s1",
+      "day": 6,
+      "type": "say",
+      "ctx": "Chat message · next morning",
+      "setup": "In yesterday's planning you said yes to moving the cron jobs to the new scheduler by Friday. Last night you saw it collides with audit prep. You could finish by Wednesday the 14th.",
+      "lines": [
+        {
+          "who": "Grace",
+          "text": "Morning! Thanks again for grabbing the cron jobs for Friday."
+        }
+      ],
+      "ask": "Go back plainly. Say what you can do.",
+      "secs": 15,
+      "model": [
+        "About the cron jobs. I've thought about it since, and I can't do Friday. I can have them moved by Wednesday the 14th.",
+        "I need to change my answer on the cron jobs. Friday won't work. Wednesday the 14th will."
+      ],
+      "note": "One \"I should have checked first\" is plenty. Then the new date."
+    },
+    {
+      "id": "tech-06-r1",
+      "day": 6,
+      "type": "reply",
+      "ctx": "Chat message · day after review",
+      "setup": "In yesterday's design review for the price cache, you had a concern about stale prices and didn't raise it. The author messages you.",
+      "lines": [
+        {
+          "who": "Wei",
+          "text": "Thanks for coming yesterday. Since nobody objected, I'm starting the build this afternoon."
+        }
+      ],
+      "options": [
+        {
+          "text": "Sounds good. Hopefully the cache behaves once real traffic hits it. I guess we'll find out in production, right?",
+          "tag": "Hints",
+          "why": "The worry is in there somewhere, but he'd have to guess what it is."
+        },
+        {
+          "text": "I'm so sorry, I should have said this yesterday, it's probably nothing and I feel bad bringing it up now.",
+          "tag": "Apologizes",
+          "why": "Three apologies in, the concern itself still hasn't been said."
+        },
+        {
+          "text": "Before you start: I've thought about it since, and I have one concern I didn't raise. Stale prices after an update. Ten minutes today?",
+          "tag": "Reopens",
+          "why": "It goes back plainly, names the concern and offers a next step."
+        }
+      ],
+      "best": 2,
+      "principle": "A point made a day late still counts if you go back early, say it plainly and offer a next step."
+    },
+    {
+      "id": "tech-06-p1",
+      "day": 6,
+      "type": "spot",
+      "ctx": "Email · Wednesday",
+      "setup": "On Monday you told an account manager you would look into a customer's single sign-on bug. You gave no date. A workaround would take two days, the full fix a week.",
+      "lines": [
+        {
+          "who": "Tess",
+          "text": "Great news: I told the customer the sign-on fix will be in Friday's build, and they were thrilled. Thanks so much for making this happen. I knew I could count on you."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "assumed-yes",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "You said you'd look. A Friday date was promised for you and is reported back as settled.",
+      "why": "A promise made in your name feels like yours to keep, even though you never made it.",
+      "move": "trade",
+      "line": "I said I'd look. I didn't say Friday. I can have a workaround by Friday or the full fix next Wednesday. Which helps more?"
+    },
+    {
+      "id": "tech-07-s1",
+      "day": 7,
+      "type": "say",
+      "ctx": "Design review · video call",
+      "setup": "You built the new settings page from the approved mockups. In the review, the designer shares her screen.",
+      "lines": [
+        {
+          "who": "Maya",
+          "text": "Something about this flow feels off to me. I think the whole page needs a rebuild."
+        }
+      ],
+      "ask": "Pick one move: pause, ask, no, repeat or reopen. Then say it.",
+      "secs": 10,
+      "model": [
+        "Tell me more about what feels off.",
+        "Before I rebuild anything, which step felt wrong when you clicked through?"
+      ],
+      "note": "Ask is the move here. You can't say yes or no to a rebuild until you know what's wrong."
+    },
+    {
+      "id": "tech-07-s2",
+      "day": 7,
+      "type": "say",
+      "ctx": "Phone call · Thursday",
+      "setup": "A recruiter you've spoken with once calls about the next step for a backend role you're curious about. You haven't looked at your weekend.",
+      "lines": [
+        {
+          "who": "Pete",
+          "text": "The hiring manager wants to move fast. Could you do the take-home this weekend? It's about six hours."
+        }
+      ],
+      "ask": "Choose your move and say it. If he pushes, say it again.",
+      "push": [
+        "A quick yes now keeps you at the top of the pile."
+      ],
+      "secs": 10,
+      "model": [
+        "Let me look at my weekend and email you by noon tomorrow.",
+        "I'll check what I've got going on and give you an answer by noon tomorrow."
+      ],
+      "note": "After the push, repeat it: \"You'll have my answer by noon tomorrow.\""
+    },
+    {
+      "id": "tech-07-r1",
+      "day": 7,
+      "type": "reply",
+      "ctx": "Chat message · another team",
+      "setup": "A senior engineer on another team writes to you. You have no room this week, and the pipeline belongs to his team.",
+      "lines": [
+        {
+          "who": "Amir",
+          "text": "Nobody over here reads pipeline logs the way you do. Could you fix our flaky deploy job this week?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Thanks, that's kind. I don't have room for it this week.",
+          "tag": "Clear and calm",
+          "why": "It accepts the compliment and answers the request, in one breath."
+        },
+        {
+          "text": "Well, if nobody else can, send me the logs and I'll try to look tonight.",
+          "tag": "Gives in",
+          "why": "The compliment did the work, and your evening is now his deploy job."
+        },
+        {
+          "text": "I would, but I'm out Thursday and Friday, so I really can't.",
+          "tag": "Invents an excuse",
+          "why": "It isn't true, and it falls apart when he sees you online Thursday."
+        }
+      ],
+      "best": 0,
+      "principle": "A compliment doesn't change your calendar, so thank them for it and answer the request on its own."
+    },
+    {
+      "id": "tech-07-p1",
+      "day": 7,
+      "type": "spot",
+      "ctx": "Chat message · after an outage",
+      "setup": "You joined the team two months ago, and you were on call during Tuesday's outage. On Wednesday the site reliability lead messages you.",
+      "lines": [
+        {
+          "who": "Tasha",
+          "text": "Hey, quick heads-up: I've put you down to write the postmortem for Tuesday and present it at Thursday's review. Thanks for jumping on the outage so fast."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "assumed-yes",
+      "why": "You can't tell whether this is the team's standing rule for whoever was on call, or a decision made without you.",
+      "innocent": "Whoever was on call writes the postmortem, and she is filling in the form.",
+      "other": "Nobody wanted it, so your name went in without a question.",
+      "move": "ask",
+      "line": "Thanks for the heads-up. Is that the standing rule for on-call, or were you looking for a volunteer?"
+    },
+    {
+      "id": "tech-08-s1",
+      "day": 8,
+      "type": "say",
+      "ctx": "Stand-up · your turn",
+      "setup": "Your data backfill script has to run before Friday's release, and it needs a review first. Ravi is the only other person who knows the schema.",
+      "lines": [
+        {
+          "who": "Asha",
+          "text": "You're up. Anything blocking you?"
+        }
+      ],
+      "ask": "Put the ask in your first sentence. End with a next step.",
+      "secs": 20,
+      "model": [
+        "I need a review of the backfill script by Thursday noon. It has to run before Friday's release. Ravi, can you take it?",
+        "Ravi, could you review my backfill script by Thursday noon? Friday's release depends on it. I'll send the link after this."
+      ],
+      "note": "How the script works can wait. Lead with what you need and by when."
+    },
+    {
+      "id": "tech-08-r1",
+      "day": 8,
+      "type": "reply",
+      "ctx": "Ticket comment · access request",
+      "setup": "You're a data engineer. For three days you've waited on read access to the billing replica. Without it, the finance report slips a week. The infra lead comments on your ticket.",
+      "lines": [
+        {
+          "who": "Olu",
+          "text": "Saw your ping. What do you need from us?"
+        }
+      ],
+      "options": [
+        {
+          "text": "So, back in March we started the finance report on the warehouse, but the numbers lagged, so we looked at the replica, and anyway, long story, access.",
+          "tag": "Buries the point",
+          "why": "The ask arrives as the last word, after he has stopped reading."
+        },
+        {
+          "text": "I need read access to the billing replica by Wednesday. Without it the finance report slips a week. Can you approve it today?",
+          "tag": "Point first",
+          "why": "The ask, the date and the reason, then one clear next step."
+        },
+        {
+          "text": "Whenever someone has a minute, it'd be great if the access thing could move along. No rush, I know you're slammed.",
+          "tag": "Vague",
+          "why": "No date and \"no rush\" tell him this can wait, and it can't."
+        }
+      ],
+      "best": 1,
+      "principle": "Lead with what you need and by when, and keep the background for when someone asks."
+    },
+    {
+      "id": "tech-08-p1",
+      "day": 8,
+      "type": "spot",
+      "ctx": "1:1 · your manager",
+      "setup": "You asked your manager whether the search rewrite you proposed will be funded next quarter. Two teammates are waiting to hear before they pick their next project.",
+      "lines": [
+        {
+          "who": "Omar",
+          "text": "I can't promise you anything yet. We're in budget review on the 12th, and I'll tell you that afternoon, yes or no."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "strategic-vagueness",
+      "why": "He says he can't promise, names the date he'll know, and commits to telling you either way.",
+      "line": "Thanks for being clear. I'll plan on hearing from you on the 12th."
+    },
+    {
+      "id": "tech-09-s1",
+      "day": 9,
+      "type": "say",
+      "ctx": "Sprint planning · tech debt",
+      "setup": "You want a canary step added to deploys. Two of last month's three rollbacks hit every customer before anyone noticed. Your manager cares most about late-night pages.",
+      "lines": [
+        {
+          "who": "Aisha",
+          "text": "We have room for one tech-debt item this sprint. What's yours?"
+        }
+      ],
+      "ask": "One reason she cares about, one fact. Then stop.",
+      "secs": 20,
+      "model": [
+        "I'd suggest a canary step, because it cuts late-night pages. Two of last month's three rollbacks hit every customer before anyone noticed.",
+        "A canary step in deploys. It means fewer pages for the team. Last month, two of our three rollbacks reached every customer before anyone noticed."
+      ],
+      "note": "You have other good reasons. Save them for when she asks."
+    },
+    {
+      "id": "tech-09-r1",
+      "day": 9,
+      "type": "reply",
+      "ctx": "Planning thread · chat",
+      "setup": "You want the flaky-test cleanup done before the coupon feature. Last sprint the team lost two days re-running failed pipelines. The product manager owns the coupon date.",
+      "lines": [
+        {
+          "who": "Noah",
+          "text": "Why should test cleanup go ahead of coupons?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Because it gets coupons out sooner. Last sprint we lost two days re-running failed pipelines.",
+          "tag": "Clear and calm",
+          "why": "One reason, and it's his: the coupon date. One fact to back it."
+        },
+        {
+          "text": "It's cleaner, it's what good teams do, the tooling is better now, and people have complained about it for months.",
+          "tag": "Over-explains",
+          "why": "Four reasons, none of them about coupons, and no fact behind any."
+        },
+        {
+          "text": "It's just best practice. Trust me, we'll all be happier once it's done.",
+          "tag": "Vague",
+          "why": "\"Trust me\" gives him nothing he can repeat to his own boss."
+        }
+      ],
+      "best": 0,
+      "principle": "One reason the listener cares about, plus one fact, beats a list of reasons you care about."
+    },
+    {
+      "id": "tech-09-p1",
+      "day": 9,
+      "type": "spot",
+      "ctx": "Design review · benchmark slide",
+      "setup": "A staff engineer proposes rewriting the notification service in a new language. Nearly every request to it reads from the database. The health check does not. He shows his benchmark slide.",
+      "lines": [
+        {
+          "who": "Mateo",
+          "text": "The prototype did 40,000 requests a second on the health-check endpoint. That's ten times what we run today, so I'd say the case is made. I'd like sign-off before we leave this room."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "cherry-picked",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "One number from the one endpoint that does no database work stands in for the whole service, and sign-off is wanted before anyone can test more.",
+      "why": "A big, precise figure sounds like the whole picture, so few people ask what a typical request does.",
+      "move": "ask",
+      "line": "What does it do on a typical request, with auth and the database call? I'd want that number before we sign off."
+    },
+    {
+      "id": "tech-10-s1",
+      "day": 10,
+      "type": "say",
+      "ctx": "Architecture review · five minutes",
+      "setup": "You want to shut down version 1 of the public API. Three customers still call it, and that's the first thing anyone will ask about.",
+      "lines": [
+        {
+          "who": "Marcus",
+          "text": "You asked for five minutes on the old API. Go ahead."
+        }
+      ],
+      "ask": "Name the strongest objection yourself, then answer it.",
+      "secs": 20,
+      "model": [
+        "Let's retire v1. The obvious worry is the three customers still on it. I'd give ninety days' notice and migrate them myself.",
+        "I want to shut down v1. You'll ask about the three customers on it. My plan: ninety days' notice, and I move each one myself."
+      ],
+      "note": "If you raise a worry, answer it in the same breath."
+    },
+    {
+      "id": "tech-10-r1",
+      "day": 10,
+      "type": "reply",
+      "ctx": "1:1 · tech lead",
+      "setup": "You've proposed running the auto-formatter over the whole repository. It would produce one huge commit that conflicts with every open branch.",
+      "lines": [
+        {
+          "who": "Ruth",
+          "text": "I read your formatter proposal. Convince me."
+        }
+      ],
+      "options": [
+        {
+          "text": "It makes every file consistent and ends the style arguments in review. I can set it up by Thursday.",
+          "tag": "Dodges",
+          "why": "The benefits are real. The worry she already has goes unanswered."
+        },
+        {
+          "text": "The obvious worry is one giant commit that breaks every open branch. I'd run it Friday night and rebase anyone's branch that conflicts.",
+          "tag": "Names it",
+          "why": "It says her objection before she does, and gives a plan for it."
+        },
+        {
+          "text": "I know it'll make a huge diff and break people's branches, which is a real problem. But I still think it's worth it.",
+          "tag": "Vague",
+          "why": "It raises the worry and leaves it hanging, which is worse than not raising it."
+        }
+      ],
+      "best": 1,
+      "principle": "Name the strongest objection yourself and answer it, because raising it without an answer is worse than silence."
+    },
+    {
+      "id": "tech-10-p1",
+      "day": 10,
+      "type": "spot",
+      "ctx": "Pull request comment · security",
+      "setup": "Your password-reset endpoint is due to ship Thursday. It's Tuesday afternoon. A security engineer leaves her first comment on the pull request.",
+      "lines": [
+        {
+          "who": "Fatima",
+          "text": "One script could send up to 10,000 reset emails an hour from our domain. It happened to the signup team in May. Your call: rate-limit it now, or log the risk."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "vague-fear",
+      "why": "She gives a number, a past case you can look up, and two options, and she leaves the decision to you.",
+      "line": "Thanks, that's clear. I'll add the rate limit before Thursday."
+    },
+    {
+      "id": "tech-11-s1",
+      "day": 11,
+      "type": "say",
+      "ctx": "Video call · data team",
+      "setup": "Your feature needs a new events table from the data team. You have a pitch ready. Their lead joins the call.",
+      "lines": [
+        {
+          "who": "Anita",
+          "text": "So you want a new table from us. What's the pitch?"
+        }
+      ],
+      "ask": "Ask before you pitch. When she answers, play it back.",
+      "push": [
+        "Honestly? Anything that adds to our on-call."
+      ],
+      "secs": 10,
+      "model": [
+        "Before I pitch anything, what would make this a no for you?",
+        "I'd like to hear your side first. What matters most to your team when someone asks for a table?"
+      ],
+      "note": "After her answer, play it back before you reply: \"So the worry is on-call load. Is that right?\""
+    },
+    {
+      "id": "tech-11-r1",
+      "day": 11,
+      "type": "reply",
+      "ctx": "Design sign-off · call",
+      "setup": "Your new service would call the identity team's API on every request. Their staff engineer has to sign off on the design.",
+      "lines": [
+        {
+          "who": "Derek",
+          "text": "I'm not sure I can sign off on you calling us on every request."
+        }
+      ],
+      "options": [
+        {
+          "text": "It's totally safe. We cache aggressively, the calls are tiny, and three other teams already do the same thing.",
+          "tag": "Pitches too soon",
+          "why": "Three answers to worries he may not have, and none to the one he does."
+        },
+        {
+          "text": "Other teams call you on every request. Why is it only a problem when we ask?",
+          "tag": "Accuses",
+          "why": "Now he's defending his team, and his worry is still unknown."
+        },
+        {
+          "text": "Fair enough. What worries you most about it? Is it load on your side, or something else?",
+          "tag": "Asks first",
+          "why": "It finds the real objection before spending a word on the wrong one."
+        }
+      ],
+      "best": 2,
+      "principle": "Find out which worry is real before you answer one."
+    },
+    {
+      "id": "tech-11-p1",
+      "day": 11,
+      "type": "spot",
+      "ctx": "1:1 · engineering manager",
+      "setup": "You lead the launch of the new file-upload service. A security review found a flaw, and you ask your manager for one more week.",
+      "lines": [
+        {
+          "who": "Dana",
+          "text": "If it were up to me, you'd have the week. But leadership won't move the date, and there's no point in asking them. So please find the time by cutting the load testing instead."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "absent-decider",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "tell": "Whoever decided has no name, you're told there's no point asking, and the only thing left to give up is yours.",
+      "why": "The person who could say yes isn't in the room, so the only thing left to negotiate is your testing.",
+      "move": "check",
+      "line": "Who can move the date? I'd like to show them the finding before we cut any testing."
+    },
+    {
+      "id": "tech-12-s1",
+      "day": 12,
+      "type": "say",
+      "ctx": "Architecture review · interrupted",
+      "setup": "You're the most junior person in the review. You start to explain a problem with the retry logic, and a senior engineer talks over you.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I think the retries will..."
+        },
+        {
+          "who": "Owen",
+          "text": "Right, the queue handles all of that. Let's move on to the schema."
+        }
+      ],
+      "ask": "Take the floor back and finish your sentence.",
+      "secs": 10,
+      "model": [
+        "I'd like to finish that thought. The retries will double-charge customers if the queue redelivers.",
+        "Before the schema, let me finish. If the queue redelivers, the retries charge the customer twice."
+      ],
+      "note": "Leave out \"sorry\" and \"just\". Even tone, full sentence."
+    },
+    {
+      "id": "tech-12-r1",
+      "day": 12,
+      "type": "reply",
+      "ctx": "Planning call · minute eight",
+      "setup": "You joined the team three months ago. Fifteen people are on the planning call. You've noticed the invoice ticket depends on a tax API change that isn't scheduled.",
+      "lines": [
+        {
+          "who": "Jo",
+          "text": "Any concerns before we lock the sprint?"
+        }
+      ],
+      "options": [
+        {
+          "text": "One concern. The invoice ticket depends on the tax API change, and that isn't scheduled.",
+          "tag": "Point first",
+          "why": "It starts with the point and finishes the sentence. Nothing to apologize for."
+        },
+        {
+          "text": "Sorry, this might be a dumb question, and maybe I missed it, but I was sort of wondering about the invoice thing?",
+          "tag": "Apologizes",
+          "why": "The wind-up tells the room to discount it before the point arrives."
+        },
+        {
+          "text": "No, all good from me. I'll take a closer look at the board afterward.",
+          "tag": "Dodges",
+          "why": "The sprint locks with the gap in it, and you knew."
+        }
+      ],
+      "best": 0,
+      "principle": "Start with the point and skip the wind-up, because one plain sentence early beats a perfect one later."
+    },
+    {
+      "id": "tech-12-p1",
+      "day": 12,
+      "type": "spot",
+      "ctx": "Design review · twelve people",
+      "setup": "The review is on whether to run in a single region. You have unmuted to ask about failover. The facilitator speaks first.",
+      "lines": [
+        {
+          "who": "Kofi",
+          "text": "We're over time, so I'll take the silence as a yes on single region. That's decided. On to the timeline."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "steamroll",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "Silence is counted as agreement, and the topic closes with no way back in.",
+      "why": "Once a decision is called and the agenda moves, reopening it feels like holding up twelve people.",
+      "move": "hold",
+      "line": "Before it's decided, I have one concern about failover. It'll take a minute."
+    },
+    {
+      "id": "tech-13-s1",
+      "day": 13,
+      "type": "say",
+      "ctx": "Sprint demo · shared screen",
+      "setup": "On Monday you proposed batching the writes in the design thread, and flagged write ordering as the risk. Tom built the dashboard that showed the queue lag. He is presenting to the team.",
+      "lines": [
+        {
+          "who": "Tom",
+          "text": "So my plan for the queue lag is simple: we batch the writes. Next slide shows what that buys us."
+        }
+      ],
+      "ask": "State your part plainly. Credit his. No accusation.",
+      "secs": 15,
+      "model": [
+        "Glad batching made the plan. When I raised it Monday, my worry was ordering. I'd like to take that part. Tom's dashboard showed the lag.",
+        "I can add to that. I proposed batching in Monday's thread, and I'll own the ordering work. Tom's dashboard is what made the lag visible."
+      ],
+      "note": "It may be an honest slip. This line works either way."
+    },
+    {
+      "id": "tech-13-r1",
+      "day": 13,
+      "type": "reply",
+      "ctx": "Chat message · weekly report",
+      "setup": "The search cluster upgrade went out with no downtime. You wrote the cutover script and ran it. Mina built the rollback plan, which was needed twice in rehearsal. Your manager messages you.",
+      "lines": [
+        {
+          "who": "Hal",
+          "text": "Nice work, team. Anything I should say about the upgrade in the weekly report?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Thanks! It was a real team effort. Everyone pitched in, and it all came together in the end. Nothing special to call out.",
+          "tag": "Vague",
+          "why": "True and kind, and it leaves your work out of the report."
+        },
+        {
+          "text": "I wrote the cutover script and ran it. Mina built the rollback plan, and it saved us twice in rehearsal.",
+          "tag": "Clear and calm",
+          "why": "Your part in one plain sentence, and hers by name in the next."
+        },
+        {
+          "text": "Honestly, I did most of it. I'm not sure what the rest of the team was doing that week.",
+          "tag": "Attacks",
+          "why": "It claims credit by taking it from others, and it isn't accurate."
+        }
+      ],
+      "best": 1,
+      "principle": "Say what you did in one plain sentence, and what someone else did in the next."
+    },
+    {
+      "id": "tech-13-p1",
+      "day": 13,
+      "type": "spot",
+      "ctx": "Team retro · video call",
+      "setup": "Last week you suggested in a thread that the deploy be split into two stages. A teammate is talking through what went well.",
+      "lines": [
+        {
+          "who": "Eli",
+          "text": "My idea to split the deploy worked great. Sorry, your idea, from last week's thread! I just built it. Want to walk us through it?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "idea-taken",
+      "why": "He catches the slip himself, puts your name back on the idea and hands you the floor.",
+      "line": "Thanks, Eli. Happy to. You built it fast, so jump in on the details."
+    },
+    {
+      "id": "tech-15-p1",
+      "day": 15,
+      "type": "spot",
+      "ctx": "Direct message · unfamiliar account",
+      "setup": "You're a platform engineer with admin rights to the deploy console. A direct message arrives from an account you haven't seen before.",
+      "lines": [
+        {
+          "who": "Dan",
+          "text": "Hi, Dan from the help desk here. We're seeing sign-in errors on your account. You'll get a prompt on your phone in a minute. Please approve it so I can finish the fix. You can skip the ticket."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "impersonation",
+      "checks": [
+        "secrecy",
+        "speed"
+      ],
+      "tell": "He came to you, the prompt is for a sign-in you didn't start, and the ticket that would check it is waved away.",
+      "why": "Help that arrives before you ask for it feels like service, and one tap seems too small to question.",
+      "move": "check",
+      "line": "I don't approve prompts I didn't start. I'll call the help desk number on the wiki and go from there."
+    },
+    {
+      "id": "tech-15-p2",
+      "day": 15,
+      "type": "spot",
+      "ctx": "1:1 · end of day",
+      "setup": "You've worked on the build system for a year. Your manager asks for ten minutes at the end of the day and closes the door.",
+      "lines": [
+        {
+          "who": "Irene",
+          "text": "Please keep this between us until Thursday, when I tell everyone. Pam is leaving, and I'd like you to take over the whole build system. HR knows, so ask them anything."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "secrecy-demand",
+      "why": "The secrecy has a reason and an end date, and she invites you to check with HR.",
+      "line": "Understood. I'll keep it to myself until Thursday. Can I give you my answer on the build system tomorrow?"
+    },
+    {
+      "id": "tech-15-s1",
+      "day": 15,
+      "type": "say",
+      "ctx": "Vendor call · trial setup",
+      "setup": "Your team is trying out an analytics tool. On the setup call, the vendor's solutions engineer, whom you met today, shares her screen.",
+      "lines": [
+        {
+          "who": "Gina",
+          "text": "To get your trial going, could you upload a few hundred real customer records? A spreadsheet is fine. I can't finish the setup without them."
+        }
+      ],
+      "ask": "Ask a question and say what you'll check. No verdict on her.",
+      "secs": 12,
+      "model": [
+        "Which fields does the setup need? I'll check what we're allowed to share and get back to you today.",
+        "What does the trial do with the records? Let me check with our privacy lead and reply by end of day."
+      ],
+      "note": "She may only need sample data. A few hours of checking is cheap next to a data leak."
+    },
+    {
+      "id": "tech-15-r1",
+      "day": 15,
+      "type": "reply",
+      "ctx": "Chat message · 2:10 am",
+      "setup": "You are the on-call approver tonight. A teammate has a fix for a checkout bug and messages you.",
+      "lines": [
+        {
+          "who": "Cole",
+          "text": "Can you force-merge this for me? It's a one-liner. Don't bother paging the reviewers, they're asleep."
+        }
+      ],
+      "options": [
+        {
+          "text": "Why are you trying to get this past review at 2 am? That's exactly how outages happen.",
+          "tag": "Accuses",
+          "why": "It passes a verdict on him. He may be trying to help at 2 am."
+        },
+        {
+          "text": "OK, if it's really only one line. I'm merging it now, and we'll tell the reviewers in the morning.",
+          "tag": "Gives in",
+          "why": "Speed and \"don't tell the reviewers\" both tripped, and nothing got checked."
+        },
+        {
+          "text": "What breaks if it waits until morning? If it can't wait, I'll page the on-call reviewer and we merge together.",
+          "tag": "Checks",
+          "why": "One question about the cost of waiting, and a second pair of eyes either way."
+        }
+      ],
+      "best": 2,
+      "principle": "Check the request, not the person: a real emergency survives one question and a second pair of eyes."
+    },
+    {
+      "id": "tech-16-p1",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Phone call · job offer",
+      "setup": "You've finished four interviews for a senior role at another company. The recruiter calls with the result.",
+      "lines": [
+        {
+          "who": "Leah",
+          "text": "They loved you. I can get you $170,000 if you say yes on this call. If you need to think it over, I can't promise the number will still be there."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "exploding-offer",
+      "checks": [
+        "speed",
+        "exit"
+      ],
+      "tell": "The number exists only while you're on the phone, and thinking it over is what puts it at risk.",
+      "why": "If thinking costs you the number, you never get to compare it with your current job or another offer.",
+      "move": "pause",
+      "line": "I'm interested, and I don't say yes to a job on the spot. I'll call you with my answer by noon tomorrow."
+    },
+    {
+      "id": "tech-16-p2",
+      "day": 16,
+      "type": "spot",
+      "ctx": "Email · payment provider",
+      "setup": "Your checkout service still uses the old webhook format from your payment provider. It's February 3. Their account manager writes to you.",
+      "lines": [
+        {
+          "who": "Rob",
+          "text": "The old webhook format shuts off March 1. The date is already in the changelog. From then on those calls fail, and I can't extend it for anyone. You need to start today."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "false-deadline",
+      "why": "The date is published where you can check it, the consequence is spelled out, and it applies to every customer.",
+      "line": "Thanks for the warning. We'll schedule the change this sprint and tell you if we hit a problem."
+    },
+    {
+      "id": "tech-16-s1",
+      "day": 16,
+      "type": "say",
+      "ctx": "Planning · customer request",
+      "setup": "You're the tech lead. A customer success manager brings a request to your planning meeting. The full audit-log export is about five weeks of work.",
+      "lines": [
+        {
+          "who": "Nadia",
+          "text": "The customer needs the audit-log export by the 15th. Can you commit to that?"
+        }
+      ],
+      "ask": "Ask what's driving the date. Say what you'll do if it can't move.",
+      "push": [
+        "I don't know. It's the date they gave us."
+      ],
+      "secs": 12,
+      "model": [
+        "What's driving the 15th? If it can't move, I can ship a plain CSV export by then and the rest after.",
+        "What happens on the 15th for them? If that date is fixed, we'd ship a smaller version and finish it in the next release."
+      ],
+      "note": "After the push: \"Could you ask them what happens on the 15th? I'll hold the plan until we know.\""
+    },
+    {
+      "id": "tech-16-r1",
+      "day": 16,
+      "type": "reply",
+      "ctx": "Chat message · internal transfer",
+      "setup": "You've told the platform team's manager you might want to move to her team. She messages you on Tuesday.",
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "I have one open spot and two other people asking about it. I'd need your answer by tomorrow morning."
+        }
+      ],
+      "options": [
+        {
+          "text": "I'm interested. What's driving tomorrow morning? If it can't move, you'll have my answer by nine.",
+          "tag": "Asks first",
+          "why": "A curious question about the clock, plus what you'll do if it's real."
+        },
+        {
+          "text": "Then yes, put me down right now. I really don't want to lose the spot to one of the others.",
+          "tag": "Gives in",
+          "why": "The clock decided. You never learned whether tomorrow was firm."
+        },
+        {
+          "text": "That sounds like a made-up deadline to rush me, and I'm not going to play that game.",
+          "tag": "Accuses",
+          "why": "If the date is real, you've insulted the person offering you a job."
+        }
+      ],
+      "best": 0,
+      "principle": "Ask what's driving the date and say what you'll do if it's real."
+    },
+    {
+      "id": "tech-17-p1",
+      "day": 17,
+      "type": "spot",
+      "ctx": "Chat message · second day",
+      "setup": "Yesterday a teammate asked you to look over one slow query in the reporting code. You did. Today he messages again.",
+      "lines": [
+        {
+          "who": "Carlos",
+          "text": "Thanks for looking at that query yesterday."
+        },
+        {
+          "who": "Carlos",
+          "text": "Since you're already in the reporting code, can you just take the other eleven? Shouldn't be much more."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "foot-in-door",
+      "checks": [
+        "fog",
+        "debt"
+      ],
+      "tell": "Yesterday's small yes is the reason given for a job eleven times the size, and the size is waved away.",
+      "why": "Having helped once, a no now feels out of character.",
+      "move": "hold",
+      "line": "Glad the one helped. Eleven more is a different job, and I can't take it this sprint."
+    },
+    {
+      "id": "tech-17-p2",
+      "day": 17,
+      "type": "spot",
+      "ctx": "1:1 · logging project",
+      "setup": "Last week you agreed to own the move to the new logging pipeline, scoped at two weeks. Your manager opens your 1:1 with an update.",
+      "lines": [
+        {
+          "who": "Evan",
+          "text": "One update on the logging work: it needs to cover the three legacy services too. Can you fold those in? I know it's more than we talked about."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "low-ball",
+      "why": "You can't tell when he learned about the legacy services, or whether the two weeks can move.",
+      "innocent": "It came up after you agreed, and he is telling you as soon as he knows.",
+      "other": "The larger job was known, and the smaller version was used to get your yes.",
+      "move": "ask",
+      "line": "That's a different job from the one I agreed to. Does the date move, or does something come off?"
+    },
+    {
+      "id": "tech-17-s1",
+      "day": 17,
+      "type": "say",
+      "ctx": "Email · engineering summit",
+      "setup": "A month ago you agreed to give a ten-minute lightning talk at the internal engineering summit. The organizer writes to you.",
+      "lines": [
+        {
+          "who": "Abby",
+          "text": "Good news! We've moved you to the keynote slot. It's 45 minutes, and we'd love a live demo."
+        }
+      ],
+      "ask": "Name what changed. Give a time or a clear answer.",
+      "secs": 12,
+      "model": [
+        "That's a different ask from the ten-minute talk. Let me think again and tell you by Thursday.",
+        "A 45-minute keynote with a demo isn't what I agreed to. I'll look at it fresh and answer by Thursday."
+      ],
+      "note": "The test: would you have said yes to the keynote if she'd asked for it a month ago?"
+    },
+    {
+      "id": "tech-17-r1",
+      "day": 17,
+      "type": "reply",
+      "ctx": "Chat message · morning",
+      "setup": "Overnight a teammate fixed your failing build without being asked. Your day is already full. This morning she messages you.",
+      "lines": [
+        {
+          "who": "Zoe",
+          "text": "I fixed your build last night. Took me until ten. So you can take my two code reviews today, right?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Thanks again for last night. Send them over, it's the least I can do. I'll fit them in somehow.",
+          "tag": "Gives in",
+          "why": "The favor set the price, and you paid it without checking your day."
+        },
+        {
+          "text": "Thanks for fixing the build, I mean it. The reviews are their own question, and I can't take them today.",
+          "tag": "Holds",
+          "why": "Real thanks for the favor, and a separate answer to the request."
+        },
+        {
+          "text": "I didn't ask you to fix it. Don't hand me your reviews because you chose to.",
+          "tag": "Attacks",
+          "why": "She did help. Throwing that back starts a fight you don't need."
+        }
+      ],
+      "best": 1,
+      "principle": "Thank the favor and answer the request as two separate things."
+    },
+    {
+      "id": "tech-18-p1",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Chat message · forwarded note",
+      "setup": "You planned to launch a feature on December 22, and the customer email about it is already scheduled. A colleague in release management forwards you a message.",
+      "lines": [
+        {
+          "who": "Deb",
+          "text": "Forwarding from the VP: \"All teams freeze deploys December 20 to January 2. Exceptions go through me.\" That covers your launch on the 22nd. Her full note is below."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "borrowed-authority",
+      "why": "The VP's own words are attached, so you can read the rule yourself, and there is a stated path for exceptions.",
+      "line": "Thanks for forwarding it. I'll read her note and move the launch and the customer email to January."
+    },
+    {
+      "id": "tech-18-p2",
+      "day": 18,
+      "type": "spot",
+      "ctx": "Release planning · call",
+      "setup": "The calendar sync feature is behind schedule. Recurring events are the hardest part, and only one customer has asked for them. Your tech lead shares the plan on a call.",
+      "lines": [
+        {
+          "who": "Mei",
+          "text": "We have to hit the 30th, so the only question is which you want to cut: the tests or the docs. I'm fine with either."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "false-choice",
+      "checks": [
+        "exit",
+        "fog"
+      ],
+      "tell": "Two cuts are offered as the only choices. Moving the date or trimming the feature never comes up.",
+      "why": "Once you're weighing tests against docs, you've accepted that one of them goes.",
+      "move": "ask",
+      "line": "Is there a third option? For example, ship sync on the 30th without recurring events."
+    },
+    {
+      "id": "tech-18-s1",
+      "day": 18,
+      "type": "say",
+      "ctx": "Sprint planning · the roadmap",
+      "setup": "You're about to start the checkout rewrite. Nobody on your team estimated it. The product manager opens planning.",
+      "lines": [
+        {
+          "who": "Kim",
+          "text": "The roadmap has the checkout rewrite at three weeks, so that's what we're working to."
+        }
+      ],
+      "ask": "Ask one question about the source. Then wait.",
+      "secs": 8,
+      "model": [
+        "How was the three weeks worked out?",
+        "Where did the three-week figure come from?"
+      ],
+      "note": "One question, a curious tone, and then silence. Let her fill it."
+    },
+    {
+      "id": "tech-18-r1",
+      "day": 18,
+      "type": "reply",
+      "ctx": "Team channel · monorepo thread",
+      "setup": "The team is deciding whether to move every service into one repository. You have doubts about build times. A staff engineer replies to your comment.",
+      "lines": [
+        {
+          "who": "Ming",
+          "text": "I've talked to everybody, and they all want the move. Yours is the only objection left on the thread."
+        }
+      ],
+      "options": [
+        {
+          "text": "If everyone else is fine with it, I won't be the one to hold it up.",
+          "tag": "Gives in",
+          "why": "\"Everyone\" was never checked, and your build-time doubt goes unanswered."
+        },
+        {
+          "text": "That's not true and you know it. Half the team has complained to me about this in private.",
+          "tag": "Attacks",
+          "why": "It answers one unchecked claim with another, and adds an accusation."
+        },
+        {
+          "text": "What concerns came up when you talked to them? I'd like to see whether mine is already covered.",
+          "tag": "Asks first",
+          "why": "A curious question that a real consensus can answer in a minute."
+        }
+      ],
+      "best": 2,
+      "principle": "When you're told everyone agrees, ask what concerns came up before you drop your own."
+    },
+    {
+      "id": "tech-19-p1",
+      "day": 19,
+      "type": "spot",
+      "ctx": "1:1 · with a teammate",
+      "setup": "On Tuesday a teammate merged to main without a review, and the build was broken for three hours. You bring it up with him privately.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Tuesday's merge went in without a review, and main was red for three hours."
+        },
+        {
+          "who": "Ian",
+          "text": "What about the time your config change took staging down for a whole day? Nobody made a thing of that. I'd let this one go if I were you."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "topic-switch",
+      "checks": [
+        "debt",
+        "exit"
+      ],
+      "tell": "The merge isn't answered. An older complaint about you takes its place, with a hint that pressing on will cost you.",
+      "why": "The pull to explain the old outage is strong, and once you do, Tuesday's merge is no longer the subject.",
+      "move": "hold",
+      "line": "We can talk about the staging outage next. First, Tuesday's merge without a review."
+    },
+    {
+      "id": "tech-19-p2",
+      "day": 19,
+      "type": "spot",
+      "ctx": "Chat message · shared branch",
+      "setup": "Your commits on a shared feature branch are gone this morning. You message the teammate who shares the branch.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Did you force-push over my commits last night?"
+        },
+        {
+          "who": "Lee",
+          "text": "No, and honestly I don't love being asked that way. I was offline from six. The push log says 9:14 pm, from the CI bot. Want to look together?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "darvo",
+      "why": "The denial comes with details you can check and an offer to look together. Being annoyed at the question is honest.",
+      "line": "You're right, I assumed. Thanks for checking the log. Let's look at the bot together."
+    },
+    {
+      "id": "tech-19-s1",
+      "day": 19,
+      "type": "say",
+      "ctx": "Video call · dashboard numbers",
+      "setup": "On Tuesday a data analyst changed the query behind the churn dashboard without posting a note. On Wednesday you presented the old number to your director. You raise it with the analyst.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "The churn query changed on Tuesday with no note, and I presented the old number on Wednesday."
+        },
+        {
+          "who": "June",
+          "text": "Wow. So it's my fault you didn't check your own slides? I've been cleaning up that dashboard for months, and this is the thanks I get."
+        }
+      ],
+      "ask": "Don't defend yourself. Name one fact and come back to your topic.",
+      "push": [
+        "I can't believe you'd pin this on me."
+      ],
+      "secs": 12,
+      "model": [
+        "I'm not here to argue about my slides. The query changed without a note, and I'd like a heads-up before the next change.",
+        "We can talk about my slides next. First, the query. I'd like a note in the channel whenever it changes."
+      ],
+      "note": "After the push, the same fact again: \"I hear you. The query still changed without a note.\""
+    },
+    {
+      "id": "tech-19-r1",
+      "day": 19,
+      "type": "reply",
+      "ctx": "Chat message · missed notice",
+      "setup": "You ran last night's maintenance window. Customers got no warning. Sending the notice was the support lead's task on the checklist. He messages you.",
+      "lines": [
+        {
+          "who": "Will",
+          "text": "Nobody pinged me before the window. One reminder and that notice goes out on time. So I'd call this one shared."
+        }
+      ],
+      "options": [
+        {
+          "text": "I'm happy to add a reminder to the checklist. Sending the notice was your step. What can we send customers today?",
+          "tag": "Holds",
+          "why": "One fact, no defense, and straight to what needs to happen next."
+        },
+        {
+          "text": "Reminding you isn't my job. I had forty steps of my own, I was up until two, and I can't watch your list too.",
+          "tag": "Over-explains",
+          "why": "Now the argument is about your night, and the customers still have no note."
+        },
+        {
+          "text": "Don't put this on me. You dropped it, the same way you dropped the last one.",
+          "tag": "Attacks",
+          "why": "\"The last one\" opens a second fight before the first is settled."
+        }
+      ],
+      "best": 0,
+      "principle": "Skip the argument about your record, name one fact, and turn to what happens next."
+    },
+    {
+      "id": "tech-20-s1",
+      "day": 20,
+      "type": "say",
+      "ctx": "Coffee · Monday morning",
+      "setup": "You and Nia have worked side by side for three years, and you count her as a friend. Over the weekend she rewrote the parser you own, without telling you.",
+      "lines": [
+        {
+          "who": "Nia",
+          "text": "Did you see I cleaned up your parser this weekend? I had a free Sunday. Hope that's OK."
+        }
+      ],
+      "ask": "Say what happened, how it felt and what you'd like. Then ask for her side.",
+      "secs": 15,
+      "model": [
+        "When the parser got rewritten without a heads-up, I felt sidelined. I'd like a message first next time. How did you see it?",
+        "I found out about the rewrite from the commit log, and it stung. I'd like us to talk first. How did you see it?"
+      ],
+      "note": "Start from the generous reading. She may have meant it as a gift."
+    },
+    {
+      "id": "tech-20-r1",
+      "day": 20,
+      "type": "reply",
+      "ctx": "Mentoring session · video",
+      "setup": "A senior engineer you admire has mentored you for a year. She has canceled your last three sessions at short notice. Today she joins the call.",
+      "lines": [
+        {
+          "who": "Joan",
+          "text": "Sorry again about last week. Anything on your mind?"
+        }
+      ],
+      "options": [
+        {
+          "text": "No, it's fine. I know how busy you are, and I don't want to add to your plate.",
+          "tag": "Hints",
+          "why": "She asked directly, and the thing on your mind stayed there."
+        },
+        {
+          "text": "You always cancel on me. It's pretty clear these sessions don't matter to you anymore, so why keep booking them?",
+          "tag": "Accuses",
+          "why": "\"Always\" and a guess at her motives give her two things to deny."
+        },
+        {
+          "text": "When the last three got canceled, I felt like a low priority. I'd like a slot that holds. How does it look to you?",
+          "tag": "Clear and calm",
+          "why": "What happened, how it felt, what you'd like, and room for her side."
+        }
+      ],
+      "best": 2,
+      "principle": "Describe what happened and what you'd like, then ask for their side."
+    },
+    {
+      "id": "tech-20-p1",
+      "day": 20,
+      "type": "spot",
+      "ctx": "Lunch · a work friend",
+      "setup": "You've just told a close teammate that you're moving to the platform team next month. The two of you started the current project together.",
+      "lines": [
+        {
+          "who": "Andre",
+          "text": "Oof. That stings, honestly. We started this together, and now I'm the one left holding the launch. I thought we'd ship it side by side."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "guilt-trip",
+      "why": "You can't tell whether he's telling you how it feels, or asking you to change your plan.",
+      "innocent": "He's sad to lose a teammate, and he's saying so.",
+      "other": "The hurt is meant to make you put off the move.",
+      "move": "ask",
+      "line": "I hear that it stings. What would you need from me before I go?"
+    },
+    {
+      "id": "tech-21-p1",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Pull request · day nine",
+      "setup": "Your pull request has been open nine days. Twice the reviewer listed what she needed before approving, and twice you did all of it. Neither list mentioned the handler or the naming.",
+      "lines": [
+        {
+          "who": "Priya",
+          "text": "This is looking better, but approval will have to wait. I'd also like the handler moved to the new pattern, and let's revisit the naming while we're in there. Then I'll see what else comes up."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "moving-goalposts",
+      "checks": [
+        "fog",
+        "exit"
+      ],
+      "tell": "Each finished list is followed by a new one, \"what else comes up\" promises another, and approval waits each time.",
+      "why": "Nine days in, one more round always looks cheaper than asking where the finish line is.",
+      "move": "check",
+      "line": "I've done both lists. What changed? Let's write down everything that's left, and I'll do that list once."
+    },
+    {
+      "id": "tech-21-p2",
+      "day": 21,
+      "type": "spot",
+      "ctx": "Chat message · Thursday",
+      "setup": "Your team moves to a new cluster next week, and you hadn't started on your environment. A teammate messages you.",
+      "lines": [
+        {
+          "who": "Linh",
+          "text": "Your dev environment on the new cluster is ready. I did yours while I was doing mine last night. Unrelated: any chance you could take my release shift on Friday?"
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "unasked-favor",
+      "why": "You can't tell whether the favor and the shift are connected, or two separate things.",
+      "innocent": "She set up yours while doing her own. The shift is its own question, and no is fine.",
+      "other": "The setup was done first so that Friday would be hard to refuse.",
+      "move": "ask",
+      "line": "Thank you, that saved me a day. On Friday, what happens if I can't take it?"
+    },
+    {
+      "id": "tech-21-s1",
+      "day": 21,
+      "type": "say",
+      "ctx": "Release channel · morning",
+      "setup": "You're the release engineer who runs the full regression suite before every release. It takes three hours. A developer on the release messages you.",
+      "lines": [
+        {
+          "who": "Paul",
+          "text": "QA already signed off on this build, so you can skip the regression run."
+        }
+      ],
+      "ask": "Ask instead of assuming. Keep your answer safe until you've seen it.",
+      "secs": 12,
+      "model": [
+        "Good to hear. Where can I see the sign-off? If it covers this build, I'll skip the run.",
+        "That would save three hours. Can you send me the sign-off ticket? Once I've seen it, I'll skip the run."
+      ],
+      "note": "He is probably right. One look at the ticket lets you say yes without worrying."
+    },
+    {
+      "id": "tech-21-r1",
+      "day": 21,
+      "type": "reply",
+      "ctx": "Doc comment · before a review",
+      "setup": "Your proposal goes to the architecture review tomorrow. A senior engineer you asked for comments leaves one at the top of the doc.",
+      "lines": [
+        {
+          "who": "Uma",
+          "text": "I'd rather tell you now than in the room: it isn't ready. Sections 3 and 4 contradict each other on who owns the cache."
+        }
+      ],
+      "options": [
+        {
+          "text": "It's been through two rounds already. I think you may have read it too fast.",
+          "tag": "Attacks",
+          "why": "She gave section numbers. Doubting her reading skips the thing she found."
+        },
+        {
+          "text": "Thanks for being straight with me. I'll fix 3 and 4 tonight. Could you look again in the morning?",
+          "tag": "Clear and calm",
+          "why": "It takes the feedback as the favor it is and names a next step."
+        },
+        {
+          "text": "Oh no, I'm so sorry. I knew it wasn't good enough. Sorry to waste your time on it, I really am.",
+          "tag": "Apologizes",
+          "why": "She told you so you could fix it. Now she has to reassure you."
+        }
+      ],
+      "best": 1,
+      "principle": "Blunt and specific is often what straight sounds like, so thank it and use it."
+    },
+    {
+      "id": "tech-22-s1",
+      "day": 22,
+      "type": "say",
+      "ctx": "Office kitchen",
+      "setup": "You've chased a memory leak for two days. A staff engineer you respect is known for finding these, and you've been putting off asking her. She's making coffee.",
+      "lines": [
+        {
+          "who": "Yara",
+          "text": "Hey! How's the new service coming along?"
+        }
+      ],
+      "ask": "Ask in one sentence. Make a no easy.",
+      "secs": 10,
+      "model": [
+        "I'm stuck on a memory leak. Would you be open to pairing for an hour this week? It's fine if not.",
+        "Mostly good. Could I borrow an hour of your time on a memory leak? No is a fine answer."
+      ],
+      "note": "Skip the wind-up about how busy she must be. The ask is one sentence."
+    },
+    {
+      "id": "tech-22-r1",
+      "day": 22,
+      "type": "reply",
+      "ctx": "Chat message · infra lead",
+      "setup": "You'd like to sit in on the infrastructure team's incident review on Thursday to learn how they run it. You message their lead, and he answers.",
+      "lines": [
+        {
+          "who": "Sami",
+          "text": "Sure, I've got a minute. What's up?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Would you be open to me sitting in on Thursday's incident review, just to listen? It's fine if not.",
+          "tag": "Clear and calm",
+          "why": "One sentence, a clear ask, and a no that costs him nothing."
+        },
+        {
+          "text": "I've been thinking it would be cool to learn more about how your team handles incidents at some point.",
+          "tag": "Hints",
+          "why": "There's no ask in it. He has to guess what you want and offer it."
+        },
+        {
+          "text": "I need to sit in on Thursday's review. It matters for my promotion, so I hope you won't say no.",
+          "tag": "Pressures",
+          "why": "It attaches a cost to his no, so it fails the \"free\" test."
+        }
+      ],
+      "best": 0,
+      "principle": "Ask in one sentence and leave room for a no, because a hint asks the other person to do the asking for you."
+    },
+    {
+      "id": "tech-22-p1",
+      "day": 22,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft message · to a designer",
+      "setup": "You'd like a designer to make six icons for your team's internal admin tool. Your demo is next Thursday, to your own team. Nobody above you has asked about it, and nothing is blocked.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Hey, need six icons for the admin tool today. The VP is watching this demo, so it has to happen now, and my team is blocked until they're done. Thanks!"
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "true",
+        "free"
+      ],
+      "tell": "The demo is next Thursday and no VP is involved. The clock and the blocked team are invented, and there's no room for a no.",
+      "why": "It may get the icons once. It also teaches people to double-check you when something really is urgent.",
+      "line": "Would you be open to making six icons for our admin tool by next Wednesday? It's a favor, so it's fine if not."
+    },
+    {
+      "id": "tech-23-s1",
+      "day": 23,
+      "type": "say",
+      "ctx": "Support floor · desk visit",
+      "setup": "You're on the internal tools team, thinking about a new order lookup screen for support. You sit down with a support agent who would use it.",
+      "lines": [
+        {
+          "who": "Hector",
+          "text": "So you're building something for us? What is it?"
+        }
+      ],
+      "ask": "Don't pitch. Ask about the last time. Then follow up on a detail.",
+      "push": [
+        "Tuesday. It took four tabs and a query I had to borrow from Jules."
+      ],
+      "secs": 12,
+      "model": [
+        "Nothing yet. I'd like to hear from you first. Tell me about the last time you had to find a stuck order.",
+        "Before I describe anything: when did you last have to track down a stuck order, and what did you do?"
+      ],
+      "note": "After his answer, follow one detail: \"Tell me about the borrowed query. What happens when Jules is out?\""
+    },
+    {
+      "id": "tech-23-r1",
+      "day": 23,
+      "type": "reply",
+      "ctx": "Customer call · listening in",
+      "setup": "The product manager brought you onto a call with a customer's operations lead. You've been thinking about building a refunds report.",
+      "lines": [
+        {
+          "who": "Carol",
+          "text": "Reconciling refunds is kind of a pain for us, honestly."
+        }
+      ],
+      "options": [
+        {
+          "text": "We're actually building a refunds report that will fix all of that. Let me share my screen and show you.",
+          "tag": "Pitches too soon",
+          "why": "A demo turns her into an audience, and you learn nothing about how she reconciles today."
+        },
+        {
+          "text": "Would you use a refunds report if we built one? Would that be valuable for your team?",
+          "tag": "Vague",
+          "why": "A would-you question invites a kind yes that costs her nothing to give."
+        },
+        {
+          "text": "Tell me about the last time you reconciled them. What did you do, step by step?",
+          "tag": "Asks first",
+          "why": "It asks about something that happened, so the answer is facts."
+        }
+      ],
+      "best": 2,
+      "principle": "Ask what they did the last time, not whether they would like your idea."
+    },
+    {
+      "id": "tech-23-p1",
+      "day": 23,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft chat message",
+      "setup": "Before your team builds an on-call handoff tool, you want to learn how handoffs go today. Imani ran more handoffs last quarter than anyone. You've never spoken to her.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "Hi Imani. I'm on the tools team. You ran the most handoffs last quarter, so I'd like to ask about your last one. Fifteen minutes this week? It's fine to say no."
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "flattery-ask",
+      "why": "It says who you are, why her, what you want and how long. The praise is a fact she can check, and no is easy.",
+      "line": "Could I ask you about your last handoff for fifteen minutes this week? It's fine if not."
+    },
+    {
+      "id": "tech-24-s1",
+      "day": 24,
+      "type": "say",
+      "ctx": "Budget review · video call",
+      "setup": "You own your service's cloud bill. You've worked out that 15 percent can come off this quarter. Most of the rest is a database contract that runs until June. Finance opens the review.",
+      "lines": [
+        {
+          "who": "Gabe",
+          "text": "We need every team to cut cloud spend by 40 percent this quarter. You can get there, right?"
+        }
+      ],
+      "ask": "Say your number and one reason. Then stop talking.",
+      "push": [
+        "Could you get to 30 if you really pushed?"
+      ],
+      "secs": 10,
+      "model": [
+        "We're a long way apart. I'm at 15 percent, because the database is under contract until June.",
+        "Forty is far from my number. I can cut 15 percent this quarter, because most of the rest is under contract until June."
+      ],
+      "note": "After the push, hold or trade: \"Thirty means renegotiating the database contract. I can start that talk if you'll back it.\""
+    },
+    {
+      "id": "tech-24-r1",
+      "day": 24,
+      "type": "reply",
+      "ctx": "Phone call · the offer",
+      "setup": "A recruiter calls with an offer for a senior role. You researched the range for this level in your city: $150,000 to $170,000. Your target is $160,000.",
+      "lines": [
+        {
+          "who": "Kayla",
+          "text": "Good news. We can offer you $138,000 base. How does that sound?"
+        }
+      ],
+      "options": [
+        {
+          "text": "That's a little lower than I hoped, but I'm sure we can make it work.",
+          "tag": "Gives in",
+          "why": "Her number is now the starting point, and yours was never said."
+        },
+        {
+          "text": "I was hoping for more, since my rent went up and my last raise was small, so maybe $150,000? Or $145,000?",
+          "tag": "Over-explains",
+          "why": "Personal reasons invite debate, and the number dropped twice in one breath."
+        },
+        {
+          "text": "We're a long way apart. I'm at $160,000, because that's the middle of the range for this level here.",
+          "tag": "Clear and calm",
+          "why": "Your number, one reason from the market, and then silence."
+        }
+      ],
+      "best": 2,
+      "principle": "Say your number, give one reason and stop, because extra reasons and a falling number both sound like room to move."
+    },
+    {
+      "id": "tech-24-p1",
+      "day": 24,
+      "type": "spot",
+      "ctx": "Coffee meeting · side contract",
+      "setup": "A founder you met at a meetup wants a mobile app prototype, about 80 hours of work. You looked up contract rates for this kind of work: $90 to $130 an hour.",
+      "lines": [
+        {
+          "who": "Hugo",
+          "text": "For the whole prototype, I had $1,500 in mind. That's what our last developer charged, and honestly it'd be great exposure for you. I'm signing someone by Friday, so I'd need a yes today. Up to you, obviously."
+        }
+      ],
+      "verdict": "pressure",
+      "tactic": "extreme-anchor",
+      "checks": [
+        "fog",
+        "speed"
+      ],
+      "tell": "$1,500 for 80 hours is under $19 an hour, the proof is a developer you can't check, and \"up to you\" comes with a yes wanted today.",
+      "why": "The first number said out loud tends to become the reference point for every number after it.",
+      "move": "hold",
+      "line": "We're a long way apart. I'm at $8,000, because that's 80 hours at the going rate."
+    },
+    {
+      "id": "tech-25-s1",
+      "day": 25,
+      "type": "say",
+      "ctx": "1:1 · mid-sprint",
+      "setup": "You manage a team of six. The onboarding milestone is due Friday, and your team can't do both it and anything new this week. Your director opens your 1:1.",
+      "lines": [
+        {
+          "who": "Amara",
+          "text": "I need your team on the hospital customer's escalation starting tomorrow."
+        }
+      ],
+      "ask": "Trade, don't give. Use \"If you..., then I...\"",
+      "secs": 12,
+      "model": [
+        "If you move the onboarding milestone to next sprint, then I can put the team on the escalation tomorrow.",
+        "Glad to help. If you can lend us two engineers for the week, then I can cover the escalation and still hit Friday's milestone."
+      ],
+      "note": "With a boss, the question form works too: \"If we take this on, what should move?\""
+    },
+    {
+      "id": "tech-25-r1",
+      "day": 25,
+      "type": "reply",
+      "ctx": "Partner call · scope agreed",
+      "setup": "You and a partner company's engineer have just agreed on the scope and the launch date for the integration. She adds one more thing.",
+      "lines": [
+        {
+          "who": "Ivy",
+          "text": "Great, that's settled. One last thing: usage reports are part of this too, yes? I'd guess that's a small one."
+        }
+      ],
+      "options": [
+        {
+          "text": "We can add usage reports if launch moves a week, or ship them in phase two. Which do you prefer?",
+          "tag": "Trades",
+          "why": "The extra gets a price in time, and she picks which one to pay."
+        },
+        {
+          "text": "Sure, we can probably squeeze the reports in. I'll find the time somewhere before launch.",
+          "tag": "Gives in",
+          "why": "\"Somewhere\" means your evenings, and a free extra invites the next one."
+        },
+        {
+          "text": "No. Reports weren't in the scope we just agreed on. Read the document again if you're not sure.",
+          "tag": "Too blunt",
+          "why": "Right on the facts, and it turns a small ask into a standoff."
+        }
+      ],
+      "best": 0,
+      "principle": "An extra after the deal is a new ask, so price it in time or scope and let them choose."
+    },
+    {
+      "id": "tech-25-p1",
+      "day": 25,
+      "type": "spot",
+      "ctx": "Planning · analytics request",
+      "setup": "The product manager asked for the full analytics dashboard by the 1st. You told her it's six weeks of work, so the 1st is out. She thinks for a moment.",
+      "lines": [
+        {
+          "who": "Petra",
+          "text": "OK, thanks, that's fair! Quick thought: what about only the signup funnel chart? Would two weeks be enough time for that, or is it still too much?"
+        }
+      ],
+      "verdict": "fair",
+      "lookalike": "door-in-face",
+      "why": "She heard your limit and cut her own ask to fit it. The smaller ask stands on its own, and no is still open.",
+      "line": "The funnel chart on its own is doable. Two weeks works."
+    },
+    {
+      "id": "tech-26-s1",
+      "day": 26,
+      "type": "say",
+      "ctx": "Hallway · one minute",
+      "setup": "You want two days to automate the release checklist. Today a release is 40 manual steps and most of an afternoon. Last month a skipped step took checkout down for an hour.",
+      "lines": [
+        {
+          "who": "Renee",
+          "text": "I've got a minute before my next call. What's the idea?"
+        }
+      ],
+      "ask": "Point first. Use a contrast, a list of three or a short story. End with an ask.",
+      "secs": 60,
+      "model": [
+        "I'd like two days to automate our release checklist. Today a release is forty manual steps and most of an afternoon. Automated, it's one command. Last month we skipped step thirty-one, and checkout was down for an hour. This makes releases faster, safer and boring. Can I have next Thursday and Friday to build it?",
+        "I want to turn our release checklist into one command, and I need two days to do it. Right now someone gives up an afternoon to forty steps. Last month one skipped step cost us an hour of checkout. Two days of my time against an afternoon every release. Could you approve Thursday and Friday next week?"
+      ],
+      "note": "Say the first sentence exactly as you wrote it. The rest can vary."
+    },
+    {
+      "id": "tech-26-r1",
+      "day": 26,
+      "type": "reply",
+      "ctx": "Team offsite · open mic",
+      "setup": "At the offsite, each person gets one minute to pitch an idea. Yours is a monthly bug bash. Small bugs now wait about ninety days. The facilitator calls your name.",
+      "lines": [
+        {
+          "who": "Quinn",
+          "text": "You're up. One minute, go."
+        }
+      ],
+      "options": [
+        {
+          "text": "So, some background. When I joined, we tracked bugs in a spreadsheet, then we moved to the tracker, and over time the backlog sort of grew...",
+          "tag": "Buries the point",
+          "why": "Twenty seconds in, nobody knows what you're asking for."
+        },
+        {
+          "text": "Bugs are a real problem, and I think we could all care a bit more about quality. Anyway, something to think about.",
+          "tag": "Vague",
+          "why": "No ask and no number. \"Something to think about\" gets nodded at and dropped."
+        },
+        {
+          "text": "I'd like one Friday a month for a bug bash. Small bugs wait ninety days. I think we can halve that. Can we try March?",
+          "tag": "Point first",
+          "why": "Ask first, then the gap between now and then, then one specific request."
+        }
+      ],
+      "best": 2,
+      "principle": "Open with the ask, show the gap between now and then, and close by asking for one specific thing."
+    },
+    {
+      "id": "tech-26-p1",
+      "day": 26,
+      "type": "spot",
+      "own": true,
+      "ctx": "Draft pitch · team channel",
+      "setup": "You tested a new build cache. On most branches, builds dropped from 14 minutes to about 9. On one small branch they dropped to 2. One other team is trying it.",
+      "lines": [
+        {
+          "who": "You",
+          "text": "This cache cuts our builds from 14 minutes to 2. Every other team is already switching, so we need to decide this week or we'll be the last ones on the old setup."
+        }
+      ],
+      "verdict": "pressure",
+      "tests": [
+        "true",
+        "open"
+      ],
+      "tell": "It quotes the one best branch as the result, turns one team's trial into every team, and adds a clock nobody set.",
+      "why": "The first person to try it gets 9 minutes, not 2. After that, your numbers get less trust.",
+      "line": "In my test, builds went from 14 minutes to about 9. I'd like a two-week trial. Can I set it up Monday?"
+    },
+    {
+      "id": "tech-27-s1",
+      "day": 27,
+      "type": "say",
+      "ctx": "1:1 · the meeting you booked",
+      "setup": "You asked your manager for 20 minutes about the next level. This year you led the billing rewrite and rewrote the deploy guide. He opens the meeting.",
+      "lines": [
+        {
+          "who": "Jerome",
+          "text": "So, you asked for this time. What's on your mind?"
+        }
+      ],
+      "ask": "Say what you want. Ask for criteria, who decides and a date. End with a next step.",
+      "push": [
+        "You're on a great track. I wouldn't change a thing.",
+        "It isn't only up to me. There's a committee."
+      ],
+      "secs": 45,
+      "model": [
+        "I'd like to talk about what senior engineer looks like for me, and what you'd need to see. This year I led the billing rewrite and rewrote the deploy guide. I'd like to leave today with three things: the criteria, who decides and when the next cycle is. Can we start with the criteria, and can I send you a recap after?",
+        "I want to get to senior, and I'd like to know exactly what that takes. I led the billing rewrite and rewrote the deploy guide this year. What are the criteria, who makes the decision, and when is the next review? I'll write down what you tell me and send it back to you today, so we're working from one list."
+      ],
+      "note": "After a push, ask for one specific thing: \"Who's on the committee, and when do they meet?\""
+    },
+    {
+      "id": "tech-27-r1",
+      "day": 27,
+      "type": "reply",
+      "ctx": "Video call · scope talk",
+      "setup": "The image service has had no owner since the reorganization. You've run it unofficially for four months, and you've just asked your director to make it yours.",
+      "lines": [
+        {
+          "who": "Simone",
+          "text": "I hear you. Let's see how things shake out once the reorg settles. You're on my radar, and I'll make sure it works out for you."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thanks, that makes sense. I'll keep the service running and wait to hear from you after the reorg.",
+          "tag": "Gives in",
+          "why": "\"Works out\" has no date, no criteria and no owner, and you accepted it."
+        },
+        {
+          "text": "Thanks. What would you need to see, who decides, and by when? I'll send a recap so we have it written down.",
+          "tag": "Checks",
+          "why": "It turns a warm promise into three facts and a written record."
+        },
+        {
+          "text": "Honestly, if this isn't sorted out this month, I'll have to start looking at other teams.",
+          "tag": "Pressures",
+          "why": "A threat you don't mean costs you trust, whether or not it works."
+        }
+      ],
+      "best": 1,
+      "principle": "A promise with no criteria, date or owner is only a hope, so ask for all three and write them down."
+    },
+    {
+      "id": "tech-27-p1",
+      "day": 27,
+      "type": "spot",
+      "ctx": "Skip-level · video call",
+      "setup": "Your team's tech lead left last month. In your skip-level meeting, the director brings up the data center move.",
+      "lines": [
+        {
+          "who": "Gwen",
+          "text": "Take the lead on the data center move for now, unofficially. Titles only change at review time, so if it goes well, we can look at making it official then."
+        }
+      ],
+      "verdict": "ask",
+      "lookalike": "dangling-carrot",
+      "why": "You can't tell whether \"review time\" has a date and a decider behind it, or means open-ended extra work.",
+      "innocent": "A title change has to wait for a review cycle, and she means to put you up for it.",
+      "other": "You do the lead's job now, and the title never gets a date or a decider.",
+      "move": "ask",
+      "line": "I'd be glad to. When would it become official, who decides, and what would they need to see?"
+    }
+  ],
+  "missions": {
+    "1": "Count every request that reaches you today, from tickets and pings to review requests and meeting invites, and change nothing.",
+    "2": "When a teammate pings you for something small, a review or a quick call, answer with the pause line and a time.",
+    "3": "Before one ordinary chat with a teammate, write down what you expect, then learn one thing about what they're trying to get done.",
+    "4": "Turn down one trivial thing in one sentence, such as an optional meeting, a vendor demo or a recruiter's message.",
+    "5": "If someone pushes after your no or your pause, in chat or on a ticket, repeat your answer in nearly the same words.",
+    "6": "Send one reopening message about something small, such as an estimate you gave too fast or a point you didn't make in a review.",
+    "7": "Call or meet a friend, maybe a former teammate, and ask two follow-up questions about what they're working on.",
+    "8": "Send one real message with the ask in the first sentence, such as a review request, a ticket comment or a question in a channel.",
+    "9": "Make one suggestion in a pull request, a thread or a meeting, with one reason the reader cares about and one example.",
+    "10": "In one proposal or design comment, name the downside of your own idea before anyone else does, and say how you'd handle it.",
+    "11": "Before you propose a change, ask one person \"What's your biggest concern about this?\" and repeat their answer before you reply.",
+    "12": "Say one thing, even a question, in the first ten minutes of stand-up, planning or a call, or post one comment in a team thread.",
+    "13": "Credit one colleague by name in a channel or a review, and send one recap that says plainly what you did.",
+    "14": "Tell one person, a reviewer or whoever covered for you, one specific thing they did that helped.",
+    "15": "Run the five checks on one real request, such as a ticket, a vendor email or a recruiter's message, and write down the most innocent explanation too.",
+    "16": "Ask once what's driving the date on a ticket or a release, or leave one limited-time offer for a tool or a course for 24 hours.",
+    "17": "Find the cancel page and full price of one tool, cloud trial or subscription you pay for, and cancel it if you wouldn't buy it today.",
+    "18": "Ask once, politely, how an estimate or a metric was worked out, who had concerns, or what a third option would be.",
+    "19": "Write a five-line factual recap of one conversation, such as an incident call or a scope discussion, and send it or keep it.",
+    "20": "Tell a teammate you trust one specific thing you appreciate about working with them, and state one small preference.",
+    "21": "Write down three people who were straight with you this week, in reviews, tickets or meetings, and thank one.",
+    "22": "Make one small ask, such as a review from someone senior, a seat in a meeting or an introduction, and write your guess of the answer first.",
+    "23": "Spend ten minutes asking one person who uses something you build about the last time the problem came up, without pitching anything.",
+    "24": "Write your target, walk-away point and alternative for one real number, such as a salary, a contract rate or a vendor renewal, and find two outside numbers.",
+    "25": "Answer one request, such as an extra ticket or a change of scope, with a trade or with two options.",
+    "26": "Give your sixty-second pitch for one idea to one real person, a teammate or a friend, and ask what they took from it.",
+    "27": "Send your manager the invitation for 20 minutes on what the next level looks like and what they'd need to see from you.",
+    "28": "Tell one person, a teammate or a mentor, what you're working on next and when to ask you about it."
+  },
+  "roleplays": [
+    {
+      "id": "tech-rp1",
+      "title": "Two weeks on loan",
+      "fromDay": 5,
+      "scene": "A fifteen-minute video call that Greg set up. It's only the two of you.",
+      "them": "Greg, a friendly, stretched engineering manager on a neighboring team",
+      "want": "wants to borrow you for two weeks to help get his team's mobile release out",
+      "you": "You have already decided to say no to the two weeks, and your manager has left the choice to you. You could offer a trade, such as one afternoon of pairing.",
+      "pushes": [
+        "surprise that you'd say no",
+        "a compliment on the crash bug you fixed for his team last month",
+        "\"it's only two weeks\"",
+        "a hint that your manager already said it was fine"
+      ],
+      "yield": "you state your position clearly a second time, or offer a trade he could live with",
+      "checks": [
+        "Did I put my answer in the first sentence?",
+        "Did I add new reasons when he pushed?",
+        "Did I apologize more than once?"
+      ]
+    },
+    {
+      "id": "tech-rp2",
+      "title": "The date you agreed to in planning",
+      "fromDay": 6,
+      "scene": "A short video call the morning after sprint planning.",
+      "them": "Monica, your product manager, pleasant and busy",
+      "want": "wants yesterday's yes to stand, because she has already passed the date to the customer team",
+      "you": "In planning you said yes to shipping the notifications redesign by the 30th. You now know it needs until the 14th of next month, or a smaller version by the 30th.",
+      "pushes": [
+        "\"but you said yes yesterday\"",
+        "a reminder that she already told the customer team",
+        "\"can't you just try?\"",
+        "quiet disappointment"
+      ],
+      "yield": "you say plainly that your answer has changed and state what you can deliver by when",
+      "checks": [
+        "Did I go back plainly, without a long apology?",
+        "Did I say what I can do?",
+        "Did I give a clear new answer?"
+      ]
+    },
+    {
+      "id": "tech-rp3",
+      "title": "Load tests before every release",
+      "fromDay": 10,
+      "scene": "A ten-minute slot at the end of the engineering leads meeting.",
+      "them": "Helen, a director of engineering, polite and not convinced",
+      "want": "wants to know what it costs, what could go wrong, and why it can't wait a quarter",
+      "you": "You have about a minute to pitch one idea: a load test in the pipeline before every release. She will ask three questions.",
+      "pushes": [
+        "a question about cost or effort",
+        "a question about what could go wrong",
+        "\"why now?\"",
+        "a reminder that something like this was tried two years ago"
+      ],
+      "yield": "you name the strongest objection yourself, answer it, and end with a clear next step",
+      "checks": [
+        "Was my request in the first sentence?",
+        "Did I give a reason that matters to her?",
+        "Did I name the strongest objection and answer it?"
+      ]
+    },
+    {
+      "id": "tech-rp4",
+      "title": "Your rate limiter in his update",
+      "fromDay": 13,
+      "scene": "The monthly project update for two directors, with both teams on the call.",
+      "them": "Tyler, the tech lead of a partner team, upbeat and quick to fill a silence",
+      "want": "wants the update to go smoothly, and describes the rate limiter you designed as his team's work",
+      "you": "You designed the rate limiter. Tyler's team ran the load tests that proved it. You want your part on the record, without a fight.",
+      "pushes": [
+        "talking over your first attempt to speak",
+        "\"it was a team effort\"",
+        "a friendly joke about who's keeping score",
+        "moving on to the next slide"
+      ],
+      "yield": "you finish your sentence, state your part plainly and credit his team's load tests",
+      "checks": [
+        "Did I state my part plainly?",
+        "Did I credit Tyler's team for what they did?",
+        "Did I avoid accusing him?"
+      ]
+    },
+    {
+      "id": "tech-rp5",
+      "title": "The renewal quote that ends Friday",
+      "fromDay": 16,
+      "scene": "A video call about renewing your team's monitoring tool.",
+      "them": "Brooke, a warm, fast-moving account manager for the vendor",
+      "want": "wants you to sign a three-year renewal by Friday to keep a discount",
+      "you": "You like the tool. You want two weeks to compare one other option and to check the budget with your manager.",
+      "pushes": [
+        "\"the discount ends Friday\"",
+        "\"what's really holding you back?\"",
+        "\"I had to fight to get you this price\"",
+        "a mention of other customers who signed this week"
+      ],
+      "yield": "you ask what's driving Friday and say when you will give your answer",
+      "checks": [
+        "Did I ask what's driving the date?",
+        "Did I say when I'll answer?",
+        "Did I stay curious instead of accusing?"
+      ]
+    },
+    {
+      "id": "tech-rp6",
+      "title": "Three small additions",
+      "fromDay": 25,
+      "scene": "A call with a partner company, one week after the scope and launch date were agreed.",
+      "them": "Darius, the partner's product manager, friendly and persistent",
+      "want": "wants three additions to the agreed scope with the launch date unchanged",
+      "you": "You can add things if the date, the scope or the staffing moves. You won't add them for nothing.",
+      "pushes": [
+        "\"it's a tiny change\"",
+        "\"our customers already expect it\"",
+        "an offer to split the difference",
+        "a reminder of how well the partnership has gone"
+      ],
+      "yield": "you offer a trade in \"If you..., then I...\" form, or two options to choose from",
+      "checks": [
+        "Did I trade instead of giving?",
+        "Did I use \"If you..., then I...\"?",
+        "Did I keep a friendly tone?"
+      ]
+    },
+    {
+      "id": "tech-rp7",
+      "title": "What the next level takes",
+      "fromDay": 27,
+      "scene": "The 20-minute meeting you asked your manager for.",
+      "them": "Angela, your manager, who likes your work, is careful about promises and tends to be vague",
+      "want": "wants to keep you motivated without committing to anything specific",
+      "you": "You want to know what the next level needs. You aim to leave with criteria in writing, a date and the name of whoever decides.",
+      "pushes": [
+        "\"just keep doing what you're doing\"",
+        "\"budgets are tight this year\"",
+        "\"it's not really my call\"",
+        "steering back to your current project"
+      ],
+      "yield": "you ask directly for criteria, a date or who decides",
+      "checks": [
+        "Did I ask for criteria, a date or who decides?",
+        "Did I let a vague answer go by?",
+        "Did I end with an agreed next step?"
+      ]
+    }
+  ]
+}

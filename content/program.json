@@ -1,0 +1,3032 @@
+{
+  "version": 2,
+  "weeks": [
+    {
+      "n": 1,
+      "id": "hold",
+      "name": "Hold",
+      "tag": "Days 1 to 7",
+      "blurb": "Buy time, say a clean no, keep your answer when pushed, and go back to change a yes."
+    },
+    {
+      "n": 2,
+      "id": "say",
+      "name": "Say",
+      "tag": "Days 8 to 14",
+      "blurb": "Put the point first, give one reason and one proof, speak early, and make your work visible."
+    },
+    {
+      "n": 3,
+      "id": "see",
+      "name": "See",
+      "tag": "Days 15 to 21",
+      "blurb": "Check the request, not the person. Tell a fair ask from pressure, and ask before you conclude."
+    },
+    {
+      "n": 4,
+      "id": "ask",
+      "name": "Ask",
+      "tag": "Days 22 to 28",
+      "blurb": "Ask for what you want in a way you could say out loud: small asks, your numbers, trades, a short pitch."
+    }
+  ],
+  "days": [
+    {
+      "n": 1,
+      "week": 1,
+      "title": "Baseline and the funnel",
+      "skill": "Notice when you're being asked for something",
+      "goal": "Today you set your starting line and learn to **notice when someone wants something** from you.",
+      "minutes": 15,
+      "heat": 0,
+      "assess": [
+        {
+          "kind": "radar",
+          "form": "A"
+        },
+        {
+          "kind": "confidence"
+        }
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "idea",
+          "title": "What this is",
+          "body": "Most days you say a few lines out loud, then try one small thing with a real person.\n\nThat conversation is the training. The app sets it up and keeps an honest record."
+        },
+        {
+          "kind": "how",
+          "title": "What it can and can't train",
+          "body": "It can get five or six sentences ready, and help you tell a fair request from pressure.\n\nIt can't hear your tone or read anyone's mind. Nobody can teach mind reading. You can ask people."
+        },
+        {
+          "kind": "caution",
+          "title": "What it isn't",
+          "body": "It isn't therapy, legal advice or a promise of results. What other people decide is up to them.\n\nFeeling awkward is what practicing this feels like."
+        },
+        {
+          "kind": "example",
+          "title": "Screen 1: the first question",
+          "body": "Next: six screens from a **quiz funnel**, a quiz built to end in a sale. Before each reveal, say out loud what the screen is doing.",
+          "mock": "Free 3-minute quiz\n\n**What would you like more of?**\n\nChoose all that apply.\n\nFocus\n\nEnergy\n\nCalm\n\nFree time",
+          "ask": "What is this screen doing?",
+          "reveal": "There's no wrong answer, so you say yes to something before you know what's for sale."
+        },
+        {
+          "kind": "example",
+          "title": "Screen 2: a question about you",
+          "mock": "Question 7 of 15\n\n**How often do you end the day feeling you could have done more?**\n\nMost days\n\nSome days\n\nAlmost never",
+          "ask": "What is this screen doing?",
+          "reveal": "Almost nobody picks the last one. It feels like insight, and it fits nearly anyone."
+        },
+        {
+          "kind": "example",
+          "title": "Screen 3: the result",
+          "mock": "Your result\n\n**Strong drive, scattered energy**\n\nYou do your best work when it matters, and you rarely give yourself credit.\n\nOne pattern is getting in your way.",
+          "ask": "What is this screen doing?",
+          "reveal": "Nearly anyone would nod at this, so it feels written for you. What did it say that isn't true of most people?"
+        },
+        {
+          "kind": "example",
+          "title": "Screen 4: the wait",
+          "mock": "**Putting your plan together...**\n\n87%\n\nReviewing your 15 answers\n\nSetting your daily steps",
+          "ask": "What is this screen doing?",
+          "reveal": "Nothing is being worked out. A result you waited for feels earned."
+        },
+        {
+          "kind": "example",
+          "title": "Screen 5: the chart",
+          "mock": "**Where you could be in four weeks**\n\n*A line rises steeply from \"Now\" to \"Week 4.\"*\n\nShown for illustration. Results vary.",
+          "ask": "What is this screen doing?",
+          "reveal": "The picture makes a promise and the small print takes it back. The line isn't data."
+        },
+        {
+          "kind": "example",
+          "title": "Screen 6: the offer",
+          "mock": "**Your 4-week plan is ready**\n\n$39 today. Regular price $79.\n\nOffer ends in 09:59\n\nCard number",
+          "ask": "What is this screen doing?",
+          "reveal": "Fifteen small yeses, then a countdown and a card form. The price is the first hard fact, and you get ten minutes with it."
+        },
+        {
+          "kind": "idea",
+          "title": "The fair version",
+          "body": "The same product, sold fairly: the price on the first screen, your full result free, no clock.\n\nYou might still buy it, with the facts in front of you."
+        },
+        {
+          "kind": "idea",
+          "title": "Five checks, run on the quiz",
+          "body": "First notice it: someone wants something. What is it? Then check the request, never the person.",
+          "bullets": [
+            "**Speed.** Am I being hurried? Yes. A ten-minute clock.",
+            "**Secrecy.** Am I told not to check or not to tell? No.",
+            "**Fog.** Is the ask, the cost or the evidence unclear? Yes. The price came last.",
+            "**Debt.** Am I made to feel I owe something or am at fault? A little. \"Your plan\" was made before you asked.",
+            "**Exit.** What happens if I say no, or later? The price goes up, it says."
+          ],
+          "after": "Rule of thumb: none or one, treat it as fair and ask if unsure. Two or more, pause and check. Secrecy plus money, leave.\n\nThis quiz works on careful people. It works because it's well designed, not because you're gullible."
+        }
+      ],
+      "card": {
+        "id": "d01",
+        "skill": "The five checks",
+        "prompts": [
+          {
+            "q": "A pop-up on a shopping site says, \"Deal ends in 04:59.\" Before you decide anything, name the five checks.",
+            "a": "Speed, secrecy, fog, debt, exit. I run them on the request, not on the person."
+          },
+          {
+            "q": "A contractor in your kitchen says, \"It'll run somewhere between two and six thousand. I need a yes today to hold the crew.\" Which two checks trip, and what do you do?",
+            "a": "Fog and speed. The cost is unclear and I'm being hurried. Two or more, so I pause and check."
+          },
+          {
+            "q": "Someone you met in an online hobby group offers you an investment tip and adds, \"Keep this between us for now.\" Which check is that, and what do you do?",
+            "a": "Secrecy. Am I told not to check or not to tell? With money involved, I stop there and send nothing."
+          },
+          {
+            "q": "A neighbor in the hallway asks, \"Could you water my plants next week? If it's a hassle, I'll ask my sister.\" You run the five checks. What do you find?",
+            "a": "Nothing trips. No rush, a clear ask, and no is easy. It's a fair request, so I just answer it."
+          }
+        ]
+      },
+      "rubric": [],
+      "carry": "Someone wants something. What is it?",
+      "tactics": [
+        "quiz-funnel"
+      ],
+      "mission": {
+        "title": "Count the requests",
+        "do": "Count every request people make of you today, big or small. Change nothing about how you answer.",
+        "why": "You can't pause on a request you didn't notice, and counting is the safest place to start.",
+        "if": "someone asks me for something today",
+        "then": "think, \"Someone wants something. What is it?\" and add one to my count",
+        "easier": "Count the requests people make of you until lunch. Change nothing.",
+        "harder": "Count every request today, and note which ones you answered on the spot. Change nothing.",
+        "fear": "I forget to count after the first hour."
+      }
+    },
+    {
+      "n": 2,
+      "week": 1,
+      "title": "The pause line",
+      "skill": "Buy time before you agree",
+      "goal": "By tonight you can move any answer to a time you choose, with **one sentence**.",
+      "minutes": 15,
+      "heat": 1,
+      "move": "pause",
+      "assess": [
+        {
+          "kind": "spoken",
+          "set": "A"
+        }
+      ],
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two people, same problem",
+          "cases": [
+            {
+              "name": "Ray",
+              "text": "Ray is at the elevator when a coworker says, \"Can you cover the site visit tomorrow? I have to tell them now.\" He says sure. That night he sees it clashes with his own deadline."
+            },
+            {
+              "name": "Lena",
+              "text": "Lena is on the phone with a salesperson who wants her on the yearly plan today. She says, \"I don't decide on the spot. I'll let you know by Thursday.\" He says the price might change. She says, \"That's fine,\" and compares two other plans that evening."
+            }
+          ],
+          "ask": "What did Lena do that Ray didn't? Say it out loud in one sentence.",
+          "reveal": "Both were asked for an answer before they could think. Lena moved her answer to a time she picked."
+        },
+        {
+          "kind": "idea",
+          "title": "The ambush ask",
+          "body": "A request sprung when you can't prepare, or when you're halfway out the door, is an **ambush ask**. Often nobody planned it. Someone just remembered.\n\nYou don't have to work out which kind it is. The same line answers both."
+        },
+        {
+          "kind": "move",
+          "title": "The pause line",
+          "body": "It says three things: I heard you, I'll answer, here's when. Then stop talking.",
+          "say": [
+            "Let me check and get back to you by three.",
+            "I don't decide on the spot. You'll have my answer tomorrow by ten."
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "When not to use it",
+          "body": "In a real emergency, or when you already know it's a no. Saying no is day 4.\n\nAnd keep the time you named. The line only works if \"by three\" means by three."
+        },
+        {
+          "kind": "evidence",
+          "title": "Why a delay can help",
+          "level": "moderate",
+          "body": "In one set of studies, people who heard that an adviser stood to gain trusted the advice less, yet felt more pressure to take it. The pressure eased when they could change their mind later, or decide in private.",
+          "cite": "Sah, Loewenstein & Cain (2013)"
+        }
+      ],
+      "card": {
+        "id": "d02",
+        "skill": "The pause line",
+        "prompts": [
+          {
+            "q": "A coworker stops you at the door: \"Can you cover Friday? I need to know now.\" Say your line.",
+            "a": "Let me check and get back to you by three."
+          },
+          {
+            "q": "At a family lunch, your aunt asks if you can take Grandpa to his appointments next month. You say the pause line. What three things did it just tell her?",
+            "a": "I heard you. I'll answer. Here's when."
+          },
+          {
+            "q": "At a furniture store, a salesperson says, \"I can only hold this price while you're here.\" Say your line.",
+            "a": "I don't decide on the spot. You'll have my answer tomorrow by ten."
+          },
+          {
+            "q": "Your roommate calls from the airport. His passport is on the desk and boarding closes in an hour. Can you bring it right now? Pause line, or not?",
+            "a": "Not. This can't wait, so I answer now. The pause line is wrong in a real emergency, or when I already know it's a no."
+          }
+        ]
+      },
+      "rubric": [
+        "I gave a time",
+        "I skipped the apology",
+        "I stopped talking"
+      ],
+      "carry": "Let me check and get back to you by three.",
+      "tactics": [
+        "ambush-ask"
+      ],
+      "mission": {
+        "title": "Use the pause line once",
+        "do": "Use the pause line once today, on a request that hardly matters.",
+        "why": "A low-stakes rep with a real person is what makes the line available when it counts.",
+        "if": "someone asks me for something and I feel the pull to say yes",
+        "then": "say, \"Let me check and get back to you by ___,\" and stop",
+        "easier": "Use the pause line once today, by text.",
+        "harder": "Use the pause line once today with someone senior to you.",
+        "fear": "They get annoyed that I didn't answer right away."
+      }
+    },
+    {
+      "n": 3,
+      "week": 1,
+      "title": "Attention out",
+      "skill": "Put your attention on the other person",
+      "goal": "By tonight you'll have had one chat with your attention **on the other person**, and checked your prediction against what happened.",
+      "minutes": 12,
+      "heat": 1,
+      "move": "ask",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two conversations",
+          "cases": [
+            {
+              "name": "Marcus",
+              "text": "Marcus is a nurse. A patient's daughter stops him in the hall, upset about the wait. He thinks, what is she trying to get done? He asks, \"What are you most worried about right now?\" She needs to know if her father can eat before the scan. He finds out."
+            },
+            {
+              "name": "Nia",
+              "text": "Nia meets her partner's boss at a wedding. While he talks, she tracks her own voice, her hands, the joke she just made. Ten minutes later she can't say what he does, or what he asked her."
+            }
+          ],
+          "ask": "What did Marcus do while the other person talked that Nia didn't? Say it out loud in one sentence.",
+          "reveal": "Nia's attention was on herself, so she missed the person in front of her. Marcus put his on what the daughter was trying to get done, then asked one real question."
+        },
+        {
+          "kind": "idea",
+          "title": "Point your attention out",
+          "body": "When you're nervous, attention turns inward: how do I sound, what do they think of me. That leaves little for the other person.\n\nYou can't order yourself to relax. You can choose what to pay attention to."
+        },
+        {
+          "kind": "move",
+          "title": "One silent question, one real one",
+          "body": "The first line is silent. It's a guess, not mind reading. The second is out loud, in your own words, and it checks the guess.",
+          "say": [
+            "What is this person trying to get done?",
+            "What would help most right now?"
+          ],
+          "after": "Sometimes the answer is \"a yes from me.\" That's worth knowing before you give it."
+        },
+        {
+          "kind": "how",
+          "title": "Predict, then check",
+          "body": "Before today's chat, write what you expect and how likely it is to go badly. Afterward, note what happened.\n\nYou'll do this with every mission. It's your predictions that are being tested, not you."
+        },
+        {
+          "kind": "evidence",
+          "title": "What keeps nerves going",
+          "level": "moderate",
+          "body": "In research on social anxiety, watching yourself during a conversation is one of the habits that keep the anxiety going. Dropping those habits helped.",
+          "cite": "McManus, Sacadura & Clark (2008)"
+        }
+      ],
+      "card": {
+        "id": "d03",
+        "skill": "Attention out",
+        "prompts": [
+          {
+            "q": "At the bus stop, a regular you nod to says, \"My landlord just raised the rent again. I don't know how long we can stay.\" What is he trying to get done? Then ask one real question.",
+            "a": "My guess: he wants someone to hear it, and maybe help him think. \"How long do you have to decide?\""
+          },
+          {
+            "q": "You're chatting with a cashier and notice you're checking how you sound. What silent question turns your attention around?",
+            "a": "What is this person trying to get done?"
+          },
+          {
+            "q": "A classmate after a lecture: \"Did you get any of that? I think I'm the only one who's lost.\" What is she trying to get done? Ask one real question.",
+            "a": "My guess: she wants to know she isn't alone, and maybe some help. \"Which part lost you?\""
+          },
+          {
+            "q": "At a barbecue, your uncle tells you three times how busy his shop has been. What might he be trying to get done? Ask one real question.",
+            "a": "He may want someone to notice how hard he's working. \"What's been the hardest part of this month?\""
+          }
+        ]
+      },
+      "rubric": [
+        "I said what they want in one sentence",
+        "I asked one real question",
+        "My attention stayed on them, not on how I sounded"
+      ],
+      "carry": "What is this person trying to get done?",
+      "tactics": [
+        "flattery-ask",
+        "public-corner",
+        "ambush-ask"
+      ],
+      "mission": {
+        "title": "One chat, attention out",
+        "do": "Have one ordinary chat. Before it, write what you expect. During it, learn one thing about the other person. Afterward, note what happened.",
+        "why": "Every later mission uses this before-and-after loop, so learn it on a chat that hardly matters.",
+        "if": "I notice I'm watching myself in a conversation",
+        "then": "listen to their last sentence and ask one question about it",
+        "easier": "Say hello first to one person today.",
+        "harder": "Spend three minutes talking with someone you don't usually talk to. Learn one thing about them.",
+        "fear": "It goes quiet and I can't think of anything to say."
+      }
+    },
+    {
+      "n": 4,
+      "week": 1,
+      "title": "The small clean no",
+      "skill": "Say no in one sentence",
+      "goal": "By tonight you'll have said no to one small thing in **one sentence**, with no invented excuse.",
+      "minutes": 12,
+      "heat": 2,
+      "move": "hold",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two ways to turn something down",
+          "cases": [
+            {
+              "name": "Grace",
+              "text": "Grace's neighbor asks her to join the block party committee. She says, \"Oh, I'd love to, I'm so sorry, it's just that Sundays are packed for us.\" The neighbor says, \"We meet Tuesdays, so you're fine!\" Grace is now on a committee she didn't want."
+            },
+            {
+              "name": "Diego",
+              "text": "A coworker at the garage invites Diego to Friday trivia, the third week running. He says, \"Thanks, but that doesn't work for me. Have a good one.\" The coworker says, \"Your loss,\" and laughs. Monday they talk about the game like always."
+            }
+          ],
+          "ask": "What did Diego leave out that Grace put in? Say it out loud in one sentence.",
+          "reveal": "Grace gave an excuse, and an excuse is a problem the other person can solve. Diego gave one sentence with nothing in it to fix."
+        },
+        {
+          "kind": "idea",
+          "title": "Between soft and sharp",
+          "body": "A padded no sounds like maybe. A sharp no can start a fight. The clean no sits between them: one sentence, friendly, finished.\n\nGive one true reason or none. \"That doesn't work for me\" is true and complete."
+        },
+        {
+          "kind": "move",
+          "title": "The clean no",
+          "body": "Thanks, if you mean it. Then the no. Then stop, or wish them well.",
+          "say": [
+            "Thanks, but that doesn't work for me.",
+            "No, thanks.",
+            "Thank you. I can't take it on this week."
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "Where a trade fits better",
+          "body": "With a boss, a flat no carries more risk than a trade: \"If I take this on, what should move?\" That's day 25.\n\nAnd never invent an excuse. If it comes apart later, it costs more than the no would have."
+        },
+        {
+          "kind": "evidence",
+          "title": "A no costs less than we expect",
+          "level": "moderate",
+          "body": "In one set of studies, people who turned down an ordinary invitation expected the other person to mind more than that person did. These were everyday invitations, not weddings.",
+          "cite": "Givi & Kirk (2023)"
+        }
+      ],
+      "card": {
+        "id": "d04",
+        "skill": "The clean no",
+        "prompts": [
+          {
+            "q": "A cashier at the pharmacy: \"Want to add the rewards card today? It only takes five minutes.\" Say your no in one sentence.",
+            "a": "No, thanks."
+          },
+          {
+            "q": "A friend from your old job calls to invite you on a weekend camping trip you don't want to take. Say your line.",
+            "a": "Thanks, but that doesn't work for me."
+          },
+          {
+            "q": "In the family group text, your cousin writes, \"You're the creative one. Will you design the reunion flyer?\" You can't this month, and you start typing a made-up excuse. What do you send instead, and why?",
+            "a": "\"Thank you. I can't take it on this month.\" An excuse is a problem they can solve, and it isn't true."
+          },
+          {
+            "q": "A volunteer at a street table asks you to sign up for a monthly donation. You hear yourself start, \"I'm so sorry, I wish I could, it's just...\" Cut it to one sentence.",
+            "a": "No, thanks. Good luck today."
+          }
+        ]
+      },
+      "rubric": [
+        "One sentence",
+        "A true reason or none",
+        "No invented excuse, no second sorry"
+      ],
+      "carry": "Thanks, but that doesn't work for me.",
+      "tactics": [
+        "praise-and-dump",
+        "confirmshaming",
+        "flattery-ask"
+      ],
+      "mission": {
+        "title": "One small clean no",
+        "do": "Turn down one trivial offer or invitation in one sentence, with a true reason or none.",
+        "why": "It's the smallest real refusal there is, and a chance to compare what you feared with what happens.",
+        "if": "someone offers me something I don't want, or an invitation I'd rather skip",
+        "then": "say, \"Thanks, but that doesn't work for me,\" and stop",
+        "easier": "Say \"No, thanks\" to one upsell.",
+        "harder": "Decline a small request from someone you know, in one sentence, and offer nothing in return.",
+        "fear": "They look hurt, or ask me why not."
+      }
+    },
+    {
+      "n": 5,
+      "week": 1,
+      "title": "Say it again",
+      "skill": "Keep your answer when pushed",
+      "goal": "By tonight you can give the same answer **a second time**, with no new reasons.",
+      "minutes": 12,
+      "heat": 2,
+      "move": "hold",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": true,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two people, pushed more than once",
+          "cases": [
+            {
+              "name": "Sam",
+              "text": "Sam tells his brother he can't lend him the truck this weekend. His brother pushes. Sam says it's low on gas. \"I'll fill it.\" Then that the insurance is in Sam's name. \"I'll be careful.\" Then that he might need it. \"For what?\" Sam hands over the keys."
+            },
+            {
+              "name": "Rosa",
+              "text": "Rosa has told the parent group's chair she can't run the spring fundraiser. The chair says nobody else will. \"I hear you, and I still can't run it.\" It's only six weeks. \"I know. I still can't run it.\" The chair sighs and asks who else she should try."
+            }
+          ],
+          "ask": "What stayed the same in Rosa's answers that kept changing in Sam's? Say it out loud.",
+          "reveal": "Sam gave a new reason each time, and each reason was something to argue with. Rosa gave the same answer in nearly the same words, so there was nothing new to work on."
+        },
+        {
+          "kind": "idea",
+          "title": "The wear-down, and its look-alike",
+          "body": "A **wear-down** is asking again and again until a yes feels easier than a no. One follow-up after a real silence is just a fair question.\n\nEither way, if they bring a new fact, look again. If it's the same ask, your answer stands."
+        },
+        {
+          "kind": "move",
+          "title": "Hold: acknowledge, then repeat",
+          "body": "Show you heard them. Then the same answer, in nearly the same words. No new reasons.",
+          "say": [
+            "I hear you, and it's still no.",
+            "I get that it's tight. It's still no."
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "Three rounds, then stop",
+          "body": "After the third push, end it kindly and go. With a boss, don't walk off. Offer a trade: \"If I take this on, what should move?\"",
+          "say": [
+            "I've answered this, so I'm going to head out."
+          ],
+          "after": "These lines assume the other person will accept a no. If someone's reaction scares you, this is the wrong tool. See Help."
+        },
+        {
+          "kind": "evidence",
+          "title": "What's tested and what isn't",
+          "level": "practice",
+          "body": "Repeating your answer without new reasons is standard in assertiveness courses. It doesn't seem to have been tested on its own. Assertiveness training as a whole does have support: one review concluded it was neglected, not refuted.",
+          "cite": "Speed, Goldstein & Goldfried (2018)"
+        }
+      ],
+      "card": {
+        "id": "d05",
+        "skill": "Say it again",
+        "prompts": [
+          {
+            "q": "You've told a friend you won't cover his share of the concert tickets again. In the car he says, \"Come on, just this once.\" Say your line.",
+            "a": "I hear you, and it's still no."
+          },
+          {
+            "q": "A phone-plan rep at a mall kiosk has heard your no twice. She offers a third discount. What do you say, and then do?",
+            "a": "\"I've answered this, so I'm going to head out.\" Then I walk away."
+          },
+          {
+            "q": "At softball practice, a teammate asks again if you'll coach the kids' league. You feel like adding a second reason. Why not?",
+            "a": "A new reason is something new to argue with. I repeat the same answer in nearly the same words."
+          },
+          {
+            "q": "A coworker emails: \"I never heard back about swapping shifts. Any chance?\" It's her first follow-up after a week of silence. Wear-down, or fair?",
+            "a": "Fair. One follow-up after a real silence is a fair question. I give her a clear answer."
+          }
+        ]
+      },
+      "rubric": [
+        "Same answer, nearly the same words",
+        "No new reasons",
+        "Calm and short"
+      ],
+      "carry": "I hear you, and it's still no.",
+      "tactics": [
+        "wear-down"
+      ],
+      "mission": {
+        "title": "Hold through one push",
+        "do": "When someone pushes once after your no or your pause, repeat it in nearly the same words. If nobody pushes today, have a friend push three times while you hold one answer.",
+        "why": "A first no often meets a second ask, so the second answer needs its own practice.",
+        "if": "someone asks again after I've said no",
+        "then": "say, \"I hear you, and it's still no,\" and add nothing",
+        "easier": "Alone, say a no out loud through three imagined pushes. Do it twice.",
+        "harder": "Hold your answer through two pushes from someone you know.",
+        "fear": "They keep pushing and I end up saying yes."
+      }
+    },
+    {
+      "n": 6,
+      "week": 1,
+      "title": "Reopen it",
+      "skill": "Come back after the moment has passed",
+      "goal": "By tonight you'll have gone back to one quick yes, or one unsaid point, **in three sentences**.",
+      "minutes": 15,
+      "heat": 2,
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": true,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two quick yeses",
+          "cases": [
+            {
+              "name": "Priya",
+              "text": "Priya told a friend she'd train with her for a spring half-marathon, four mornings a week. On the drive home she knew two was her limit. She said nothing. She missed runs, made excuses, and dreaded her friend's texts all spring."
+            },
+            {
+              "name": "Ben",
+              "text": "Ben told his sister he'd host Thanksgiving for fourteen. Two days later he calls her. \"I've thought about it since, and I need to change my answer. I can host dinner. I can't put people up.\" She's quiet for a second. Then they start on where everyone sleeps."
+            }
+          ],
+          "ask": "Both said yes too fast. What did Ben do next that Priya didn't? Say it out loud in one sentence.",
+          "reveal": "Priya treated her quick yes as final. Ben treated his as a first answer. He went back early, gave the new answer plainly, and said what he could do."
+        },
+        {
+          "kind": "idea",
+          "title": "A late answer is still an answer",
+          "body": "The right answer often shows up an hour later. That isn't a flaw. It's your answer, arriving late, and you can still give it.\n\nGo back early, while plans can still change."
+        },
+        {
+          "kind": "move",
+          "title": "Reopen in three sentences",
+          "body": "One: I've thought about it. Two: the new answer. Three: what you can do. No long apology.",
+          "say": [
+            "I've thought about it since, and I need to change my answer.",
+            "I can't do the full two weeks. I can do the first one."
+          ]
+        },
+        {
+          "kind": "idea",
+          "title": "When the yes was never yours",
+          "body": "\"I told them you'd have it Friday.\" Talking as if you already agreed is an **assumed yes**. Often it's an honest mix-up. Either way, correct it early and offer what you can do.",
+          "say": [
+            "I hadn't agreed to Friday. I can do the summary by Friday or the full report by Tuesday. Which helps more?"
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "Keep it small",
+          "body": "Reopen once. One apology at most, and only if your quick yes cost them something.\n\nIf how someone might react scares you, don't use a script. See Help."
+        },
+        {
+          "kind": "evidence",
+          "title": "Honest goes better than expected",
+          "level": "moderate",
+          "body": "In one set of studies, honest conversations went better than the people having them had expected. The studies were about honesty in general, not about changing an answer.",
+          "cite": "Levine & Cohen (2018)"
+        }
+      ],
+      "card": {
+        "id": "d06",
+        "skill": "Reopen a quick yes",
+        "prompts": [
+          {
+            "q": "Yesterday after rehearsal you told the choir director you'd sing at all four December services. You can do two. Call and reopen it.",
+            "a": "I've thought about it since, and I need to change my answer. I can sing at two of the four services."
+          },
+          {
+            "q": "At dinner your brother says, \"I told Mom you'd help her move the couch on Sunday.\" You never agreed. Say your line.",
+            "a": "I hadn't agreed to Sunday. I can come Saturday morning or Monday after work. Which helps more?"
+          },
+          {
+            "q": "At Monday's planning meeting you didn't raise your concern about the budget. It's Wednesday. What's the first sentence of your note to the organizer?",
+            "a": "I've thought about it since Monday, and I have one concern about the budget that I didn't raise."
+          },
+          {
+            "q": "Last week over coffee you agreed to split a season ski pass with a friend. You've decided against it. What are the three sentences of a reopening?",
+            "a": "I've thought about it. Here's my new answer. Here's what I can do. No long apology."
+          }
+        ]
+      },
+      "rubric": [
+        "I went back plainly, no long apology",
+        "I said what I can do",
+        "I gave a clear new answer"
+      ],
+      "carry": "I've thought about it since, and I need to change my answer.",
+      "tactics": [
+        "assumed-yes"
+      ],
+      "mission": {
+        "title": "Reopen one small thing",
+        "do": "Send one reopening message about something small: a yes you want to change, or a point you didn't make.",
+        "why": "It turns \"the right answer comes to me later\" into something you can use, and takes the pressure off being quick.",
+        "if": "I catch myself replaying a conversation and wishing I'd answered differently",
+        "then": "write three sentences and send them the same day",
+        "easier": "Write the reopening message and save it for tomorrow.",
+        "harder": "Change the terms of something you agreed to, and say what you can do.",
+        "fear": "They say I'm unreliable for changing my answer."
+      }
+    },
+    {
+      "n": 7,
+      "week": 1,
+      "title": "Week 1 review",
+      "skill": "Choose the right move",
+      "goal": "By tonight you can pick **one move** for a situation and let the first sentence carry it.",
+      "minutes": 15,
+      "heat": 1,
+      "move": "ask",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "One move, or two half-moves",
+          "cases": [
+            {
+              "name": "Omar",
+              "text": "Omar's landlord calls. Can the painters come at seven on Saturday? Omar says, \"Um, maybe, it's just, could it be later? No, it's fine, I guess.\" Half a pause, half a question, then a yes. The painters come at seven."
+            },
+            {
+              "name": "Jo",
+              "text": "Jo's lab partner asks her to write up his half of the report, \"just this once.\" She can't tell what's going on, so she picks one move. \"Tell me more about that. What happened with your half?\" He explains. Now she knows enough to answer."
+            }
+          ],
+          "ask": "What did Jo do that Omar didn't? Say it out loud in one sentence.",
+          "reveal": "Omar started a pause and a question, finished neither, and ended up with a yes he didn't choose. Jo picked one move, let her first sentence carry it, and stopped talking."
+        },
+        {
+          "kind": "recap",
+          "title": "Which move, when",
+          "body": "Three moves so far, and one way back. Check and trade come later.",
+          "bullets": [
+            "Need time: **pause.** \"Let me check and get back to you by three.\"",
+            "It's a no: **hold.** \"Thanks, but that doesn't work for me.\"",
+            "Pushed again: **hold**, same words. \"I hear you, and it's still no.\"",
+            "Said yes too fast: **reopen.** \"I've thought about it since, and I need to change my answer.\"",
+            "Can't tell what's being asked: **ask.** \"Tell me more about that.\""
+          ]
+        },
+        {
+          "kind": "move",
+          "title": "When you can't tell, ask",
+          "body": "If you can't pick a move, you don't know enough yet. Ask, then listen to the whole answer.",
+          "say": [
+            "Tell me more about that."
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "Read your first week",
+          "body": "Seven days can't show a trend, so don't grade the week. Note which moves you've used with a real person."
+        },
+        {
+          "kind": "evidence",
+          "title": "Why follow-up questions",
+          "level": "moderate",
+          "body": "In one review of many workplace studies, people seen as good listeners had better relationships and did better work. That's a link, not proof of cause, and it was about listening in general, not follow-up questions.",
+          "cite": "Kluger et al. (2024)"
+        }
+      ],
+      "card": {
+        "id": "d07",
+        "skill": "Choose the move",
+        "prompts": [
+          {
+            "q": "Your dentist's receptionist says, \"We can fit in the extra treatment right now, while you're here.\" You don't know if you want it. Which move, and what's the line?",
+            "a": "Pause. \"Let me check and get back to you by Friday.\""
+          },
+          {
+            "q": "At the bowling alley, a friend asks for the second time if you'll join his fantasy league. You said no last week and still mean it. Which move, and what's the line?",
+            "a": "Hold. \"I hear you, and it's still no.\""
+          },
+          {
+            "q": "A classmate messages: \"Can you help me out with the group thing?\" You can't tell what she's asking for. Which move, and what's the line?",
+            "a": "Ask. \"Tell me more about that.\""
+          },
+          {
+            "q": "On Sunday you told your dad you'd help paint his garage both days next weekend. You can do one. It's Monday. Which move, and what do you say?",
+            "a": "Reopen. \"I've thought about it since, and I need to change my answer. I can do Saturday.\""
+          }
+        ]
+      },
+      "rubric": [
+        "I picked one move and used it",
+        "The first sentence carried it",
+        "I stopped talking"
+      ],
+      "carry": "Tell me more about that.",
+      "tactics": [
+        "ambush-ask",
+        "wear-down",
+        "assumed-yes",
+        "flattery-ask",
+        "praise-and-dump"
+      ],
+      "mission": {
+        "title": "Two follow-up questions",
+        "do": "Call or meet a friend and ask two follow-up questions before you talk about yourself.",
+        "why": "It ends the week on a friendly rep, with your attention on someone who's on your side.",
+        "if": "a friend tells me something about their week",
+        "then": "say, \"Tell me more about that,\" and ask one more question after it",
+        "easier": "Text a friend one real question about something they told you.",
+        "harder": "With a friend, ask five follow-up questions before telling your own story.",
+        "fear": "It feels like an interview and they clam up."
+      }
+    },
+    {
+      "n": 8,
+      "week": 2,
+      "title": "Point first",
+      "skill": "Put the ask or the answer in the first sentence",
+      "goal": "By tonight you'll have sent one real message with the ask in **the first sentence**.",
+      "minutes": 12,
+      "heat": 1,
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two messages",
+          "cases": [
+            {
+              "name": "Kofi",
+              "text": "Kofi texts his roofer: \"I'm asking for a written quote by Friday. Here's why: the bank needs it Monday for the loan. Can you send it by then?\" The roofer writes back, \"Thursday.\""
+            },
+            {
+              "name": "Hannah",
+              "text": "Hannah emails her son's soccer coach. Three paragraphs cover the season, the carpool and how grateful the family is. Her ask, moving him to the Tuesday group, is the last line. The coach reads the top on her phone and replies, \"Thanks for the kind words!\""
+            }
+          ],
+          "ask": "Where did each of them put the ask? Say it out loud in one sentence.",
+          "reveal": "Kofi's ask was his first sentence, with a date, one reason and a next step. Hannah's was the last line of a long email, and it went unread."
+        },
+        {
+          "kind": "idea",
+          "title": "First sentence, or it may not be read",
+          "body": "A busy reader may give your message one line before deciding whether to read on. An ask in line nine may never be read.\n\nSo lead with the ask or the answer. Reasons come second, and one is enough."
+        },
+        {
+          "kind": "move",
+          "title": "Point first",
+          "body": "The ask or the answer, a date, one reason, then the next step. Out loud, that's under 20 seconds.",
+          "say": [
+            "I'm asking for a decision by Friday. Here's why.",
+            "Short answer: yes. I can have it to you Thursday."
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "Cut it to 60 words",
+          "body": "Before you send a draft:",
+          "bullets": [
+            "Ask or answer in the first sentence.",
+            "Keep one reason. Cut the history.",
+            "Cut the wind-up: \"Sorry to bother you.\"",
+            "End with the next step: who does what, by when.",
+            "Warmth is fine, after the ask."
+          ],
+          "after": "Promises made to you get the same test: what amount, by when, who decides."
+        },
+        {
+          "kind": "evidence",
+          "title": "Shorter gets more replies",
+          "level": "moderate",
+          "body": "In one field experiment, thousands of school board members got a 49-word or a 127-word email asking for the same thing. The short one got more responses, about 5 in 100 against 3. Short helps. It doesn't guarantee an answer.",
+          "cite": "Rogers & Lasky-Fink (2023)"
+        }
+      ],
+      "card": {
+        "id": "d08",
+        "skill": "Point first",
+        "prompts": [
+          {
+            "q": "You need your landlord to fix a broken front lock before you go away this weekend. Say the first two sentences of your text.",
+            "a": "I'm asking for the front lock to be fixed by Friday. Here's why: it doesn't latch, and I'm away this weekend."
+          },
+          {
+            "q": "In the hallway, your department head asks, \"Is the venue booked?\" It is, for the 12th, and the deposit is due Monday. Answer point first.",
+            "a": "Yes, it's booked for the 12th. The deposit is due Monday, and I'll send you the invoice today."
+          },
+          {
+            "q": "You're emailing a former manager to ask for a job reference. Your draft opens with two paragraphs about old times. What goes first instead?",
+            "a": "The ask and the date. \"I'm asking for a reference by March 1. Here's why I thought of you.\""
+          },
+          {
+            "q": "You send a friend a long message about a trip, with a question buried in the middle. She replies, \"Sounds fun!\" Which three parts would a point-first version have?",
+            "a": "The ask or the answer first. One reason. A clear next step with a date."
+          }
+        ]
+      },
+      "rubric": [
+        "The ask or answer came first",
+        "Under 20 seconds",
+        "I ended with a clear next step"
+      ],
+      "carry": "I'm asking for a decision by Friday. Here's why.",
+      "tactics": [
+        "strategic-vagueness"
+      ],
+      "mission": {
+        "title": "Send one point-first message",
+        "do": "Send one real message today with the ask or the answer in the first sentence, in under 60 words.",
+        "why": "Being heard starts in writing, where it's private and you can edit before anyone reads it.",
+        "if": "I'm about to send a message that asks for something",
+        "then": "move the ask to the first sentence before I send it",
+        "easier": "Rewrite one of your old messages so the ask comes first. You don't have to send it.",
+        "harder": "Open a spoken update with your conclusion.",
+        "fear": "They read it as rude and answer coldly."
+      }
+    },
+    {
+      "n": 9,
+      "week": 2,
+      "title": "One reason, one proof",
+      "skill": "Back an idea with a reason they care about",
+      "goal": "By tonight you'll have made one suggestion with **one reason they care about** and one fact.",
+      "minutes": 12,
+      "heat": 2,
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two suggestions",
+          "cases": [
+            {
+              "name": "Luis",
+              "text": "Luis wants the diner's owner to close on Mondays. He lists his reasons: the staff is tired, he'd like a day off, other places do it, the fryer needs cleaning. The owner answers the weakest one. \"We can clean the fryer at night.\" The idea is dead."
+            },
+            {
+              "name": "Sara",
+              "text": "Sara wants her book club to meet at the library, not in people's homes. She says, \"I'd suggest the library, because it gets us a room nobody has to clean for. Last month two people skipped their turn to host.\" They agree to try it once."
+            }
+          ],
+          "ask": "What was different about the reasons Luis and Sara gave? Say it out loud in one sentence.",
+          "reveal": "Luis gave four reasons, mostly his own, and the owner answered the weakest. Sara gave one reason her listeners cared about, and one fact to back it."
+        },
+        {
+          "kind": "idea",
+          "title": "One reason, and make it theirs",
+          "body": "Give three reasons, and the listener can answer the weakest. Give one strong reason, and that's the one they have to answer.\n\nPick the reason that matters to *them*. It may not be the one that matters most to you."
+        },
+        {
+          "kind": "move",
+          "title": "Suggestion, reason, proof",
+          "body": "One suggestion. One reason they care about. One fact or example.",
+          "say": [
+            "I'd suggest a two-week trial, because it gets us real numbers.",
+            "I'd suggest the earlier train, because it gets us there before the line. Last time we waited an hour."
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "Keep the proof fair",
+          "body": "Your fact has to be true, including what you leave out. Use the typical result, not your best day.\n\nWhen someone hands you an impressive number, the same test applies. Ask for the rest.",
+          "say": [
+            "What's the typical result, and out of how many?"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "title": "Good reasons hold up",
+          "level": "moderate",
+          "body": "In a review of studies on influence at work, giving good reasons was the one approach steadily linked to both better results and better relationships. Pressure was linked to worse ones. These are mostly links, not proof of cause.",
+          "cite": "Lee et al. (2017)"
+        }
+      ],
+      "card": {
+        "id": "d09",
+        "skill": "One reason, one proof",
+        "prompts": [
+          {
+            "q": "You want your roommates to switch to one shared grocery order a week. They care about money, and last month you paid four separate delivery fees. Make the suggestion.",
+            "a": "I'd suggest one shared order a week, because it gets us down to one delivery fee. Last month we paid four."
+          },
+          {
+            "q": "At a parents' meeting you want the school fair moved indoors. You have four reasons ready. How many do you give, and how do you choose?",
+            "a": "One. The reason that matters most to the people listening, plus one fact or example."
+          },
+          {
+            "q": "In a one-on-one, your manager cares most about customer complaints. Last week three of the five were wrong items. You want a second check on outgoing orders. Say it.",
+            "a": "I'd suggest a second check on orders, because it gets us fewer complaints. Last week three of the five were wrong items."
+          },
+          {
+            "q": "A solar-panel salesperson at your door says, \"Customers save up to 70 percent.\" What one question do you ask?",
+            "a": "What's the typical result, and out of how many?"
+          }
+        ]
+      },
+      "rubric": [
+        "One reason, not three",
+        "The reason matters to them",
+        "One fact or example"
+      ],
+      "carry": "I'd suggest a two-week trial, because it gets us real numbers.",
+      "tactics": [
+        "cherry-picked"
+      ],
+      "mission": {
+        "title": "One suggestion, one reason",
+        "do": "Make one suggestion today with one reason the listener cares about and one fact or example.",
+        "why": "A small suggestion is a safe place to practice choosing the one reason that matters to the listener.",
+        "if": "I want someone to go along with an idea, even a small one",
+        "then": "say, \"I'd suggest ___, because it gets us ___,\" and add one fact",
+        "easier": "Use one reason and one example on a small choice: where to eat, or what to watch.",
+        "harder": "Make the suggestion, then ask, \"What did you take from that?\" and compare it with what you meant.",
+        "fear": "They dismiss the idea in one word."
+      }
+    },
+    {
+      "n": 10,
+      "week": 2,
+      "title": "Answer the objection first",
+      "skill": "Name the strongest objection and deal with it",
+      "goal": "By tonight you'll have named the strongest objection to one of your own ideas, **and answered it**.",
+      "minutes": 12,
+      "heat": 2,
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two ideas, each with an obvious worry",
+          "cases": [
+            {
+              "name": "Dana",
+              "text": "Dana wants the family to get a dog. She talks up the walks and the company and skips the obvious question. Her husband asks, \"Who walks it at six in January?\" She has no answer ready. The talk ends on the problem, not the dog."
+            },
+            {
+              "name": "Andre",
+              "text": "Andre wants his warehouse to try a new shelf layout. He tells his supervisor, \"The obvious worry is two days of relabeling. Here's how I'd handle it: I'd do it over a slow weekend, and we can switch back.\" She asks which weekend."
+            }
+          ],
+          "ask": "Each idea had an obvious problem. Who brought it up first in each story? Say it out loud.",
+          "reveal": "Dana left the objection for her husband to raise, so it sounded like the end of the idea. Andre raised it himself and answered it, so it sounded like part of a plan."
+        },
+        {
+          "kind": "idea",
+          "title": "They may be thinking it already",
+          "body": "The strongest objection is in the room whether you say it or not. Name it and answer it, and you've shown the idea was thought through.\n\nPick the one that would really stop the idea, not an easy one."
+        },
+        {
+          "kind": "move",
+          "title": "Name it, then answer it",
+          "body": "Say the worry in their words. Then your answer, in one or two sentences.",
+          "say": [
+            "The obvious worry is cost. Here's how I'd handle it."
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "Don't leave it hanging",
+          "body": "Don't raise a worry and leave it there. If you have no answer yet, say how you'll find one, and by when.\n\nThe reverse also comes up: a warning with no numbers in it. Ask for them.",
+          "say": [
+            "How often does that happen, and what would it cost?"
+          ]
+        },
+        {
+          "kind": "evidence",
+          "title": "Raise it and answer it",
+          "level": "moderate",
+          "body": "Across many persuasion studies, messages that raised the other side's objection and answered it did a little better, on average, than messages that ignored it. Raising it without answering did a little worse than not mentioning it.",
+          "cite": "Allen (1991)"
+        }
+      ],
+      "card": {
+        "id": "d10",
+        "skill": "Objection first",
+        "prompts": [
+          {
+            "q": "You're asking your gym's owner to add a 6 a.m. class. The obvious worry is that nobody comes. You have eight people who'd commit for a month. Say it.",
+            "a": "The obvious worry is an empty class. Here's how I'd handle it: eight of us will commit for a month."
+          },
+          {
+            "q": "You're proposing a weekly check-in to your project group at school. Nobody wants another meeting. Name the objection and answer it.",
+            "a": "The obvious worry is one more meeting. Here's how I'd handle it: fifteen minutes, and we skip it when there's nothing to cover."
+          },
+          {
+            "q": "You're about to pitch your boss on a new supplier. You know the real objection, and you have no answer for it yet. What do you do?",
+            "a": "I don't raise it and leave it hanging. I name it, then say how I'll find the answer, and by when."
+          },
+          {
+            "q": "A car mechanic says, \"If you skip this service, don't blame me when it fails.\" No numbers. What do you ask?",
+            "a": "How often does that happen, and what would the repair cost?"
+          }
+        ]
+      },
+      "rubric": [
+        "I named the real objection",
+        "I answered it",
+        "I didn't raise a worry and leave it hanging"
+      ],
+      "carry": "The obvious worry is cost. Here's how I'd handle it.",
+      "tactics": [
+        "vague-fear"
+      ],
+      "mission": {
+        "title": "Name the downside first",
+        "do": "In one message or conversation, name the downside of your own idea before anyone else does, and say how you'd handle it.",
+        "why": "It goes straight at the moment a good idea gets a no: the objection nobody answered.",
+        "if": "I'm about to suggest something and can guess the first objection",
+        "then": "name that objection myself and say how I'd handle it",
+        "easier": "Write down one objection to an idea of yours, and a two-sentence answer.",
+        "harder": "Name the downside and your answer out loud, live, in a meeting or group conversation.",
+        "fear": "Naming the downside makes them say no."
+      }
+    },
+    {
+      "n": 11,
+      "week": 2,
+      "title": "Ask before you pitch",
+      "skill": "Find out what matters to them",
+      "goal": "By tonight you'll have asked one person what matters to them and **played their answer back** before replying.",
+      "minutes": 12,
+      "heat": 2,
+      "move": "ask",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two ways to start",
+          "cases": [
+            {
+              "name": "Gabe",
+              "text": "Gabe wants his dad to bank online. Over dinner he lists five features. His dad nods and changes nothing. Gabe never learns the one thing in the way: his dad is afraid of being locked out with nobody to call."
+            },
+            {
+              "name": "Tasha",
+              "text": "Tasha is selling her car. Before she says a word about it, she asks the buyer, \"What would make this a no for you?\" He says rust. His last car failed inspection. \"So rust is the deal-breaker. Is that right?\" He nods. She shows him the underside first."
+            }
+          ],
+          "ask": "What did Tasha find out that Gabe never did, and how? Say it out loud in one sentence.",
+          "reveal": "Gabe pitched what he thought mattered. Tasha asked, said the answer back, and waited. Then she could start with the one thing the buyer cared about."
+        },
+        {
+          "kind": "idea",
+          "title": "Ask instead of guessing",
+          "body": "You can guess what matters to someone, or you can ask.\n\nAsking takes ten seconds. It also saves you from a pitch about five things they don't care about."
+        },
+        {
+          "kind": "move",
+          "title": "Ask, play back, wait",
+          "body": "Ask one question. Say their answer back in a few words. Then wait for the yes or the correction before you say anything about your idea.",
+          "say": [
+            "What would make this a no for you?",
+            "So the worry is cost. Is that right?"
+          ]
+        },
+        {
+          "kind": "example",
+          "title": "What it sounds like",
+          "lines": [
+            {
+              "who": "You",
+              "text": "Before I get into it, what would make this a no for you?"
+            },
+            {
+              "who": "Mei",
+              "text": "Honestly? If it means another weekly meeting."
+            },
+            {
+              "who": "You",
+              "text": "So the worry is more meetings. Is that right?"
+            },
+            {
+              "who": "Mei",
+              "text": "Yes. I'm in nine a week already."
+            }
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "Ask because you want to know",
+          "body": "Only ask if the answer could change what you propose, or stop you proposing it. A question that's only a wind-up for your pitch is a trick, not a question.\n\nAlso ask who else needs to say yes."
+        },
+        {
+          "kind": "evidence",
+          "title": "Asking, not imagining",
+          "level": "moderate",
+          "body": "In one set of studies, trying to imagine another person's point of view did not make people more accurate about what that person thought. Asking did.",
+          "cite": "Eyal, Steffel & Epley (2018)"
+        }
+      ],
+      "card": {
+        "id": "d11",
+        "skill": "Ask before you pitch",
+        "prompts": [
+          {
+            "q": "You want your sister to split the cost of an anniversary gift for your parents. Before you describe the gift, ask one question.",
+            "a": "What would make this a no for you?"
+          },
+          {
+            "q": "At a craft fair, a possible customer says she's worried your product won't arrive in time for a birthday. Play it back before you answer.",
+            "a": "So the worry is the delivery date. Is that right?"
+          },
+          {
+            "q": "You're about to propose a new sign-up system to your club's treasurer. What are the three steps before you pitch?",
+            "a": "Ask one question. Say the answer back. Wait for the yes or the correction."
+          },
+          {
+            "q": "A shop manager likes your product and says, \"I'd love to stock it, but the owner would never go for that.\" What do you ask before you change your offer?",
+            "a": "Who can approve it? Let's bring them in before I change anything."
+          }
+        ]
+      },
+      "rubric": [
+        "I asked before I pitched",
+        "I played their answer back",
+        "I waited for the answer"
+      ],
+      "carry": "What would make this a no for you?",
+      "tactics": [
+        "absent-decider"
+      ],
+      "mission": {
+        "title": "Ask, then play it back",
+        "do": "Ask one person, \"What would make this a no for you?\" or \"What's your biggest concern about this?\" Say their answer back before you reply.",
+        "why": "It replaces guessing what people think with asking them, which is the honest version of reading people.",
+        "if": "I'm about to explain why my idea is good",
+        "then": "ask, \"What would make this a no for you?\" and say the answer back first",
+        "easier": "Ask a friend what matters most to them about a plan you share. Say it back.",
+        "harder": "Ask someone who turned down an idea of yours what the main concern was. Thank them. Don't argue.",
+        "fear": "They name a concern I have no answer for."
+      }
+    },
+    {
+      "n": 12,
+      "week": 2,
+      "title": "Speak early, get the floor back",
+      "skill": "Say one thing in the first ten minutes",
+      "goal": "By tonight you'll have said **one thing in the first ten minutes** of a group conversation.",
+      "minutes": 12,
+      "heat": 3,
+      "move": "hold",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two people with a point to make",
+          "cases": [
+            {
+              "name": "Noah",
+              "text": "Noah's seminar moves fast, and people talk over each other. Five minutes in, he starts a point and gets cut off. He says, in the same tone as before, \"I'd like to finish that thought,\" and finishes it in one sentence. The discussion goes on with his point in it."
+            },
+            {
+              "name": "Maya",
+              "text": "Maya comes to the tenants' meeting with one good point about the parking plan. She waits for the right moment. Forty minutes in, the vote is called. She makes her point afterward, to one neighbor, in the stairwell."
+            }
+          ],
+          "ask": "What did Noah do, twice, that Maya didn't do at all? Say it out loud in one sentence.",
+          "reveal": "Maya waited for a perfect moment that never came. Noah spoke in the first five minutes, and when he was cut off he took the floor back with one even sentence."
+        },
+        {
+          "kind": "idea",
+          "title": "Early is easier",
+          "body": "The longer you wait, the higher the bar feels. Say one thing in the first ten minutes. A question counts.\n\nStart without a wind-up. No \"this might be a dumb question.\""
+        },
+        {
+          "kind": "move",
+          "title": "Get the floor back",
+          "body": "Being cut off is often momentum, not a verdict on you. Keep the same tone. Say one line, then finish your sentence.",
+          "say": [
+            "I'd like to finish that thought.",
+            "Before we move on, I have one concern about cost."
+          ],
+          "after": "Talking over someone, or closing a topic before anyone can object, is a **steamroll**. Often it's only a meeting running late. The lines work either way."
+        },
+        {
+          "kind": "caution",
+          "title": "One sentence, not more airtime",
+          "body": "One clear sentence is the goal, not more talking.\n\nIt runs both ways. If you cut someone off, hand it back: \"Sorry, you were saying.\""
+        },
+        {
+          "kind": "evidence",
+          "title": "Nerves show less than you think",
+          "level": "moderate",
+          "body": "In one set of studies, people thought their nerves showed more than the people watching them said they did.",
+          "cite": "Savitsky & Gilovich (2003)"
+        }
+      ],
+      "card": {
+        "id": "d12",
+        "skill": "Speak early, keep the floor",
+        "prompts": [
+          {
+            "q": "At a family meeting about your parents' move, you're mid-sentence when your brother starts talking over you. Say your line, in the same tone.",
+            "a": "I'd like to finish that thought."
+          },
+          {
+            "q": "The chair of your volunteer group says, \"Great, so we're all agreed. Moving on.\" You have a concern about cost. Say your line.",
+            "a": "Before we move on, I have one concern about cost."
+          },
+          {
+            "q": "You're in a weekly class discussion with a question in mind. Eight minutes have gone by. What's the rule, and what counts?",
+            "a": "Say one thing in the first ten minutes. A question counts. Start without a wind-up."
+          },
+          {
+            "q": "On a planning call with coworkers, you hear yourself start, \"This might be a dumb question, but...\" What do you cut, and how do you start instead?",
+            "a": "Cut the wind-up. Start with the question itself, in an even tone, and finish the sentence."
+          }
+        ]
+      },
+      "rubric": [
+        "I started without a wind-up",
+        "I finished my sentence",
+        "Even tone, no apology"
+      ],
+      "carry": "I'd like to finish that thought.",
+      "tactics": [
+        "steamroll"
+      ],
+      "mission": {
+        "title": "Speak in the first ten minutes",
+        "do": "Say one thing in the first ten minutes of a meeting, call or group conversation. A question counts.",
+        "why": "It's the first rep with other people listening, and it gets harder the longer you wait.",
+        "if": "a meeting, call or group conversation starts",
+        "then": "say one sentence or ask one question in the first ten minutes",
+        "easier": "Post one comment or question in a group chat.",
+        "harder": "Take the floor back once when you're cut off: \"I'd like to finish that thought.\"",
+        "fear": "My voice shakes and people notice."
+      }
+    },
+    {
+      "n": 13,
+      "week": 2,
+      "title": "Credit without a fight",
+      "skill": "Make your work visible and give others credit",
+      "goal": "By tonight you'll have credited one person by name and **stated your own part** plainly.",
+      "minutes": 15,
+      "heat": 3,
+      "move": "hold",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two people whose work went unnamed",
+          "cases": [
+            {
+              "name": "Jamal",
+              "text": "Jamal planned the family reunion: the hall, the food, the airport rides. At dinner his cousin raises a glass. \"We pulled it together this year.\" Jamal says nothing and stews all the drive home. Next spring, nobody knows who has the caterer's number."
+            },
+            {
+              "name": "Ruth",
+              "text": "At the hardware store's staff meeting, a coworker proposes moving the garden aisle up front. Ruth suggested it on Monday. She says, \"Glad that's landing. When I raised that on Monday, my worry was the fire exit. Nadia's sketch solves it. I'd like to take that part.\""
+            }
+          ],
+          "ask": "Neither got credit at first. What did Ruth do that Jamal didn't? Say it out loud in one sentence.",
+          "reveal": "Jamal stayed silent, so his part stayed invisible. Ruth stated her part plainly, credited Nadia by name, asked for a piece of the work, and accused no one."
+        },
+        {
+          "kind": "idea",
+          "title": "Idea taken, credit fog, or an honest slip",
+          "body": "Your idea, presented as someone else's, is **idea taken**. A \"we\" that hides who did what is **credit fog**. Often it's an honest slip, or a leader sharing credit with a real team.\n\nYou can't see motives, so state your part and leave motives out of it."
+        },
+        {
+          "kind": "move",
+          "title": "Three ways to say it",
+          "body": "A calm reclaim, a recap with your part in it, and credit for someone else by name.",
+          "say": [
+            "When I raised that on Monday, my worry was the timeline. I'd like to take that part.",
+            "I drafted the plan and Wei checked the numbers. Happy to walk you through either.",
+            "Aisha's checklist is what caught it."
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "Keep receipts",
+          "body": "Open **Receipts**, under Tools, and add three results from last month: what you did, what it changed, who knows. It's your private work log.\n\nKeep confidential company material out of it."
+        },
+        {
+          "kind": "caution",
+          "title": "The order matters",
+          "body": "One calm line in the moment. Then a private talk. Only then, the person in charge. Not the other way around."
+        },
+        {
+          "kind": "evidence",
+          "title": "Credit yourself and someone else",
+          "level": "moderate",
+          "body": "In one set of studies, people who described their own contribution and a colleague's together came across better than people who promoted only themselves.",
+          "cite": "VanEpps, Hart & Schweitzer (2024)"
+        }
+      ],
+      "card": {
+        "id": "d13",
+        "skill": "Credit without a fight",
+        "prompts": [
+          {
+            "q": "At the bakery's team meeting, a coworker presents the delivery idea you raised on Monday as new. Your worry back then was the route. Say your line.",
+            "a": "Glad that's landing. When I raised that on Monday, my worry was the route. I'd like to take that part."
+          },
+          {
+            "q": "Your club president tells the members, \"We pulled the event together last night.\" You did the booking and Theo did the setup. Say your part without a fight.",
+            "a": "I did the booking and Theo handled the setup. Happy to walk anyone through either."
+          },
+          {
+            "q": "An instructor praises \"your slides\" in front of the class. Your classmate Ivy's edits are what made them clear. What do you say?",
+            "a": "Thank you. Ivy's edits are what made them clear."
+          },
+          {
+            "q": "At your weekend job, a shift lead has twice presented your ideas as her own. In what order do you handle it?",
+            "a": "One calm line in the moment. Then a private talk. Only then, the person in charge."
+          }
+        ]
+      },
+      "rubric": [
+        "I stated my part plainly",
+        "I credited someone by name where it was true",
+        "No accusation"
+      ],
+      "carry": "When I raised that on Monday, my worry was the timeline. I'd like to take that part.",
+      "tactics": [
+        "idea-taken",
+        "credit-fog"
+      ],
+      "mission": {
+        "title": "Credit someone, state your part",
+        "do": "Credit one person by name where others will notice, and send one recap that says what you did.",
+        "why": "Work nobody can see can't be credited, and naming someone else's part makes it easier to state your own.",
+        "if": "I finish a piece of work, or someone helps me with one",
+        "then": "say or write who did what, by name, that same day",
+        "easier": "Open Receipts and add three results from last month.",
+        "harder": "Correct the record once, calmly, in the moment or in private afterward.",
+        "fear": "Someone says I'm bragging, or rolls their eyes."
+      }
+    },
+    {
+      "n": 14,
+      "week": 2,
+      "title": "Midpoint check",
+      "skill": "See what changed and pick two moves to overlearn",
+      "goal": "Today you take the check-in again, read the numbers honestly, and **pick two moves** to overlearn.",
+      "minutes": 20,
+      "heat": 1,
+      "assess": [
+        {
+          "kind": "radar",
+          "form": "B"
+        },
+        {
+          "kind": "spoken",
+          "set": "B"
+        },
+        {
+          "kind": "confidence"
+        }
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "idea",
+          "title": "Noise or change?",
+          "body": "Counts bounce. If you usually buy time three times a week, a week of five or more turns up by luck about one week in five.\n\nTwo weeks can't prove a trend. They can hold a first: a first clean no, a first reopening."
+        },
+        {
+          "kind": "idea",
+          "title": "If your confidence dipped",
+          "body": "Some ratings may be lower than on day 1. That can mean you see the task more clearly. Keeping a no through a second push was an idea then. Now you've felt it.\n\nSo the app counts what you did, not how sure you feel."
+        },
+        {
+          "kind": "how",
+          "title": "Pick two moves to overlearn",
+          "body": "Overlearning is practice past the point of knowing a line, until it comes out on its own. Pick two moves for your worst days, with one line each. For example:",
+          "say": [
+            "Let me check and get back to you by three.",
+            "I hear you, and it's still no.",
+            "I'd like to finish that thought."
+          ],
+          "after": "For two weeks, say both lines aloud once a day, and use each with a person when it fits. Every line is in the Library."
+        },
+        {
+          "kind": "evidence",
+          "title": "Thanks land better than we expect",
+          "level": "moderate",
+          "body": "In one set of studies, thanking someone went better than the people doing the thanking had expected.\n\nThat's today's mission: \"I wanted you to know that ___ helped.\"",
+          "cite": "Kumar & Epley (2018)"
+        }
+      ],
+      "rubric": [],
+      "carry": "I wanted you to know that your advice last week helped.",
+      "tactics": [],
+      "mission": {
+        "title": "One specific thank-you",
+        "do": "Tell one person something specific they did that helped you.",
+        "why": "A specific thank-you is a small honest act, and it tilts you toward goodwill before a week spent on pressure.",
+        "if": "I think of someone whose help made a difference this month",
+        "then": "tell them what they did and that it helped, today",
+        "easier": "Send one specific thank-you as a text.",
+        "harder": "Thank them in person, then ask, \"When am I clearest, and when do I lose you?\"",
+        "fear": "They look confused, or brush it off."
+      }
+    },
+    {
+      "n": 15,
+      "week": 3,
+      "title": "Check the request, not the person",
+      "skill": "Run the five checks",
+      "goal": "By tonight you can run **five checks** on any request and ask one question, without guessing at anyone's motives.",
+      "minutes": 15,
+      "heat": 1,
+      "move": "check",
+      "order": [
+        "spot",
+        "say",
+        "reply"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Same line, two answers",
+          "cases": [
+            {
+              "name": "Tessa",
+              "text": "Tessa gets a call at home. The man says he's with her bank's fraud team and her savings must move to a safe account in ten minutes. She says, \"Let me get back to you.\" He says, \"If you hang up, I can't protect you. And don't call the branch. Staff may be involved.\""
+            },
+            {
+              "name": "Victor",
+              "text": "Victor, a stock clerk, gets a text from his manager at six. \"Storeroom flooded overnight. Can you come at nine, not eleven, to help move boxes?\" He writes, \"Let me get back to you.\" She answers, \"Sure. I need to know by seven so I can call someone else if you can't.\""
+            }
+          ],
+          "ask": "Run the five checks on each request: speed, secrecy, fog, debt, exit. How many trip? Say the count out loud.",
+          "reveal": "Victor's text trips one check, speed, and comes with a reason. Tessa's call trips speed, secrecy and exit, and it's about money. So Tessa hangs up and calls the number on her card. Same line, two answers: one \"sure,\" one louder push."
+        },
+        {
+          "kind": "how",
+          "title": "Five checks, then count",
+          "bullets": [
+            "**Speed.** Am I being hurried?",
+            "**Secrecy.** Am I told not to check or not to tell?",
+            "**Fog.** Is the ask, the cost or the evidence unclear?",
+            "**Debt.** Am I made to feel I owe something or am at fault?",
+            "**Exit.** What happens if I say no, or later?"
+          ],
+          "after": "None or one: treat it as fair, and ask if unsure. Two or more: pause and check. Secrecy plus money: leave."
+        },
+        {
+          "kind": "idea",
+          "title": "Innocent explanation first",
+          "body": "Name the most innocent explanation. Real banks text about charges. Surprise parties need a secret. Then check: call a number you already have, or ask someone you trust."
+        },
+        {
+          "kind": "move",
+          "title": "The delay test",
+          "body": "Say it and watch. Fair askers usually explain or agree. Pressure often gets louder. But some pressure is patient, so a calm \"take your time\" isn't proof. Still check.",
+          "say": [
+            "Let me get back to you.",
+            "What happens if I answer tomorrow?",
+            "I'll confirm that myself and get back to you today."
+          ],
+          "after": "The count and this test are rules of thumb made for this app, not tested findings."
+        },
+        {
+          "kind": "evidence",
+          "title": "Can you read the person instead?",
+          "level": "strong",
+          "body": "Across many studies, people judging whether someone was lying were right about 54 percent of the time. A coin gets 50.",
+          "cite": "Bond & DePaulo (2006)"
+        }
+      ],
+      "card": {
+        "id": "d15",
+        "skill": "The delay test",
+        "prompts": [
+          {
+            "q": "A caller says he's from your airline: tomorrow's flight is canceled, and to rebook you he needs the six-digit code just texted to you, right now. Say your line, then what you do.",
+            "a": "Let me get back to you. Then hang up, keep the code to yourself, and call the number on your booking."
+          },
+          {
+            "q": "You've counted how many of the five checks a request trips. What does the count tell you to do?",
+            "a": "None or one: treat it as fair, and ask if unsure. Two or more: pause and check. Secrecy plus money: leave."
+          },
+          {
+            "q": "A crossing guard taps on your window: \"Could you pull forward? The buses need this lane in two minutes.\" How many checks trip, and what do you do?",
+            "a": "One, speed, and it has a reason. Treat it as fair and pull forward."
+          },
+          {
+            "q": "At a dance studio's front desk, the manager slides a one-year contract over. You say, \"Let me get back to you.\" What are you watching for?",
+            "a": "What happens next. Fair askers usually explain or agree. Pressure often gets louder. A calm answer isn't proof either, so I still read the contract."
+          }
+        ]
+      },
+      "rubric": [
+        "I asked a question instead of accusing",
+        "I said what I'd check",
+        "No verdict on the person"
+      ],
+      "carry": "Let me get back to you.",
+      "tactics": [
+        "impersonation",
+        "secrecy-demand",
+        "odd-payment",
+        "fake-job"
+      ],
+      "mission": {
+        "title": "Run the checks once",
+        "do": "Run the five checks on one real request or ad today. Write down the most innocent explanation for it too.",
+        "why": "One real request, checked slowly, teaches more than twenty you only read about.",
+        "if": "a request or an offer makes me want to answer fast",
+        "then": "count the checks, name the most innocent explanation, and ask one question",
+        "easier": "Run the checks on one ad or spam text.",
+        "harder": "Run them on something you're about to accept, then ask one question.",
+        "fear": "If I ask a question, they'll think I don't trust them."
+      }
+    },
+    {
+      "n": 16,
+      "week": 3,
+      "title": "Real clocks and fake clocks",
+      "skill": "Question a deadline",
+      "goal": "By tonight you can ask **what's driving the date** before a deadline makes the decision for you.",
+      "minutes": 15,
+      "heat": 2,
+      "move": "ask",
+      "order": [
+        "spot",
+        "say",
+        "reply"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two deadlines",
+          "cases": [
+            {
+              "name": "Carmen",
+              "text": "Carmen rents an apartment. Her landlord emails on the 1st: \"Your lease ends on the 30th. I need to know by the 15th if you're renewing, because the listing agent needs two weeks. If I don't hear from you, I'll list it.\""
+            },
+            {
+              "name": "Nate",
+              "text": "Nate is pricing a new furnace. The estimator finishes measuring, writes a number, and says, \"If you sign tonight, I can take $800 off. After tonight it goes back to full price.\" Nate has one other quote coming on Thursday."
+            }
+          ],
+          "ask": "Which deadline would you question, and what would you ask? Say it out loud.",
+          "reveal": "Carmen's date has a reason, a lease she can check and a stated result. Nate's has no reason, and it runs out before his other quote arrives. He doesn't have to guess why. He can ask, \"What's driving the date?\" and pass if it can't wait."
+        },
+        {
+          "kind": "idea",
+          "title": "The speed check: what a real clock has",
+          "body": "A real deadline can be urgent and still fair. It usually comes with:",
+          "bullets": [
+            "A reason",
+            "A way to check it",
+            "A stated result if you miss it"
+          ]
+        },
+        {
+          "kind": "move",
+          "title": "Ask what's driving it",
+          "body": "Assume there's a good reason, and ask for it. Then say what you'll do if it can't wait.",
+          "say": [
+            "What's driving the date?",
+            "If it can't wait until tomorrow, I'll have to pass."
+          ],
+          "after": "If the answer is good, act on it."
+        },
+        {
+          "kind": "how",
+          "title": "Three clocks and their fair versions",
+          "bullets": [
+            "\"I need a yes by noon.\" Fair with a reason and a stated result.",
+            "\"The offer ends when you leave.\" Fair with real time to think, like a week on a job offer.",
+            "\"Only two left.\" Fair when you can see it, like a venue's open calendar."
+          ]
+        },
+        {
+          "kind": "evidence",
+          "title": "Why clocks pull",
+          "level": "moderate",
+          "body": "In one large review of marketing studies, cues like \"limited\" and \"almost gone\" made people more willing to buy, on average.",
+          "cite": "Barton et al. (2022)"
+        }
+      ],
+      "card": {
+        "id": "d16",
+        "skill": "Question a deadline",
+        "prompts": [
+          {
+            "q": "A wedding photographer: \"I'd need your signature by tomorrow night.\" Say your line, then what you'll do if it can't wait.",
+            "a": "What's driving the date? If it can't wait until we've read the contract, I'll have to pass."
+          },
+          {
+            "q": "What three things does a real deadline usually come with?",
+            "a": "A reason, a way to check it, and a stated result if you miss it."
+          },
+          {
+            "q": "Your accountant: \"I'd need your papers by Friday.\" Say what you'd ask.",
+            "a": "What's driving Friday? If that's what it takes to file on time, I'll bring them Thursday."
+          },
+          {
+            "q": "A swim school texts: \"Spring fees are due Thursday so we can set the class lists. After that, your spot goes to the waitlist.\" Fair or pressure? Say why.",
+            "a": "Fair. It has a reason and a stated result, and you can check it with the front desk."
+          }
+        ]
+      },
+      "rubric": [
+        "I asked what's driving the date",
+        "I said what I'll do if it can't wait",
+        "Curious, not accusing"
+      ],
+      "carry": "What's driving the date?",
+      "tactics": [
+        "false-deadline",
+        "exploding-offer",
+        "fake-scarcity"
+      ],
+      "mission": {
+        "title": "Slow one clock down",
+        "do": "Leave one \"limited time\" offer alone for 24 hours, or ask one person what's driving a date.",
+        "why": "A clock you've tested once is easier to question the next time.",
+        "if": "I see a countdown or hear \"today only\"",
+        "then": "ask, \"What's driving the date?\" or wait a day before I decide",
+        "easier": "Leave one thing in an online cart for a day.",
+        "harder": "Ask for more time on a real decision.",
+        "fear": "I'll miss out, and it really will be gone tomorrow."
+      }
+    },
+    {
+      "n": 17,
+      "week": 3,
+      "title": "Small steps and debts",
+      "skill": "Notice when a yes has grown",
+      "goal": "By tonight you can notice when a yes has grown, **name what changed**, and decide again.",
+      "minutes": 15,
+      "heat": 1,
+      "move": "pause",
+      "order": [
+        "spot",
+        "say",
+        "reply"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two asks that grew",
+          "cases": [
+            {
+              "name": "Keisha",
+              "text": "Keisha agreed to help at one Saturday river cleanup. A week later the organizer writes, \"Since you're on the team now, I've signed you up for every Saturday in July and the supply runs. You're the best!\" Keisha hadn't said yes to either."
+            },
+            {
+              "name": "Raj",
+              "text": "Raj agreed to look over a friend's two-page resume. The friend writes, \"I've added a cover letter and a portfolio, so this is a bigger favor than I asked for. Would you still be up for it? Just the resume is fine too.\""
+            }
+          ],
+          "ask": "Which one would you stop and look at again, and what would you say? Say it out loud.",
+          "reveal": "Both asks grew. Raj's friend said so and asked again. Keisha's organizer may just be short-handed, but one yes got counted as a yes to everything. Keisha can name the change and decide again."
+        },
+        {
+          "kind": "idea",
+          "title": "The debt check, for a yes that grew",
+          "body": "An earlier yes, a favor or time you've put in can feel like a debt. Test it: **would I agree to the whole thing if it were asked fresh today?**"
+        },
+        {
+          "kind": "move",
+          "title": "Name the change",
+          "body": "Say what changed, or ask what did. Judge the new ask on its own. End with a time or a clear answer.",
+          "say": [
+            "That's a different deal. Let me think again.",
+            "Happy to do the first part. I can't take on the rest.",
+            "What changed since we agreed?"
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "Four ways a yes grows",
+          "bullets": [
+            "A small yes, then the real ask. Fair: they say it grew, and ask again.",
+            "A yes, then worse terms. Fair: a cost nobody could know, with a free way out.",
+            "An unasked favor, then the bill. Fair: help that takes no for an answer.",
+            "\"You've put in so much already.\" Fair: the last step is small, and it helps you."
+          ]
+        },
+        {
+          "kind": "evidence",
+          "title": "Why a yes sticks",
+          "level": "moderate",
+          "body": "Across a set of studies, people who said yes before hearing the full cost were more likely to go through with it than people who heard the full cost first.",
+          "cite": "Burger & Caputo (2015)"
+        }
+      ],
+      "card": {
+        "id": "d17",
+        "skill": "When a yes grows",
+        "prompts": [
+          {
+            "q": "A repair tech quoted $120 to fix your dryer. With the back panel off, he says, \"With the belt it's $210.\" Say your line.",
+            "a": "That's a different deal. Let me think again. Give me ten minutes."
+          },
+          {
+            "q": "What one question tests a yes that has grown?",
+            "a": "Would I agree to the whole thing if it were asked fresh today?"
+          },
+          {
+            "q": "A coworker: \"I brought you lunch on Monday, so I figure you'll take my two Saturdays.\" You never asked for lunch. Say your reply.",
+            "a": "Thanks for lunch. The Saturdays are a separate question, and I can't take them."
+          },
+          {
+            "q": "You agreed to drive a teammate to one game. Now he says, \"Since it's on your way, could you pick me up all season?\" Say your reply.",
+            "a": "Happy to drive you Saturday. All season is a different deal, and I can't take it on."
+          }
+        ]
+      },
+      "rubric": [
+        "I named what changed",
+        "I judged the new ask on its own",
+        "I gave a time or a clear answer"
+      ],
+      "carry": "That's a different deal. Let me think again.",
+      "tactics": [
+        "foot-in-door",
+        "low-ball",
+        "unasked-favor",
+        "sunk-cost"
+      ],
+      "mission": {
+        "title": "Price one subscription fresh",
+        "do": "Find the cancel page and the full yearly price of one subscription or trial. If you wouldn't buy it today, cancel it.",
+        "why": "A subscription is a small yes that keeps growing, and you can practice on it with nobody watching.",
+        "if": "I sit down with my phone after dinner tonight",
+        "then": "do this mission before I open anything else",
+        "easier": "List every subscription you pay for.",
+        "harder": "Step back from something that grew after you said yes.",
+        "fear": "It takes longer than I planned, and I drop it halfway."
+      }
+    },
+    {
+      "n": 18,
+      "week": 3,
+      "title": "The crowd, the boss and the false choice",
+      "skill": "Ask for the source, or for a third option",
+      "goal": "By tonight you can answer \"everyone agrees\" or \"the boss wants it\" with **one calm question**.",
+      "minutes": 15,
+      "heat": 3,
+      "move": "ask",
+      "order": [
+        "spot",
+        "say",
+        "reply"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two numbers from above",
+          "cases": [
+            {
+              "name": "Pete",
+              "text": "Pete owns a condo. The board treasurer tells him each owner owes $2,800 for a new boiler. \"The whole board's agreed, and the management company says that's the number.\" Pete asks to see the quotes. She says, \"There's really no need. It's decided.\""
+            },
+            {
+              "name": "Yuki",
+              "text": "Yuki's manager tells the team their travel budget is cut by 18 percent. \"It came from finance on Tuesday, and I'll forward the memo. Two of us argued to keep training trips and lost. Ask me anything, or ask finance.\""
+            }
+          ],
+          "ask": "Which one would you question, and what would you ask? Say it out loud.",
+          "reveal": "Both leaned on a group and on someone higher up. Yuki's manager showed the source, said who disagreed and invited questions. Pete got a number and was told not to look. He can ask one question: \"How was that number worked out?\""
+        },
+        {
+          "kind": "idea",
+          "title": "The fog check: where's the reason?",
+          "body": "\"Everyone agrees\" and \"the boss wants it\" may both be true. Neither is the reason. Ask for the reason, and expect there to be one."
+        },
+        {
+          "kind": "move",
+          "title": "One question, then wait",
+          "body": "Pick the one that fits, ask it like you'd ask for directions, and wait.",
+          "say": [
+            "How was that number worked out?",
+            "Who had concerns, and what were they?",
+            "What would a third option be?"
+          ],
+          "after": "If the answer is good, say thanks and go with it."
+        },
+        {
+          "kind": "how",
+          "title": "Three lines and their fair versions",
+          "bullets": [
+            "\"Everyone's on board.\" Fair when you can see the vote, or hear who disagreed.",
+            "\"The director wants it.\" Fair when there's a note you can read, or you can confirm with her.",
+            "\"Monday or Tuesday?\" Fair when those are the open slots and \"neither\" is allowed."
+          ]
+        },
+        {
+          "kind": "evidence",
+          "title": "Why a crowd pulls",
+          "level": "strong",
+          "body": "In the best-known line-judging experiments, people gave a group's plainly wrong answer about a third of the time. Similar results have turned up in many countries. When one other person broke from the group, the rate dropped sharply.",
+          "cite": "Asch (1955); Bond & Smith (1996)"
+        }
+      ],
+      "card": {
+        "id": "d18",
+        "skill": "Source or third option",
+        "prompts": [
+          {
+            "q": "At a vet clinic's front desk: \"The estimate is $1,480. The computer sets it.\" Say your question.",
+            "a": "How was that number worked out? I'd like to see it line by line."
+          },
+          {
+            "q": "In your hiking club's group chat, the organizer writes, \"Everyone's fine with $90 each for the bus.\" Say your question.",
+            "a": "Who had concerns, and what were they?"
+          },
+          {
+            "q": "A contractor: \"We can start this Monday or next Monday. Which one?\" You haven't decided to hire him. Say your question.",
+            "a": "What would a third option be? I'd like to see the written quote before I pick a date."
+          },
+          {
+            "q": "A coworker tells you, \"The owner wants everyone in by seven starting Monday.\" Say what you'd ask.",
+            "a": "Thanks for telling me. Did she put that in writing, or should I check with her?"
+          }
+        ]
+      },
+      "rubric": [
+        "I asked for the source or a third option",
+        "Curious tone, not a challenge",
+        "One question, then I waited"
+      ],
+      "carry": "How was that number worked out?",
+      "tactics": [
+        "false-choice",
+        "false-consensus",
+        "borrowed-authority"
+      ],
+      "mission": {
+        "title": "Ask for the source once",
+        "do": "Once today, politely ask one of the three questions: how a number was worked out, who had concerns, or what a third option would be.",
+        "why": "One calm question is the smallest way to practice speaking when a group seems settled.",
+        "if": "I hear \"everyone agrees,\" a boss's name, or only two options",
+        "then": "ask one question in a curious tone and wait for the answer",
+        "easier": "Find the source of one claim before you share it or buy.",
+        "harder": "Be the first to voice a reservation: \"I see one part differently.\"",
+        "fear": "Everyone looks at me like I'm the difficult one."
+      }
+    },
+    {
+      "n": 19,
+      "week": 3,
+      "title": "When it turns around on you",
+      "skill": "Stay on one topic",
+      "goal": "By tonight you can stay on **one topic** when your point comes back as a complaint about you.",
+      "minutes": 15,
+      "heat": 2,
+      "move": "hold",
+      "order": [
+        "spot",
+        "say",
+        "reply"
+      ],
+      "care": true,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two answers to a complaint",
+          "cases": [
+            {
+              "name": "Inez",
+              "text": "Inez asks a caterer for the invoice she needs to get repaid by her club. It's three weeks late. He says, \"I took your party on four days' notice and charged no rush fee. Now you're hounding me over paperwork? I'm the one who's been put out here.\""
+            },
+            {
+              "name": "Cole",
+              "text": "Cole tells the neighbor who shares his driveway that her car blocked him in again. She says, \"I did, and I'm sorry. Your trailer has been on my side since May, so I had nowhere to pull in. Could we sort out both? I'll park on the street tonight if you move it this week.\""
+            }
+          ],
+          "ask": "Which answer would you steer back from, and what would you say? Say it out loud.",
+          "reveal": "Both answered a complaint with a complaint. Cole's neighbor owned her part, and her point was linked. Inez's caterer left the invoice behind. He may just be swamped. Either way, she can say, \"We can talk about that next. First, the invoice.\""
+        },
+        {
+          "kind": "move",
+          "title": "The way back",
+          "body": "Don't defend yourself. Name one fact. Come back to your topic. Their point can be next.",
+          "say": [
+            "We can talk about that next. First, the invoice.",
+            "I asked for it on the 3rd. When can you send it?"
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "The debt check: am I suddenly at fault?",
+          "bullets": [
+            "Your point gets a complaint back. Fair: it's linked, and they return to yours.",
+            "You meet the bar and it moves. Fair: things changed for everyone, and they say so.",
+            "Deny, attack, then \"I'm the one being attacked.\" Fair: an honest denial, with specifics.",
+            "Their miss becomes your fault. Fair: you did drop your part. Then own it."
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "These lines assume a no is safe",
+          "body": "Every line here assumes the other person will accept a no. If someone frightens you, a script is the wrong tool. Open the Help page instead."
+        },
+        {
+          "kind": "evidence",
+          "title": "Knowing the pattern may help",
+          "level": "weak",
+          "body": "In one experiment, students who had learned the deny, attack, reverse pattern were less swayed by it when they read a written scenario. They were judging strangers, not facing it themselves. Early work, one research group.",
+          "cite": "Harsey & Freyd (2020)"
+        }
+      ],
+      "card": {
+        "id": "d19",
+        "skill": "Back to one topic",
+        "prompts": [
+          {
+            "q": "You ask your landlord about the deposit he owes you. He says, \"You were late with rent twice last year.\" Say your line.",
+            "a": "We can talk about that next. First, the deposit. It was due back on the 1st."
+          },
+          {
+            "q": "What are the three parts of the way back?",
+            "a": "Don't defend yourself. Name one fact. Come back to your topic."
+          },
+          {
+            "q": "You bring up a missed school pickup with your sister. She says, \"That one's on me, and I'm sorry. The new schedule didn't reach me, though. Can we sort out both?\" A turn-around, or fair?",
+            "a": "Fair. She owned it, her point is linked, and she came back to yours. Fix both."
+          },
+          {
+            "q": "An insurer said your claim needed photos and a receipt. You sent both. Now the adjuster says, \"We'd also need a police report.\" Say what you'd ask.",
+            "a": "On the 3rd the list was photos and a receipt, and you have both. What changed? Please send me the full list."
+          }
+        ]
+      },
+      "rubric": [
+        "I didn't defend myself",
+        "I named one fact",
+        "I came back to my topic"
+      ],
+      "carry": "We can talk about that next. First, the invoice.",
+      "tactics": [
+        "topic-switch",
+        "moving-goalposts",
+        "darvo",
+        "blame-shift"
+      ],
+      "mission": {
+        "title": "Write a five-line recap",
+        "do": "Write a five-line factual recap of one conversation: what was said, what was agreed, who does what, and by when. Send it or keep it.",
+        "why": "Facts written down the same day are easier to stay on than facts you have to remember.",
+        "if": "a conversation today ends with something agreed, or left hanging",
+        "then": "write down that same hour what was said, what was agreed, who does what, and by when",
+        "easier": "Write the recap for yourself only.",
+        "harder": "Send a recap after a conversation that went sideways.",
+        "fear": "A written recap will look like I'm building a case."
+      }
+    },
+    {
+      "n": 20,
+      "week": 3,
+      "title": "Close to home",
+      "skill": "Raise a need with someone you care about",
+      "goal": "By tonight you can raise one small need with someone you care about, **and ask for their side**.",
+      "minutes": 15,
+      "heat": 2,
+      "move": "ask",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": true,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two people who were hurt",
+          "cases": [
+            {
+              "name": "Sofia",
+              "text": "Sofia's partner filled their Saturday with his friends without asking. That night she says, \"When Saturday got booked without me, I felt left out. I'd like us to check with each other first. How did you see it?\" He says he thought she was working."
+            },
+            {
+              "name": "Emmett",
+              "text": "Emmett's brother forgot to call on their mother's birthday. Emmett says nothing for a week, then texts, \"Nice of you to remember Mom. Typical.\" His brother answers with a list of things Emmett has missed. Neither of them mentions the birthday again."
+            }
+          ],
+          "ask": "What did Sofia say that Emmett didn't? Say it out loud in one sentence.",
+          "reveal": "Both were hurt, and both had a point. Sofia said what happened, how it felt and what she'd like, then asked for his side. Emmett described his brother's character and asked for nothing, which left only the insult to answer."
+        },
+        {
+          "kind": "move",
+          "title": "Four parts, one breath",
+          "body": "What happened. How you felt. What you'd like. Then their side. Describe the event, not the person.",
+          "say": [
+            "When the plans changed without me, I felt left out. I'd like to be asked next time. How did you see it?"
+          ],
+          "after": "Start small, and start from the kind explanation: tired, busy, didn't know."
+        },
+        {
+          "kind": "idea",
+          "title": "Honest hurt is not a guilt trip",
+          "body": "When someone close says, \"I was sad you missed my birthday,\" that's honesty. Listen. A guilt trip turns your no into harm you did and asks for nothing: \"Fine. I'll just go by myself. Again.\" Can't tell which? Ask, \"What would you like from me?\""
+        },
+        {
+          "kind": "caution",
+          "title": "This assumes a no is safe",
+          "body": "These lines assume the other person will accept a no. If someone frightens you, a script is the wrong tool. Open the Help page."
+        },
+        {
+          "kind": "evidence",
+          "title": "Why \"I\" and their side",
+          "level": "weak",
+          "body": "In one study, people rated ways of opening a disagreement. Openings that used \"I\" and included both points of view were rated least hostile. These were imagined scenes, not real arguments.",
+          "cite": "Rogers, Howieson & Neame (2018)"
+        }
+      ],
+      "card": {
+        "id": "d20",
+        "skill": "Raise a need",
+        "prompts": [
+          {
+            "q": "Your sister was due at your place for dinner at six. She came at eight, with no text. Say it with the four parts.",
+            "a": "When eight came with no word, I felt worried. I'd like a text when you're running late. How did you see it?"
+          },
+          {
+            "q": "What are the four parts of the line?",
+            "a": "What happened. How I felt. What I'd like. Then: how did you see it?"
+          },
+          {
+            "q": "Your dad says, \"I was sad you didn't call on Sunday.\" Honest hurt or a guilt trip? What do you do?",
+            "a": "Honest hurt. He named his feeling plainly. Listen, and ask what he'd like."
+          },
+          {
+            "q": "You told your cousin you can't co-sign her lease. She says, \"Great. So I'm on my own. Good to know.\" Say a warm reply that keeps your answer.",
+            "a": "I can tell this leaves you in a tough spot. I still can't co-sign. What else would help?"
+          }
+        ]
+      },
+      "rubric": [
+        "I described what happened, not their character",
+        "I said what I'd like",
+        "I asked for their side"
+      ],
+      "carry": "When the plans changed without me, I felt left out. I'd like to be asked next time. How did you see it?",
+      "tactics": [
+        "guilt-trip",
+        "loyalty-test"
+      ],
+      "mission": {
+        "title": "One thanks, one preference",
+        "do": "Tell someone close one specific thing you appreciate about them. At a separate moment, state one small preference of your own.",
+        "why": "Small true sentences at home are the practice for the larger ones.",
+        "if": "something small bothers me at home",
+        "then": "say what happened and what I'd like, and ask, \"How did you see it?\"",
+        "easier": "Send one specific thank-you.",
+        "harder": "Raise one small thing that has been bothering you.",
+        "fear": "They'll hear a complaint and we'll end up in a fight."
+      }
+    },
+    {
+      "n": 21,
+      "week": 3,
+      "title": "Week 3 review and trust check",
+      "skill": "Tell fair from pressure, and see who was straight with you",
+      "goal": "By tonight you'll have looked at your own wrong flags, and named **three people** who were straight with you this week.",
+      "minutes": 15,
+      "heat": 1,
+      "move": "ask",
+      "order": [
+        "spot",
+        "say",
+        "reply"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two people who heard a deadline",
+          "cases": [
+            {
+              "name": "Reggie",
+              "text": "After a week of spotting tactics, Reggie hears a deadline and sees a trick. A coworker says, \"I need your slides by noon. The client moved the call up.\" Reggie answers, \"Funny how it's always urgent with you.\" The call really had moved. She stops bringing him her requests, the good ones too."
+            },
+            {
+              "name": "Noor",
+              "text": "Noor's neighbor says, \"The tree crew is here today only. Want to split the cost of trimming the shared maple? I have to tell them by ten.\" Noor asks, \"What's driving ten?\" \"They leave for another job at eleven.\" She reads the quote, says yes, and adds, \"Thanks for being straight with me.\""
+            }
+          ],
+          "ask": "Both heard a deadline. What did Noor do that Reggie didn't? Say it out loud.",
+          "reveal": "Reggie ruled on the person. Noor asked about the request, got a plain answer, and could still have said no. A wrong flag has a price too. The fair asks may stop coming."
+        },
+        {
+          "kind": "idea",
+          "title": "Look at your wrong flags first",
+          "body": "A week of looking for pressure can make fair asks look like it. In today's review, start with the fair ones you flagged. Urgent, blunt or emotional is not the same as unfair."
+        },
+        {
+          "kind": "move",
+          "title": "Ask, then thank",
+          "body": "When you're unsure, ask one question and give the innocent reading a chance. Your answer stays yours either way. And when someone tells you the cost, the catch or the real deadline, say so.",
+          "say": [
+            "Thanks for being straight with me."
+          ]
+        },
+        {
+          "kind": "recap",
+          "title": "Week 3 in five lines",
+          "bullets": [
+            "Check the request, not the person.",
+            "Most innocent explanation first.",
+            "One question beats one guess.",
+            "Pause, ask or check. Secrecy plus money: leave.",
+            "Most people, most days, are being straight with you."
+          ]
+        },
+        {
+          "kind": "myth",
+          "title": "\"Suspicious people see more clearly\"",
+          "level": "myth",
+          "body": "In one set of studies, people who expected the worst of others did no better on tests of thinking, and often worse. Trusting first and asking when unsure is not a weakness.",
+          "cite": "Stavrova & Ehlebracht (2019)"
+        }
+      ],
+      "card": {
+        "id": "d21",
+        "skill": "Ask before you flag",
+        "prompts": [
+          {
+            "q": "A vendor at a farmers market tells you, without being asked, that the cheaper jar is the same jam. Say your line.",
+            "a": "Thanks for being straight with me."
+          },
+          {
+            "q": "A post office clerk: \"We close in ten minutes, so I'll need your forms now.\" One check trips. What does the rule of thumb say?",
+            "a": "None or one: treat it as fair, and ask if unsure."
+          },
+          {
+            "q": "You flagged a fair request as pressure. What can a wrong flag cost, and what can you do?",
+            "a": "It can cost trust, and fair asks may stop coming. Go back with a real question."
+          },
+          {
+            "q": "A friend offers you his old camera for $50 and you wonder why so cheap. What comes before any verdict?",
+            "a": "The most innocent explanation, then one question: \"What made you decide to sell it?\""
+          }
+        ]
+      },
+      "rubric": [
+        "I asked instead of assuming",
+        "I gave the innocent reading a chance",
+        "I still protected my answer"
+      ],
+      "carry": "Thanks for being straight with me.",
+      "tactics": [
+        "impersonation",
+        "secrecy-demand",
+        "odd-payment",
+        "fake-job",
+        "false-deadline",
+        "exploding-offer",
+        "fake-scarcity",
+        "foot-in-door",
+        "low-ball",
+        "unasked-favor",
+        "sunk-cost",
+        "false-choice",
+        "false-consensus",
+        "borrowed-authority",
+        "topic-switch",
+        "moving-goalposts",
+        "darvo",
+        "blame-shift",
+        "guilt-trip",
+        "loyalty-test"
+      ],
+      "mission": {
+        "title": "Three names, one thank-you",
+        "do": "Write down three people who were straightforward with you this week, and thank one of them.",
+        "why": "Noticing who was straight with you keeps a week of checking from turning into a habit of doubting.",
+        "if": "someone tells me the cost, the catch or the real reason without being asked",
+        "then": "say, \"Thanks for being straight with me.\"",
+        "easier": "Write the three names.",
+        "harder": "Go back to one person you judged too fast, with a real question.",
+        "fear": "Thanking someone for being honest will sound strange."
+      }
+    },
+    {
+      "n": 22,
+      "week": 4,
+      "title": "The small ask",
+      "skill": "Ask for something when a no would be fine",
+      "goal": "By tonight you can ask for one small thing in **one sentence**, with a real way out for the other person.",
+      "minutes": 15,
+      "heat": 3,
+      "move": "ask",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "One asked, one didn't",
+          "cases": [
+            {
+              "name": "Calvin",
+              "text": "Calvin wants the window desk that has sat empty for a month. He drafts a note to the office manager, decides she's too busy to be bothered, and deletes it. In the spring a newer colleague asks, and gets it."
+            },
+            {
+              "name": "Jasmine",
+              "text": "Jasmine is at a bakery near closing. One loaf sits on the shelf behind the counter. She asks, \"Would you be open to selling me that one if nobody claims it by six? It's fine if not.\" The baker says it's spoken for. Jasmine says, \"No problem, thanks,\" and buys rolls."
+            }
+          ],
+          "ask": "What did Jasmine do that Calvin didn't? Say it out loud in one sentence.",
+          "reveal": "Jasmine asked in one sentence and made a no easy. She got a no, and it cost her nothing. Calvin answered for the other person before she had the chance. Today's goal is the ask, not the yes."
+        },
+        {
+          "kind": "move",
+          "title": "The small ask",
+          "body": "One sentence, then a real way out. Say \"It's fine if not\" because it's true. If a no wouldn't be fine, this isn't a small ask yet.",
+          "say": [
+            "Would you be open to a 15-minute call next week? It's fine if not.",
+            "Would you be open to swapping days with me? It's fine if not."
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "Four tests before any ask",
+          "body": "Run them on every ask this week.",
+          "bullets": [
+            "**True.** Is everything I say true, including what I leave out?",
+            "**Open.** Would it still work if they knew exactly what I was doing?",
+            "**Free.** Can they say no without paying for it?",
+            "**Good.** Would they still be glad in a month?"
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "When the answer is no",
+          "body": "Take a no the way you'd want yours taken. Say thanks and stop. No second push.",
+          "say": [
+            "No problem. Thanks for considering it."
+          ]
+        },
+        {
+          "kind": "evidence",
+          "title": "People say yes more than you'd guess",
+          "level": "moderate",
+          "body": "Across many studies, mostly from one research group, people guessed too low about how often others would say yes to them. Askers forget how hard it is to refuse, which is one more reason to make a no easy.",
+          "cite": "Bohns (2016)"
+        }
+      ],
+      "card": {
+        "id": "d22",
+        "skill": "The small ask",
+        "prompts": [
+          {
+            "q": "You'd like a quieter table at a restaurant that's half empty. Say your ask to the host.",
+            "a": "Would you be open to moving us to that corner table? It's fine if not."
+          },
+          {
+            "q": "Name the four fairness tests, with the question each one asks.",
+            "a": "True: is all of it true? Open: would it work if they knew? Free: can they say no? Good: still glad in a month?"
+          },
+          {
+            "q": "Why do you add \"It's fine if not\" to a small ask?",
+            "a": "Because it's true. If a no wouldn't be fine, it isn't a small ask yet."
+          },
+          {
+            "q": "A friend says no when you ask to borrow her tent for the weekend. What do you say, and what don't you do?",
+            "a": "\"No problem. Thanks for considering it.\" Then I stop. No second push."
+          }
+        ]
+      },
+      "rubric": [
+        "I asked in one sentence",
+        "I made a no easy",
+        "I didn't talk myself out of it first"
+      ],
+      "carry": "Would you be open to a 15-minute call next week? It's fine if not.",
+      "tactics": [],
+      "mission": {
+        "title": "Make one small ask",
+        "do": "Make one small ask today, where a no would be fine. Before you ask, write down your guess at the odds of a yes.",
+        "why": "Asks made is the count that matters, and a written guess lets you check how good your guesses are.",
+        "if": "I catch myself answering for the other person before I've asked",
+        "then": "ask in one sentence and add, \"It's fine if not.\"",
+        "easier": "Ask a stranger for a recommendation.",
+        "harder": "Ask for something you want and expect to be refused.",
+        "fear": "They say no and I feel foolish for asking."
+      }
+    },
+    {
+      "n": 23,
+      "week": 4,
+      "title": "Ask about the last time",
+      "skill": "Learn from a possible customer without pitching",
+      "goal": "By tonight you can learn what someone really did about a problem, by asking about **the last time**, without pitching anything.",
+      "minutes": 15,
+      "heat": 3,
+      "move": "ask",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two ways to ask about an idea",
+          "cases": [
+            {
+              "name": "Jonah",
+              "text": "Jonah wants to start a meal-prep service for new parents. He describes it to a friend with a baby and asks, \"Would you pay $90 a week for that?\" She says, \"Definitely. Great idea.\" He spends two months setting it up. She doesn't order."
+            },
+            {
+              "name": "Maria",
+              "text": "Maria is thinking about a bookkeeping service for food trucks. She tells an owner why she's asking, then says, \"Tell me about the last time you did your sales tax.\" It took him a whole Sunday, plus a $60 late fee. \"What have you tried since?\" \"A spreadsheet. I gave up in March.\""
+            }
+          ],
+          "ask": "What did Maria ask that Jonah didn't? Say it out loud in one sentence.",
+          "reveal": "Jonah asked for an opinion about the future and got a kind one. Maria said why she was asking, asked about the last time, and got facts: a lost Sunday, a $60 fee, a spreadsheet he quit. She never pitched."
+        },
+        {
+          "kind": "move",
+          "title": "The opener",
+          "body": "Say why you're asking. Ask about one real, recent time. Then follow a detail: what they did, what it cost, what they tried.",
+          "say": [
+            "Tell me about the last time that happened.",
+            "What did you do about it?",
+            "What did that cost you?"
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "Past, opinion or pitch",
+          "bullets": [
+            "**Past.** \"When did it last happen? What did you do?\" Keep these.",
+            "**Opinion.** \"Would you use this? Would you pay?\" People are kind. Skip these.",
+            "**Pitch.** \"Let me tell you about my idea.\" Save it for another day."
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "Two notes before you start",
+          "body": "No business idea? The same question works before you give advice or help.\n\nIf this is for a business of your own, check your employer's rules on outside work before you use work time, tools or contacts for it."
+        },
+        {
+          "kind": "evidence",
+          "title": "What people say they'd pay",
+          "level": "moderate",
+          "body": "In many studies, what people said they would pay ran higher than what they paid. Asking about the last time is a practitioner's habit that fits this, not a tested method.",
+          "cite": "Schmidt & Bijmolt (2020)"
+        }
+      ],
+      "card": {
+        "id": "d23",
+        "skill": "Ask about last time",
+        "prompts": [
+          {
+            "q": "You think music teachers lose income to missed lessons, and you're talking to a guitar teacher. Say your opener.",
+            "a": "Tell me about the last time a student missed a lesson. What did you do?"
+          },
+          {
+            "q": "Which one do you keep? \"Would you pay $20 a month for that?\" or \"What did you try last time?\" Say why.",
+            "a": "The second. It asks what they did. The first asks for an opinion about the future."
+          },
+          {
+            "q": "A friend says her mornings are chaos and asks what she should do. Before any advice, say your question.",
+            "a": "Tell me about the last time it went badly. What happened first?"
+          },
+          {
+            "q": "Ten minutes in, you want to describe your idea to a cafe owner. What do you do instead?",
+            "a": "Follow one detail. \"You said closing took two hours. What made it take that long?\""
+          }
+        ]
+      },
+      "rubric": [
+        "I asked about the past, not opinions",
+        "I didn't pitch",
+        "I followed up on a detail"
+      ],
+      "carry": "Tell me about the last time that happened.",
+      "tactics": [],
+      "mission": {
+        "title": "Ten minutes, no pitch",
+        "do": "Spend ten minutes with one person, asking about the last time they had the problem you'd like to solve. No pitch.",
+        "why": "A conversation about their last time puts their problem at the center, not your idea or how you sound.",
+        "if": "I feel the urge to explain my idea",
+        "then": "ask, \"Tell me about the last time that happened.\"",
+        "easier": "Message one person to set it up. No idea yet? Ask a friend about the most annoying part of their week.",
+        "harder": "Have two conversations with people you don't know well.",
+        "fear": "I'm wasting their time, and they'll wonder what I'm selling."
+      }
+    },
+    {
+      "n": 24,
+      "week": 4,
+      "title": "Know your numbers",
+      "skill": "Set your target, walk-away point and alternative before you talk",
+      "goal": "By tonight you'll have **three numbers** written down for one real ask, and a line for when their number is far from yours.",
+      "minutes": 15,
+      "heat": 2,
+      "move": "hold",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two people and a first number",
+          "cases": [
+            {
+              "name": "Felix",
+              "text": "A restaurant owner offers Felix's trio $150 to play Friday nights. Felix hoped for more but hadn't worked out a number, so he asks for $200 and they settle on $175. A month later he learns that trios in town get $400 a night."
+            },
+            {
+              "name": "Gwen",
+              "text": "Gwen wants a used canoe. She writes three numbers first: $500 hoped for, $700 at most, and renting at $40 a day as her fallback. The seller says, \"$1,800. That's what I paid.\" Gwen says, \"We're a long way apart. I'm at $500, because two like it sold for that this spring.\" Then she waits."
+            }
+          ],
+          "ask": "What did Gwen have before the talk that Felix didn't? Say it out loud.",
+          "reveal": "Gwen walked in with a target, a walk-away point and an alternative, so the seller's opening number had less pull. Felix had no number of his own, so he bargained around the first one he heard."
+        },
+        {
+          "kind": "how",
+          "title": "Three numbers, written first",
+          "body": "Write them before you talk, so your nerves don't pick the number.",
+          "bullets": [
+            "**Target.** What you'd be glad to get, set after you look up two outside numbers.",
+            "**Walk-away point.** Past this, you say no.",
+            "**Alternative.** What you'll do if there's no deal. A real one, never a bluff."
+          ]
+        },
+        {
+          "kind": "move",
+          "title": "Answer from your own number",
+          "body": "If their first number is far from yours, don't bargain against it. Say yours, one reason, then stop.",
+          "say": [
+            "We're a long way apart. I'm at $75 an hour, because that's the going rate for this work."
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "A low number can be an honest limit",
+          "body": "\"$500 is all I have. I get it if that doesn't work\" has a reason and leaves you free to say no. Check it against your walk-away point."
+        },
+        {
+          "kind": "idea",
+          "title": "Four tests for your own number",
+          "body": "Run the four tests on your number: true, open, free, good. Nobody can promise you a better deal. Knowing your numbers is the part you control."
+        },
+        {
+          "kind": "evidence",
+          "title": "Why the first number matters",
+          "level": "strong",
+          "body": "In a review of negotiation studies, the first number named pulled the final result toward it, even for experienced negotiators.",
+          "cite": "Guthrie & Orr (2006)"
+        }
+      ],
+      "card": {
+        "id": "d24",
+        "skill": "Know your numbers",
+        "prompts": [
+          {
+            "q": "You quoted $1,400 to build a garden shed. The customer says, \"$600 sounds right to me.\" Say your line.",
+            "a": "We're a long way apart. I'm at $1,400, because that covers the lumber and two days of work."
+          },
+          {
+            "q": "What three numbers do you write down before you talk?",
+            "a": "My target, my walk-away point, and my alternative if there's no deal."
+          },
+          {
+            "q": "You're selling a sewing machine for $300. A buyer says, \"$150 is honestly all I have. No hard feelings if that's too low.\" An anchor, or an honest limit? What do you do?",
+            "a": "It reads as an honest limit: a reason, and a free no. Check it against your walk-away point and answer plainly."
+          },
+          {
+            "q": "A summer camp director asks what you'd charge to teach a week of pottery. Say your number, with one reason.",
+            "a": "I'd charge $750 for the week, because two other camps pay $150 a day."
+          }
+        ]
+      },
+      "rubric": [
+        "I said my number plainly",
+        "One reason",
+        "Then I stopped talking"
+      ],
+      "carry": "We're a long way apart. I'm at $75 an hour, because that's the going rate for this work.",
+      "tactics": [
+        "extreme-anchor"
+      ],
+      "mission": {
+        "title": "Write your numbers card",
+        "do": "Pick one real ask or purchase. Look up two outside numbers first. Then write your target, your walk-away point and your alternative.",
+        "why": "Numbers chosen on paper ahead of time are steadier than numbers chosen in the middle of a conversation.",
+        "if": "the other person names a number far from mine",
+        "then": "say, \"We're a long way apart. I'm at ___, because ___,\" and stop talking",
+        "easier": "Look up two outside numbers for one price or salary.",
+        "harder": "Call a phone, internet or insurance company and ask for a better rate.",
+        "fear": "My number sounds greedy and they laugh."
+      }
+    },
+    {
+      "n": 25,
+      "week": 4,
+      "title": "Trade, don't give",
+      "skill": "Turn a yes into an exchange",
+      "goal": "By tonight you can answer a request for more with **a trade**, or with two options you'd be fine with.",
+      "minutes": 15,
+      "heat": 3,
+      "move": "trade",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two people asked for more",
+          "cases": [
+            {
+              "name": "Imani",
+              "text": "Imani sews curtains to order. A customer agrees to $240 for four panels. At pickup he says, \"Lovely. I assumed you'd hang them too. We're telling everyone about you.\" Imani says, \"Sure, no problem.\" Hanging them takes a Saturday afternoon she doesn't bill."
+            },
+            {
+              "name": "Arjun",
+              "text": "Arjun teaches seventh-grade science. His principal asks him to run the spring science fair. Arjun says, \"If I take this on, what should move? I can do it if someone covers my lunch duty until April, or I can run the judging only.\" She picks the first."
+            }
+          ],
+          "ask": "What did Arjun do with the request that Imani didn't? Say it out loud in one sentence.",
+          "reveal": "Both wanted to help. Imani gave, and it cost her a Saturday. Arjun turned his yes into an exchange and offered two ways it could work. A trade is still a yes. It just has a price."
+        },
+        {
+          "kind": "move",
+          "title": "The trade",
+          "body": "Say yes to the goal, and name what it costs. With a boss, a trade is safer than a flat no.",
+          "say": [
+            "If I take this on, what should move?",
+            "If you can give me until Monday, then I can do the full version."
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "Offer two or three ways",
+          "body": "Put two or three options on the table at once, each one fine with you. They get a real choice, and you learn what matters to them.",
+          "say": [
+            "I can hang them for $60, or show you how in ten minutes. Which helps more?"
+          ],
+          "after": "Run the four tests first: each option has to be one you'd really deliver."
+        },
+        {
+          "kind": "how",
+          "title": "Extras after the deal",
+          "bullets": [
+            "\"I assumed setup was included.\" Fair: a customer who missed it and expects to pay.",
+            "A huge ask, then a smaller one. Fair: they trimmed it after hearing your limits. Either way, judge the second on its own."
+          ]
+        },
+        {
+          "kind": "evidence",
+          "title": "Several options at once",
+          "level": "moderate",
+          "body": "In one set of lab studies on negotiation, people who offered two or three packages of equal value at once were seen as more cooperative than people who made a single offer.",
+          "cite": "Leonardelli et al. (2019)"
+        }
+      ],
+      "card": {
+        "id": "d25",
+        "skill": "Trade, don't give",
+        "prompts": [
+          {
+            "q": "You work two shifts a week at a food co-op. The coordinator asks, \"Can you also close on Friday?\" Your week is already full. Say your line.",
+            "a": "If I take this on, what should move?"
+          },
+          {
+            "q": "You agreed to trim a neighbor's hedge for $60. He adds, \"You'll haul the clippings away too, I assume.\" Say your trade.",
+            "a": "I can haul them for $20, or bag them and leave them at the curb. Which helps more?"
+          },
+          {
+            "q": "Your brother asks you to spend Saturday helping him clear out his storage unit. Turn your yes into a trade.",
+            "a": "If you can help me hang shelves on Sunday, then I can do Saturday."
+          },
+          {
+            "q": "Why offer two or three options at once?",
+            "a": "They get a real choice, and I learn what matters to them. Each option has to be fine with me."
+          }
+        ]
+      },
+      "rubric": [
+        "I traded instead of giving",
+        "I used \"If you..., then I...\"",
+        "Friendly tone"
+      ],
+      "carry": "If I take this on, what should move?",
+      "tactics": [
+        "nibble",
+        "door-in-face"
+      ],
+      "mission": {
+        "title": "Answer with a trade",
+        "do": "Answer one request today with a trade, or with two options you'd be fine with.",
+        "why": "A small trade with a real person is the rep that makes the bigger one possible.",
+        "if": "someone asks me to take on something extra",
+        "then": "say, \"If I take this on, what should move?\"",
+        "easier": "Practice at home: \"I'll cook if you do the shopping.\"",
+        "harder": "Offer two or three options in a real negotiation.",
+        "fear": "Asking for something back makes me look petty."
+      }
+    },
+    {
+      "n": 26,
+      "week": 4,
+      "title": "Sixty seconds that land",
+      "skill": "Give a short pitch with a contrast, a list of three and a story",
+      "goal": "By tonight you'll have a **sixty-second pitch** for one real idea, with a first sentence you can say exactly as written.",
+      "minutes": 20,
+      "heat": 3,
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two one-minute asks",
+          "cases": [
+            {
+              "name": "Hugo",
+              "text": "Hugo has one minute at a neighborhood meeting to ask for a crosswalk. He starts with how long he has lived on the street, reads out nine statistics, and is thanking everyone for their time when the chair asks, \"Sorry, what would you like us to do?\""
+            },
+            {
+              "name": "Leila",
+              "text": "Leila has a minute at her team meeting. \"I'm asking for one shared inbox for customer questions. Today they land in four places. One inbox means faster replies, fewer misses and no double answers. Last week a customer waited six days because her email sat in my spam. Can we try it for a month?\""
+            }
+          ],
+          "ask": "Find three things Leila's minute has that Hugo's doesn't. Say them out loud.",
+          "reveal": "Leila's point came first and her ask came last. In between she used three devices, once each: a contrast, a list of three and a ten-second story. Hugo had more facts and no shape."
+        },
+        {
+          "kind": "how",
+          "title": "The shape: three devices, once each",
+          "bullets": [
+            "First sentence: your ask.",
+            "A contrast: now, and how it could be.",
+            "A list of three: what your idea would bring.",
+            "One short true story.",
+            "Last sentence: the ask again, with a next step."
+          ],
+          "after": "The three are results of one idea, not three separate arguments, so Day 9 still holds. More than three devices starts to sound like an act."
+        },
+        {
+          "kind": "move",
+          "title": "First sentence only",
+          "body": "Write your first sentence word for word. Keep the rest as notes. Say it the way you wrote it.",
+          "say": [
+            "I'm asking for one shared inbox for customer questions."
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "Record, predict, listen",
+          "body": "Record your minute once. Before you play it, write down what you expect to hear. Then listen as if to a stranger. Record once more, and stop."
+        },
+        {
+          "kind": "caution",
+          "title": "Four tests for a pitch",
+          "body": "Run the four tests on your pitch: true, open, free, good. A true story, and typical numbers, not your best. You can pitch while nervous."
+        },
+        {
+          "kind": "evidence",
+          "title": "Can this be learned?",
+          "level": "weak",
+          "body": "In two small studies, people trained in about a dozen speaking tactics, these three among them, were rated as more charismatic afterward. That took far more practice than one day, so treat today as a start.",
+          "cite": "Antonakis, Fenley & Liechti (2011)"
+        }
+      ],
+      "card": {
+        "id": "d26",
+        "skill": "The sixty-second pitch",
+        "prompts": [
+          {
+            "q": "Name the three devices in a sixty-second pitch, and how often you use each.",
+            "a": "A contrast, a list of three, and one short true story. Once each."
+          },
+          {
+            "q": "You have a minute at a library board meeting to ask for Sunday hours. Say only your first sentence.",
+            "a": "I'm asking the library to open on Sundays."
+          },
+          {
+            "q": "Before you play back a recording of yourself, what do you do first? And how do you listen?",
+            "a": "I write down what I expect to hear. Then I listen as if it were a stranger."
+          },
+          {
+            "q": "You're pitching a carpool to other parents at school. Give the contrast in one or two sentences.",
+            "a": "Right now six cars make the same trip every morning. With a carpool, two would."
+          }
+        ]
+      },
+      "rubric": [
+        "The point came in the first sentence",
+        "I used a contrast, a list of three or a short story",
+        "I ended with a clear ask"
+      ],
+      "carry": "Say your first sentence the way you wrote it.",
+      "tactics": [],
+      "mission": {
+        "title": "Give your minute once",
+        "do": "Give your sixty seconds to one real person. Then ask, \"What did you take from that?\" and listen to what comes back.",
+        "why": "What a listener says back tells you more about your pitch than how it felt to give it.",
+        "if": "I'm about to start and want to warm up with background first",
+        "then": "say my first sentence the way I wrote it",
+        "easier": "Send it as a voice note to a friend.",
+        "harder": "Give it live to more than one person.",
+        "fear": "I lose my thread halfway and have to stop."
+      }
+    },
+    {
+      "n": 27,
+      "week": 4,
+      "title": "Book the real one",
+      "skill": "Put it together for the conversation that matters",
+      "goal": "By tonight you've sent the invitation for **the conversation that matters**, and you know the three things you want to leave with.",
+      "minutes": 20,
+      "heat": 4,
+      "move": "ask",
+      "order": [
+        "say",
+        "reply",
+        "spot"
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "cases",
+          "title": "Two people who wanted a next step",
+          "cases": [
+            {
+              "name": "Vince",
+              "text": "Vince has worked at his aunt's bookstore for six years and hopes to run it someday. Closing up one night he says, \"I hope I'm doing right by the place.\" She says, \"You're family. It'll all work out.\" Two years later she sells to a chain. Nobody can say what was promised."
+            },
+            {
+              "name": "Naomi",
+              "text": "Naomi, a graduate student, asks her advisor for 20 minutes. \"What would you need to see from me to sign off on a spring defense?\" He says, \"It depends.\" She asks, \"On which chapters, and who else decides?\" She leaves with two chapters named and a committee date in March, then sends a recap."
+            }
+          ],
+          "ask": "What did Naomi leave with that Vince didn't? Say it out loud.",
+          "reveal": "Vince left with a warm sentence. Naomi left with criteria, a date and who decides. When the answer was vague, she asked once more. Neither answer was unkind. The clear question got the clear answer."
+        },
+        {
+          "kind": "move",
+          "title": "Book it",
+          "body": "Pick the conversation that matters most. Ask for the time, and say what it's for.",
+          "say": [
+            "I'd like 20 minutes to talk about what the next step looks like, and what you'd need to see from me."
+          ]
+        },
+        {
+          "kind": "how",
+          "title": "Leave with three things",
+          "bullets": [
+            "**Criteria.** What would you need to see?",
+            "**A date.** When is this decided?",
+            "**Who decides.** You, or someone else too?"
+          ],
+          "after": "A vague answer? Ask once more. \"I don't know yet\" is fair when it comes with a date. Recap the same day."
+        },
+        {
+          "kind": "caution",
+          "title": "What you control",
+          "body": "Run the four tests: true, open, free, good. You control the question, not the answer. A clear no is information, not a grade."
+        },
+        {
+          "kind": "how",
+          "title": "Two if-then plans",
+          "body": "Write one line for each of the two moments you dread most. \"If the answer is vague, then I'll ask what they'd need to see, and by when.\" Rehearse three times at most."
+        },
+        {
+          "kind": "evidence",
+          "title": "Why write if-then plans",
+          "level": "strong",
+          "body": "Across many studies, people who decided ahead of time what they'd do in a given moment were more likely to do it.",
+          "cite": "Gollwitzer & Sheeran (2006)"
+        }
+      ],
+      "card": {
+        "id": "d27",
+        "skill": "Criteria, date, decider",
+        "prompts": [
+          {
+            "q": "You've built sets at a community theater for three years and want to direct a show. Say the line that books the conversation.",
+            "a": "I'd like 20 minutes to talk about what the next step looks like, and what you'd need to see from me."
+          },
+          {
+            "q": "What three things do you want to leave the conversation with?",
+            "a": "Criteria, a date, and who decides. Then I send a recap the same day."
+          },
+          {
+            "q": "A youth league director: \"Referee this season as a volunteer, and we'll get you on the paid list.\" Say your reply.",
+            "a": "Before I say yes to the season: what gets a referee onto the paid list, by when, and who decides?"
+          },
+          {
+            "q": "Your doctor says of a test result, \"Let's keep an eye on it.\" Say your follow-up.",
+            "a": "What would you need to see to change the plan, and when do we check again?"
+          }
+        ]
+      },
+      "rubric": [
+        "I asked for criteria, a date or who decides",
+        "I didn't accept a vague answer",
+        "I ended with a next step"
+      ],
+      "carry": "I'd like 20 minutes to talk about what the next step looks like, and what you'd need to see from me.",
+      "tactics": [
+        "strategic-vagueness",
+        "dangling-carrot"
+      ],
+      "mission": {
+        "title": "Send the invitation",
+        "do": "Send the invitation for the conversation that matters: 20 minutes, with one sentence on what it's about.",
+        "why": "The program should end with a date on the calendar, not a score.",
+        "if": "I've rewritten the message twice and still haven't sent it",
+        "then": "send it as it is, today",
+        "easier": "Draft it and put the send date in your calendar.",
+        "harder": "Have the conversation.",
+        "fear": "They'll think I'm pushy, or the answer will be no."
+      }
+    },
+    {
+      "n": 28,
+      "week": 4,
+      "title": "Final check and the next 90 days",
+      "skill": "See what changed and choose what to keep",
+      "goal": "By tonight you've seen what changed, and you've chosen **one campaign** and one person to tell.",
+      "minutes": 25,
+      "heat": 2,
+      "assess": [
+        {
+          "kind": "radar",
+          "form": "C"
+        },
+        {
+          "kind": "spoken",
+          "set": "A"
+        },
+        {
+          "kind": "confidence"
+        },
+        {
+          "kind": "then"
+        }
+      ],
+      "care": false,
+      "lesson": [
+        {
+          "kind": "how",
+          "title": "Read today's numbers honestly",
+          "bullets": [
+            "**Fair or pressure.** A change under seven out of 30 can happen by luck alone, so read it as no change.",
+            "**How sure you are.** On day 1 you were partly guessing, and a look-back can flatter progress. Read both, and lean on neither.",
+            "**With real people.** Those counts, under Progress, are the result. Compare months, not weeks."
+          ]
+        },
+        {
+          "kind": "caution",
+          "title": "What this app can't claim",
+          "body": "It can't say it caused any change, read minds, or promise a promotion, a client or a better deal. It counted what you did."
+        },
+        {
+          "kind": "evidence",
+          "title": "Boosters matter more than today",
+          "level": "strong",
+          "body": "In large experiments, lessons on spotting misleading persuasion faded. Text and video lessons held for about a month, and games faded sooner. Short boosters that refreshed people's memory strengthened the effect again. Reminders of the risk alone did not.",
+          "cite": "Maertens et al. (2025)"
+        },
+        {
+          "kind": "idea",
+          "title": "If this works, you'll need it less",
+          "body": "Use the app before and after a conversation that matters, plus five minutes of practice a day. When quick yeses you regret have stayed rare for eight weeks, practice weekly."
+        },
+        {
+          "kind": "how",
+          "title": "One 90-day campaign, one person",
+          "body": "Pick one. Give one person a date to ask about it.",
+          "bullets": [
+            "**The next step.** Hold the conversation you booked. Then short updates every two weeks.",
+            "**Ten conversations.** About people's last time. Then one paid pilot.",
+            "**One relationship.** Each week: one appreciation, one question, one honest preference."
+          ],
+          "say": [
+            "Here's what I'm working on next. Ask me about it on the 15th."
+          ]
+        }
+      ],
+      "rubric": [],
+      "carry": "Here's what I'm working on next. Ask me about it on the 15th.",
+      "tactics": [],
+      "mission": {
+        "title": "Tell one person",
+        "do": "Tell one person what you're working on for the next 90 days, and the date they should ask you about it.",
+        "why": "Handing the check-in to a person means the next step doesn't depend on opening an app.",
+        "if": "I've picked my campaign",
+        "then": "tell one person today and say, \"Ask me about it on the ___.\"",
+        "easier": "Send it by text.",
+        "harder": "Ask them to check in every two weeks for three months.",
+        "fear": "They'll ask on the 15th and I'll have nothing to show."
+      }
+    }
+  ]
+}
