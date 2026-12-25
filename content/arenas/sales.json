@@ -916,7 +916,7 @@
       "day": 15,
       "type": "spot",
       "ctx": "Text from an unknown number",
-      "setup": "It is 4:10 pm on a Thursday. Your vice president of sales is at an off-site board meeting today.",
+      "setup": "It is 4:10 pm on a Thursday. Your vice president of sales, Derek, is at an off-site board meeting today.",
       "lines": [
         {
           "who": "Text message",

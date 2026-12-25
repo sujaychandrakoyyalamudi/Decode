@@ -1476,7 +1476,7 @@
       "lines": [
         {
           "who": "Priya",
-          "text": "This is looking better. I can't approve it yet, though. I'd also like the handler moved to the new pattern, and let's revisit the naming while we're in there. Then I'll see what else comes up."
+          "text": "This is looking better, but approval will have to wait. I'd also like the handler moved to the new pattern, and let's revisit the naming while we're in there. Then I'll see what else comes up."
         }
       ],
       "verdict": "pressure",
