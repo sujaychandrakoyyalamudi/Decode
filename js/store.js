@@ -28,7 +28,7 @@ export function freshState(now = Date.now()) {
       timers: true, // countdowns on spoken drills in the gym
       record: false, // record spoken takes with the microphone (kept in memory only)
     },
-    days: {}, // n -> { startedOn, doneOn, arena, recall: [ids], away, step, sub, ms, drilled, assess, assessDone }
+    days: {}, // n -> { startedOn, doneOn, arena, recall: [ids], away, step, sub, ms, drilled, assess, assessDone, plan }
     missions: {}, // n -> { status, if, then, level, fear, odds, plannedOn, doneOn, happened, note }
     srs: {}, // cardId -> { box, due, reps, lapses, last }
     cards: [], // the user's own recall cards: { id, q, a, on }
@@ -112,6 +112,19 @@ export function migrate(input) {
         d.assess = { ...d.assess };
         if (!Array.isArray(d.assess.radar)) d.assess.radar = [];
         for (const f of ['confidence', 'then', 'spoken']) if (!isObj(d.assess[f])) d.assess[f] = {};
+      }
+    }
+    // A mission plan that was being written when the session was left.
+    if (d.plan != null) {
+      if (!isObj(d.plan)) delete d.plan;
+      else {
+        const p = d.plan;
+        // A field that isn't text is dropped, so the screen falls back to the day's own wording.
+        const plan = {};
+        for (const f of ['if', 'then', 'fear']) if (typeof p[f] === 'string') plan[f] = p[f];
+        plan.odds = Number.isFinite(p.odds) ? whole(p.odds, 0, 10, 0) : null;
+        plan.level = ['easier', 'base', 'harder'].includes(p.level) ? p.level : null;
+        d.plan = plan;
       }
     }
     return d;

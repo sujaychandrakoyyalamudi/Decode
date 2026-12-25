@@ -72,7 +72,8 @@ const PART_TEXT = {
  * }
  * Returns a cleanup function.
  */
-const TAP_GUARD_MS = 400;
+// Long enough to swallow the second tap of an accidental double tap, short enough not to be felt.
+const TAP_GUARD_MS = 300;
 
 export function runPlayer(root, o) {
   const { ctx, steps } = o;

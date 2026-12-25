@@ -509,6 +509,8 @@ select.input { padding-right: 34px; }
   font-family: var(--round);
 }
 .scale.s11 button { min-height: 44px; border-radius: 10px; font-size: 0.9rem; }
+/* The last choice fills the row, so the block has no ragged corner. */
+.scale.s11 button:last-child { grid-column: span 2; }
 .scale button.on { background: var(--accent); color: var(--ink); }
 .scale-ends { display: flex; justify-content: space-between; margin-top: 6px; }
 

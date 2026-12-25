@@ -151,7 +151,20 @@ async function completeDays(from, to, firstDate) {
  * Works through whatever the session player is showing until it reaches the
  * wrap screen. radar(i, key) chooses the answer to check-in scene i.
  */
-async function playSession({ shots = false, label = 'session', radar = (i) => (i % 3 ? 'fair' : 'pressure') } = {}) {
+/**
+ * interrupt: a day number. The session is then left twice and reopened, once
+ * while the feedback on a judged scene is showing and once with the mission
+ * plan half filled in. Nothing may be counted twice, and nothing typed may be lost.
+ */
+async function playSession({ shots = false, label = 'session', radar = (i) => (i % 3 ? 'fair' : 'pressure'), interrupt = 0 } = {}) {
+  const left = { judged: false, mission: false };
+  const leaveAndReturn = async () => {
+    await tap('[data-a="exit"]');
+    await page.waitForSelector('.page-head');
+    await tap(`[data-go="/session/${interrupt}"]`);
+    await page.waitForSelector('.player');
+    await page.waitForTimeout(200);
+  };
   const seen = new Set();
   const once = async (key, name) => {
     if (!shots || seen.has(key)) return;
@@ -213,6 +226,16 @@ async function playSession({ shots = false, label = 'session', radar = (i) => (i
         .click();
       spotI += 1;
       await once(`${key}-judged`);
+      if (interrupt && !left.judged) {
+        left.judged = true;
+        await page.waitForSelector('.verdict');
+        const before = await state();
+        await leaveAndReturn();
+        const after = await state();
+        const day = String(interrupt);
+        assert.deepEqual([after.days[day].step, after.days[day].sub], [before.days[day].step, before.days[day].sub], 'leaving on the feedback keeps the place after the judged scene');
+        assert.ok(!(await visible('.verdict')), 'the judged scene is not shown again');
+      }
     } else if (await visible('.player-bar [data-a="said"]')) {
       await tap('.player-bar [data-a="said"]');
       await once(`${key}-said`);
@@ -232,6 +255,13 @@ async function playSession({ shots = false, label = 'session', radar = (i) => (i
       await tap('[data-scale="odds"] [data-v="7"]');
       await once('mission-filled');
       assert.equal(await page.locator('#m-fear').inputValue(), 'They get annoyed and say so.', 'choosing the odds keeps what was typed');
+      if (interrupt && !left.mission) {
+        left.mission = true;
+        await leaveAndReturn();
+        await page.waitForSelector('[data-a="commit"]');
+        assert.equal(await page.locator('#m-fear').inputValue(), 'They get annoyed and say so.', 'the half-written plan is still there after leaving');
+        assert.ok(await visible('[data-scale="odds"] [data-v="7"].on'), 'and so is the chosen number');
+      }
       await tap('[data-a="commit"]');
     } else if (await visible('.player-bar [data-a="next"]')) await tap('.player-bar [data-a="next"]');
     else throw new Error(`The session player is stuck on "${name}"`);
@@ -345,7 +375,7 @@ try {
   await page.waitForTimeout(200);
   s = await state();
   assert.deepEqual([s.days['2'].step, s.days['2'].sub], resumeAt, 'the session resumes where it stopped');
-  const day2 = await playSession({ shots: true, label: 'day2' });
+  const day2 = await playSession({ shots: true, label: 'day2', interrupt: 2 });
   await shot('day2-wrap');
   s = await state();
   assert.equal(s.days['2'].doneOn, '2027-01-05');
@@ -362,9 +392,16 @@ try {
   assert.deepEqual(a2.spot, a2.spot1, 'all of them were first answers');
   assert.ok(day2.said.length >= 1, 'the say drill offers a text box');
   assert.equal(s.missions['2'].status, 'planned');
-  step('day 2 opened, resumed after an exit, and completed');
-  await tap('[data-a="finish"]');
-  await page.waitForSelector('.page-head');
+  assert.ok(!s.days['2'].plan, 'the plan draft is cleared once the mission is set');
+  assert.equal(s.missions['2'].fear, 'They get annoyed and say so.');
+  step('day 2 opened, left three times, resumed each time, and completed');
+  // The phone may reload a page left in the background. A finished session must not start again.
+  const doneActivity = JSON.stringify(a2);
+  await reload();
+  assert.equal(await hash(), '#/today', 'a reload on the finished screen opens Today');
+  s = await state();
+  assert.equal(JSON.stringify(s.activity['2027-01-05']), doneActivity, 'and nothing is counted a second time');
+  step('a reload on the finished screen does not replay the day');
 
   console.log('Every screen');
   const routes = [

@@ -191,6 +191,11 @@ function rememberScroll() {
 }
 
 function onHashChange() {
+  // Stepping forward onto a session that had already finished opens its exit screen.
+  const exit = history.state && history.state.exit;
+  if (typeof exit === 'string' && exit.startsWith('/') && exit !== currentPath()) {
+    history.replaceState(null, '', `${location.pathname}${location.search}#${exit}`);
+  }
   const path = currentPath();
   rememberScroll();
   let restoring = false;

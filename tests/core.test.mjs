@@ -772,6 +772,14 @@ test('migrate drops entries the app could not read, and clamps the rest', () => 
   assert.deepEqual(migrate([1, 2]).log, []);
 });
 
+test('a half-written mission plan survives a reload, and a broken one is cleaned', () => {
+  const kept = migrate({ days: { 3: { startedOn: '2027-01-03', plan: { if: 'my boss asks', then: 'I pause', fear: 'She sighs.', odds: 6, level: 'easier' } } } });
+  assert.deepEqual(kept.days[3].plan, { if: 'my boss asks', then: 'I pause', fear: 'She sighs.', odds: 6, level: 'easier' });
+  const odd = migrate({ days: { 3: { plan: { if: 7, fear: ['x'], odds: 99, level: 'huge' } }, 4: { plan: 'soon' } } });
+  assert.deepEqual(odd.days[3].plan, { odds: 10, level: null });
+  assert.equal(odd.days[4].plan, undefined);
+});
+
 test('an unreadable document falls back to the daily copy, which is not overwritten by an empty one', () => {
   const storage = mem();
   const first = createStore(storage);
